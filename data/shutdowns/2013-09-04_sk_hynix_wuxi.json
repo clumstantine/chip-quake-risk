@@ -1,0 +1,122 @@
+{
+  "id": "2013-09-04_sk_hynix_wuxi",
+  "plant": "SK Hynix Wuxi",
+  "company": "SK Hynix",
+  "country": "China",
+  "event": "2013 Wuxi plant fire",
+  "start": "2013-09-04",
+  "start_precision": "day",
+  "cause": "fire",
+  "evidence": [
+    {
+      "text": "우시 공장은 지난달 4일 장비설치 공사 도중 공기정화시설 주변에 화재가 발생했다.",
+      "url": "https://www.khan.co.kr/article/201310131054201",
+      "language": "ko",
+      "published": "2013-10-13"
+    }
+  ],
+  "days_stopped": {
+    "low": 3,
+    "high": 3,
+    "quotes": [
+      {
+        "text": "has resumed operations from Saturday, September 7, 2013 after completing all safety inspections.",
+        "url": "https://www.eetimes.com/factory-fire-at-sk-hynix-may-impact-supply-pricing",
+        "language": "en",
+        "published": "2013-09-12"
+      },
+      {
+        "text": "B·C라인은 화재 사흘 만에 재가동됐으나 A라인은 한달 동안 가동이 중단됐다.",
+        "url": "https://www.khan.co.kr/article/201310131054201",
+        "language": "ko",
+        "published": "2013-10-13"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2013-09-07"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 76,
+    "high": 87,
+    "quotes": [
+      {
+        "text": "2013년 11월 20일, 화재 사고로 가동이 중단되 었던 중국 우시FAB이 완전 정상화(웨이퍼 투 입 기준)가 되었습니다. 사고가 발생한 2013년 9월 4일로부터 76일 만이었습니다.",
+        "url": "https://mis-prod-koce-homepage-cdn-01-blob-ep.azureedge.net/web/attach/4656424938618684.pdf",
+        "language": "ko",
+        "published": "2014-04-01"
+      },
+      {
+        "text": "우시 공장은 지난해 11월말 웨이퍼 생산 기준으로 정상 수준에 도달했다",
+        "url": "https://www.seoulfn.com/news/articleView.html?idxno=185915",
+        "language": "ko",
+        "published": "2014-01-28"
+      }
+    ],
+    "about": false,
+    "measures": "wafer starts",
+    "reached": "2013-11-20"
+  },
+  "forecasts": [
+    {
+      "low": 58,
+      "high": 87,
+      "quotes": [
+        {
+          "text": "fully recover normalized production level in November",
+          "url": "https://www.eetimes.com/factory-fire-at-sk-hynix-may-impact-supply-pricing",
+          "language": "en",
+          "published": "2013-09-12"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    },
+    {
+      "low": 181,
+      "high": null,
+      "quotes": [
+        {
+          "text": "TrendForce expects it could take at least six months before SK Hynix’s damaged clean room is fully rebuilt",
+          "url": "https://www.eetimes.com/factory-fire-at-sk-hynix-may-impact-supply-pricing",
+          "language": "en",
+          "published": "2013-09-12"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "analyst"
+    },
+    {
+      "low": 91,
+      "high": 182,
+      "quotes": [
+        {
+          "text": "the recovery process could take as long as three months to half a year to complete",
+          "url": "https://www.trendforce.com/presscenter/news/20130913-7802.html",
+          "language": "en",
+          "published": "2013-09-13"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "analyst"
+    },
+    {
+      "low": 129,
+      "high": 138,
+      "quotes": [
+        {
+          "text": "SK Hynix is on track for a full recovery by mid-January.",
+          "url": "https://www.trendforce.com/presscenter/news/20131212-7964.html",
+          "language": "en",
+          "published": "2013-12-12"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "analyst"
+    }
+  ],
+  "checks": [],
+  "notes": "Two of the three lines restarted after three days. The damaged line restarted on 10 October (day 36). The company counts 20 November as day 76, but later spoke of late November. TrendForce, a research firm, still expected mid-January in December. Shipments took longer: the company expected them back to normal in the first quarter of 2014."
+}

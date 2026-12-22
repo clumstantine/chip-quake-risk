@@ -1,0 +1,65 @@
+{
+  "id": "2024-04-03_tsmc_taiwan",
+  "plant": "TSMC Taiwan",
+  "company": "TSMC",
+  "country": "Taiwan",
+  "event": "2024 Hualien earthquake",
+  "start": "2024-04-03",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "Taiwan experienced a number of earthquakes on April 3, reaching as high as magnitude level 7.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000034/a20240403.htm",
+      "language": "en",
+      "published": "2024-04-03"
+    },
+    {
+      "text": "some fabs were evacuated",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000034/a20240403.htm",
+      "language": "en",
+      "published": "2024-04-03"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": {
+    "low": 0,
+    "high": 0.42,
+    "quotes": [
+      {
+        "text": "overall tool recovery of our fabs reached more than 70% within 10 hours of the earthquake",
+        "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000034/a20240403.htm",
+        "language": "en",
+        "published": "2024-04-03"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 2,
+    "high": 3,
+    "quotes": [
+      {
+        "text": "equipment in Taiwan fabs have largely been fully recovered as of April 5",
+        "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000038/a20240405.htm",
+        "language": "en",
+        "published": "2024-04-05"
+      },
+      {
+        "text": "were fully recovered by the end of the third day",
+        "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2024-04/34ff75e23e53246302ce3a8d90d0423c57c6b120/TSMC%201Q24%20Transcript.pdf",
+        "language": "en",
+        "published": "2024-04-18"
+      }
+    ],
+    "about": true,
+    "measures": "tools running",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "All of TSMC's fabs in Taiwan together. On 5 April it said some lines in the areas shaken hardest were still not back."
+}

@@ -1,0 +1,45 @@
+{
+  "id": "1999-09-21_tsmc_hsinchu",
+  "plant": "TSMC Hsinchu",
+  "company": "TSMC",
+  "country": "Taiwan",
+  "event": "1999 Chi-Chi earthquake",
+  "start": "1999-09-21",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "九月二十一日，凌晨一時四十七分，台電的中寮超高壓變電所因地震受損，台灣中北部的電壓瞬間下降，整個島嶼幾乎陷入一片漆黑。",
+      "url": "https://www.gvm.com.tw/article/6028",
+      "language": "zh",
+      "published": "1999-11-01"
+    },
+    {
+      "text": "台積、聯電、華邦、旺宏……等竹科各廠的許多主管及工程師，在夜半驚醒後擔心工廠的情況下，不約而同地驅車趕赴公司。",
+      "url": "https://www.gvm.com.tw/article/6028",
+      "language": "zh",
+      "published": "1999-11-01"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 18,
+    "high": 18,
+    "quotes": [
+      {
+        "text": "像台積是在十月九日恢復百分之百的產出。",
+        "url": "https://www.gvm.com.tw/article/6028",
+        "language": "zh",
+        "published": "1999-11-01"
+      }
+    ],
+    "about": false,
+    "measures": "output",
+    "reached": "1999-10-09"
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "All of TSMC's fabs in Hsinchu. The quake also cut power across the island. The magazine is dated only by month."
+}

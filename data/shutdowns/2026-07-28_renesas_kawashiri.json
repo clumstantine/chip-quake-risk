@@ -1,0 +1,96 @@
+{
+  "id": "2026-07-28_renesas_kawashiri",
+  "plant": "Renesas Kawashiri",
+  "company": "Renesas",
+  "country": "Japan",
+  "event": "2026 Kumamoto earthquake",
+  "start": "2026-07-28",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "struck the Kumamoto Region of Kumamoto Prefecture in Japan on July 28 (JST), Renesas suspended operations at the Kawashiri Factory (Kumamoto city, Kumamoto Prefecture) and Nishiki Factory (Kuma District, Kumamoto Prefecture)",
+      "url": "https://www.renesas.com/en/about/newsroom/impact-26-earthquake-kumamoto",
+      "language": "en",
+      "published": "2026-07-29"
+    }
+  ],
+  "days_stopped": {
+    "low": 7,
+    "high": 7,
+    "quotes": [
+      {
+        "text": "Following the phased resumption of production on August 4, the factory returned to its pre-earthquake production capacity (wafer input capacity) on the evening of August 23.",
+        "url": "https://www.renesas.com/en/about/newsroom/update-5-final-impact-2026-kumamoto-earthquake-renesas-operations",
+        "language": "en",
+        "published": "2026-08-24"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2026-08-04"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 26,
+    "high": 26,
+    "quotes": [
+      {
+        "text": "Following the phased resumption of production on August 4, the factory returned to its pre-earthquake production capacity (wafer input capacity) on the evening of August 23.",
+        "url": "https://www.renesas.com/en/about/newsroom/update-5-final-impact-2026-kumamoto-earthquake-renesas-operations",
+        "language": "en",
+        "published": "2026-08-24"
+      }
+    ],
+    "about": false,
+    "measures": "wafer starts",
+    "reached": "2026-08-23"
+  },
+  "forecasts": [
+    {
+      "low": 8,
+      "high": 8,
+      "quotes": [
+        {
+          "text": "production is expected to resume in phases beginning on August 5",
+          "url": "https://www.renesas.com/en/about/newsroom/impact-26-earthquake-kumamoto-2",
+          "language": "en",
+          "published": "2026-07-30"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    },
+    {
+      "low": 29,
+      "high": 29,
+      "quotes": [
+        {
+          "text": "production is scheduled to resume in phases beginning on August 5. Following the restart of production, Renesas aims to restore pre-earthquake production capacity (wafer input capacity) within approximately three weeks.",
+          "url": "https://www.renesas.com/en/about/newsroom/impact-26-earthquake-kumamoto-3",
+          "language": "en",
+          "published": "2026-07-31"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    },
+    {
+      "low": 28,
+      "high": 28,
+      "quotes": [
+        {
+          "text": "Ahead of schedule, phased production resumed today. Renesas continues to target restoring pre-earthquake production capacity (wafer input capacity) within approximately three weeks of the production restart.",
+          "url": "https://www.renesas.com/en/about/newsroom/impact-26-earthquake-kumamoto-4",
+          "language": "en",
+          "published": "2026-08-04"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": ""
+}

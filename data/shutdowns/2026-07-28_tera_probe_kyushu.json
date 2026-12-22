@@ -1,0 +1,65 @@
+{
+  "id": "2026-07-28_tera_probe_kyushu",
+  "plant": "Tera Probe Kyushu",
+  "company": "Tera Probe",
+  "country": "Japan",
+  "event": "2026 Kumamoto earthquake",
+  "start": "2026-07-28",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "2026年７月28日16時27分頃に熊本地方で発生した地震により",
+      "url": "https://www.teraprobe.com/cwp/wp-content/uploads/20260729.pdf",
+      "language": "ja",
+      "published": "2026-07-29"
+    },
+    {
+      "text": "熊本県葦北郡に立地する当社九州事業所の現時点の状況等に関して",
+      "url": "https://www.teraprobe.com/cwp/wp-content/uploads/20260729.pdf",
+      "language": "ja",
+      "published": "2026-07-29"
+    },
+    {
+      "text": "稼働再開に向けた準備を進めております",
+      "url": "https://www.teraprobe.com/cwp/wp-content/uploads/20260729.pdf",
+      "language": "ja",
+      "published": "2026-07-29"
+    }
+  ],
+  "days_stopped": {
+    "low": 3,
+    "high": 3,
+    "quotes": [
+      {
+        "text": "本日（７月31日）より一部生産設備の稼働を再開いたしました",
+        "url": "https://www.teraprobe.com/cwp/wp-content/uploads/20260731.pdf",
+        "language": "ja",
+        "published": "2026-07-31"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2026-07-31"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 16,
+    "high": 19,
+    "quotes": [
+      {
+        "text": "工場については、幸い大きな影響はなく、７月31日には一部の稼働を再開しました。その後も従業員の 協力を得ながら対応を進め、お盆の時期にはフル操業に戻っています。",
+        "url": "https://www.teraprobe.com/cwp/wp-content/uploads/20262Q__transcript.pdf",
+        "language": "ja",
+        "published": "2026-08-20"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "This plant tests chips and doesn't make them. The company said it was back to full by Obon, a holiday around 13 to 16 August."
+}

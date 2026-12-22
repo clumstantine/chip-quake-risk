@@ -1,0 +1,46 @@
+{
+  "id": "2016-08-31_sony_kumamoto",
+  "plant": "Sony Kumamoto",
+  "company": "Sony",
+  "country": "Japan",
+  "event": "31 August 2016 Kumamoto earthquake",
+  "start": "2016-08-31",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "The impact of the earthquakes that occurred at 7:46 PM (local time) on August 31 and at 6:33 AM (local time) on September 1, 2016",
+      "url": "https://www.sony.net/SonyInfo/News/Press/201609/16-079E/index.html",
+      "language": "en",
+      "published": "2016-09-01"
+    },
+    {
+      "text": "were halted in order to inspect the site's building and manufacturing equipment.",
+      "url": "https://www.sony.net/SonyInfo/News/Press/201609/16-079E/index.html",
+      "language": "en",
+      "published": "2016-09-01"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 3,
+      "high": 3,
+      "quotes": [
+        {
+          "text": "production is expected to resume during the morning of September 3, 2016.",
+          "url": "https://www.sony.net/SonyInfo/News/Press/201609/16-079E/index.html",
+          "language": "en",
+          "published": "2016-09-01"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "I found no notice that says when it really restarted, only when Sony expected it to."
+}

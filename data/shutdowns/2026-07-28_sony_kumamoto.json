@@ -1,0 +1,94 @@
+{
+  "id": "2026-07-28_sony_kumamoto",
+  "plant": "Sony Kumamoto",
+  "company": "Sony",
+  "country": "Japan",
+  "event": "2026 Kumamoto earthquake",
+  "start": "2026-07-28",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "Operations at Sony Semiconductor Manufacturing Corporation's Kumamoto Technology Center (located in Kikuyo-machi, Kumamoto Prefecture), were halted after the earthquake on July 28, and currently remain suspended.",
+      "url": "https://www.sony-semicon.com/en/info/2026/2026072901.html",
+      "language": "en",
+      "published": "2026-07-29"
+    }
+  ],
+  "days_stopped": {
+    "low": 7,
+    "high": 7,
+    "quotes": [
+      {
+        "text": "熊本県菊陽町の画像センサー工場について１９日に地震前と同水準の生産体制に復帰したと明らかにした。７月２８日の地震後に稼働を一時停止した後、今月４日から段階的に操業を再開していた。",
+        "url": "https://www.yomiuri.co.jp/local/kyushu/news/20260820-GYS1T00027",
+        "language": "ja",
+        "published": "2026-08-20"
+      },
+      {
+        "text": "Operations gradually resumed starting August 4, and by August 19, production levels returned to pre-earthquake levels.",
+        "url": "https://www.ajupress.com/view/20261119112070665",
+        "language": "en",
+        "published": "2026-11-19"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2026-08-04"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 22,
+    "high": 22,
+    "quotes": [
+      {
+        "text": "熊本県菊陽町の画像センサー工場について１９日に地震前と同水準の生産体制に復帰したと明らかにした。７月２８日の地震後に稼働を一時停止した後、今月４日から段階的に操業を再開していた。",
+        "url": "https://www.yomiuri.co.jp/local/kyushu/news/20260820-GYS1T00027",
+        "language": "ja",
+        "published": "2026-08-20"
+      },
+      {
+        "text": "Operations gradually resumed starting August 4, and by August 19, production levels returned to pre-earthquake levels.",
+        "url": "https://www.ajupress.com/view/20261119112070665",
+        "language": "en",
+        "published": "2026-11-19"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2026-08-19"
+  },
+  "forecasts": [
+    {
+      "low": 7,
+      "high": 7,
+      "quotes": [
+        {
+          "text": "the site is scheduled to resume operations in stages beginning August 4, 2026.",
+          "url": "https://www.sony-semicon.com/en/info/2026/2026073101.html",
+          "language": "en",
+          "published": "2026-07-31"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    },
+    {
+      "low": 14,
+      "high": 23,
+      "quotes": [
+        {
+          "text": "The Kumamoto Technology Center is expected to return to its pre-earthquake operating level by mid-August 2026.",
+          "url": "https://www.sony-semicon.com/en/info/2026/2026073101.html",
+          "language": "en",
+          "published": "2026-07-31"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "The dates come from newspapers. I didn't find Sony's own final notice."
+}

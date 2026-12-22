@@ -1,0 +1,59 @@
+{
+  "id": "2018-03-09_samsung_pyeongtaek",
+  "plant": "Samsung Pyeongtaek",
+  "company": "Samsung",
+  "country": "South Korea",
+  "event": "2018 Pyeongtaek power cut",
+  "start": "2018-03-09",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "지난 9일 오전 11시30분 경기 평택 삼성전자 반도체 공장에서 발생한 정전으로",
+      "url": "https://ir.newspim.com/news/view/20180316000062",
+      "language": "ko",
+      "published": "2018-03-16"
+    }
+  ],
+  "days_stopped": {
+    "low": 0.02,
+    "high": 0.02,
+    "quotes": [
+      {
+        "text": "30여 분만에 공장 가동을 재개했다",
+        "url": "https://ir.newspim.com/news/view/20180316000062",
+        "language": "ko",
+        "published": "2018-03-16"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0.02,
+    "high": 7,
+    "quotes": [
+      {
+        "text": "현재는 큰 문제없이 공장이 정상 가동되고 있다",
+        "url": "https://ir.newspim.com/news/view/20180316000062",
+        "language": "ko",
+        "published": "2018-03-16"
+      },
+      {
+        "text": "30여 분만에 공장 가동을 재개했다",
+        "url": "https://ir.newspim.com/news/view/20180316000062",
+        "language": "ko",
+        "published": "2018-03-16"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "Stopped for just over 30 minutes. A week later the company said it was running normally, without saying since when."
+}

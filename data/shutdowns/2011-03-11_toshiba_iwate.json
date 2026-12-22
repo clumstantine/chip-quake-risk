@@ -1,0 +1,80 @@
+{
+  "id": "2011-03-11_toshiba_iwate",
+  "plant": "Toshiba Iwate",
+  "company": "Toshiba",
+  "country": "Japan",
+  "event": "2011 Tohoku earthquake",
+  "start": "2011-03-11",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "（第3 報）東北地方太平洋沖地震に伴う当社の対応について",
+      "url": "https://www.global.toshiba/content/dam/toshiba/migration/corp/irAssets/about/ir/jp/news/20110401.pdf",
+      "language": "ja",
+      "published": "2011-04-01"
+    },
+    {
+      "text": "においても、震度 6 弱(構内最大加速度827Gal)の揺れに見舞われ",
+      "url": "https://toshiba.semicon-storage.com/content/dam/toshiba-ss-v3/apc/ja/company/technical-review/pdf/bcp_jp.pdf",
+      "language": "ja",
+      "published": "2025-01-01"
+    }
+  ],
+  "days_stopped": {
+    "low": 38,
+    "high": 38,
+    "quotes": [
+      {
+        "text": "東日本大震災に伴う当社の対応について（４月１８日現在）",
+        "url": "https://www.global.toshiba/jp/news/corporate/2011/04/pr1801.html",
+        "language": "ja",
+        "published": "2011-04-18"
+      },
+      {
+        "text": "岩手県北上市にある半導体製造子会社の岩手東芝エレクトロニクスでは、本日から一部生産を再開しました。",
+        "url": "https://www.global.toshiba/jp/news/corporate/2011/04/pr1801.html",
+        "language": "ja",
+        "published": "2011-04-18"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2011-04-18"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 80,
+    "high": 80,
+    "quotes": [
+      {
+        "text": "被災前の稼働率に回復するまでに80 日間を要し",
+        "url": "https://toshiba.semicon-storage.com/content/dam/toshiba-ss-v3/apc/ja/company/technical-review/pdf/bcp_jp.pdf",
+        "language": "ja",
+        "published": "2025-01-01"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "forecasts": [
+    {
+      "low": 31,
+      "high": 31,
+      "quotes": [
+        {
+          "text": "岩手東芝エレクトロニクス株式会社では、 ４月１ １日から一部ラインで生産を再開します。",
+          "url": "https://www.global.toshiba/content/dam/toshiba/migration/corp/irAssets/about/ir/jp/news/20110401.pdf",
+          "language": "ja",
+          "published": "2011-04-01"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Iwate Toshiba Electronics in Kitakami. The 80 days come from a company paper of 2025, dated only by year. It gave up on repairing an older line for smaller wafers."
+}

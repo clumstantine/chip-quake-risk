@@ -1,0 +1,63 @@
+{
+  "id": "2024-04-03_nanya_fab_3a",
+  "plant": "Nanya Fab 3A",
+  "company": "Nanya",
+  "country": "Taiwan",
+  "event": "2024 Hualien earthquake",
+  "start": "2024-04-03",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "台灣時間113年4月3日上午7時58分於花蓮發生芮氏規模7.2級地震",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b2b8ca44-0820-49c8-9343-bda2ceb00e2d",
+      "language": "zh",
+      "published": "2024-04-10"
+    },
+    {
+      "text": "以位於新北的南亞科Fab 3A及美光（Micron）林口廠受地震影響較大",
+      "url": "https://www.ctee.com.tw/news/20240405700208-430201",
+      "language": "zh",
+      "published": "2024-04-05"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 2,
+    "high": 7,
+    "quotes": [
+      {
+        "text": "2024.04.05 09:36",
+        "url": "https://www.ctee.com.tw/news/20240405700208-430201",
+        "language": "zh",
+        "published": "2024-04-05"
+      },
+      {
+        "text": "仍需數日時間完全恢復運作",
+        "url": "https://www.ctee.com.tw/news/20240405700208-430201",
+        "language": "zh",
+        "published": "2024-04-05"
+      },
+      {
+        "text": "事實發生日:113/04/10",
+        "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b2b8ca44-0820-49c8-9343-bda2ceb00e2d",
+        "language": "zh",
+        "published": "2024-04-10"
+      },
+      {
+        "text": "生產廠部分設備當機及晶圓受損，經全面性安全檢查及復機，目前已恢復正常生產",
+        "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b2b8ca44-0820-49c8-9343-bda2ceb00e2d",
+        "language": "zh",
+        "published": "2024-04-10"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "Not yet back on 5 April, and back by the time of the company's notice on 10 April."
+}

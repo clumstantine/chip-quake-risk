@@ -1,0 +1,65 @@
+{
+  "id": "2016-04-14_sony_kumamoto",
+  "plant": "Sony Kumamoto",
+  "company": "Sony",
+  "country": "Japan",
+  "event": "2016 Kumamoto earthquake",
+  "start": "2016-04-14",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "Due to the earthquake of April 14 and subsequent earthquakes in the Kumamoto region, the following Sony Group manufacturing sites have been affected:",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/201604/16-039E",
+      "language": "en",
+      "published": "2016-04-18"
+    },
+    {
+      "text": "were halted after the earthquake on April 14, and currently remain suspended.",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/201604/16-039E",
+      "language": "en",
+      "published": "2016-04-18"
+    }
+  ],
+  "days_stopped": {
+    "low": 25,
+    "high": 25,
+    "quotes": [
+      {
+        "text": "後工程の一部である測定工程については、2016年5月9日より段階的に稼動を再開しており",
+        "url": "https://www.sony.com/ja/SonyInfo/News/Press/201605/16-049",
+        "language": "ja",
+        "published": "2016-05-13"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2016-05-09"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 96,
+    "high": 108,
+    "quotes": [
+      {
+        "text": "ラインがすべて稼働し たのは 7 月末で、これをフル操業と発表している。被災後 96 日かかった。",
+        "url": "https://www.bousai.go.jp/kyoiku/kigyou/topics/pdf/kumamoto_report.pdf",
+        "language": "ja",
+        "published": "2017-03-01"
+      },
+      {
+        "text": "full utilization on a wafer input basis was reached by the end of July 2016",
+        "url": "https://www.sony.com/en/SonyInfo/IR/library/Sony_Quarterly_Securities_Report_2016Q2.pdf",
+        "language": "en",
+        "published": "2016-11-08"
+      }
+    ],
+    "about": false,
+    "measures": "wafer starts",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "Testing restarted first. Wafer processing followed on 21 May (day 37). Shipments were back to normal around the end of September (about day 169)."
+}

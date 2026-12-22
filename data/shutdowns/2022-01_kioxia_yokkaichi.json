@@ -1,0 +1,45 @@
+{
+  "id": "2022-01_kioxia_yokkaichi",
+  "plant": "Kioxia Yokkaichi",
+  "company": "Kioxia",
+  "country": "Japan",
+  "event": "2022 Kioxia contamination",
+  "start": "2022-01-01",
+  "start_precision": "month",
+  "cause": "contamination",
+  "evidence": [
+    {
+      "text": "in late January, contamination of the material used in its manufacturing processes is suspected to have occurred at its Yokkaichi Plant in Mie prefecture and its Kitakami Plant in Iwate prefecture",
+      "url": "https://www.kioxia.com/en-jp/about/news/2022/20220210-1.html",
+      "language": "en",
+      "published": "2022-02-10"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 21,
+    "high": 38,
+    "quotes": [
+      {
+        "text": "The company’s Yokkaichi and Kitakami flash memory manufacturing plants were restored to normal operations as of late February.",
+        "url": "https://apac.kioxia.com/en-apac/about/news/2022/20220303-1.html",
+        "language": "en",
+        "published": "2022-03-03"
+      },
+      {
+        "text": "The manufacturing plants ramped back to full production in late February.",
+        "url": "https://www.kioxia.com/content/dam/kioxia-hd/en-jp/about/asset/Financial-Results-FY2021-4Q-en.pdf",
+        "language": "en",
+        "published": "2022-05-13"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "It affected part of the 3D flash memory output. The company says only \"late January\" and \"late February\", so this is the shortest and longest gap between them. On 3 March it still wrote of ramping back to full production."
+}

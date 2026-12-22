@@ -1,0 +1,54 @@
+{
+  "id": "2021-04-14_tsmc_fab_14_p7",
+  "plant": "TSMC Fab 14 P7",
+  "company": "TSMC",
+  "country": "Taiwan",
+  "event": "2021 Tainan power cut",
+  "start": "2021-04-14",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "南科昨（14）日Fab14 P7廠區因鄰近工程不慎挖斷管線造成跳電",
+      "url": "https://www.trendforce.com.tw/presscenter/news/20210415-10760.html",
+      "language": "zh",
+      "published": "2021-04-15"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "所有機台系統都維持供電狀態，沒有造成全面性的停機",
+        "url": "https://ieknet.iek.org.tw/ieknews/news_more.aspx?nsl_id=c405df2533fe4140af386ddcfa978b9c",
+        "language": "zh",
+        "published": "2021-04-17"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 2,
+      "high": 7,
+      "quotes": [
+        {
+          "text": "依據過往半導體工廠跳電事件經驗判斷，普遍需要2~7天進行設備重新校正",
+          "url": "https://www.trendforce.com.tw/presscenter/news/20210415-10760.html",
+          "language": "zh",
+          "published": "2021-04-15"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "analyst"
+    }
+  ],
+  "checks": [],
+  "notes": "Builders nearby cut a power cable. Backup power kept the tools on, so the fab never fully stopped, but thousands of wafers were lost."
+}

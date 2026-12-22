@@ -1,0 +1,122 @@
+{
+  "id": "2021-03-19_renesas_naka_n3",
+  "plant": "Renesas Naka N3",
+  "company": "Renesas",
+  "country": "Japan",
+  "event": "2021 Naka plant fire",
+  "start": "2021-03-19",
+  "start_precision": "day",
+  "cause": "fire",
+  "evidence": [
+    {
+      "text": "a fire on March 19, 2021 at part of the processes in the N3 Building (300mm line) of Naka Factory",
+      "url": "https://www.renesas.com/en/about/press-room/update-6-notice-regarding-semiconductor-manufacturing-factory-naka-factory-fire",
+      "language": "en",
+      "published": "2021-04-19"
+    }
+  ],
+  "days_stopped": {
+    "low": 29,
+    "high": 29,
+    "quotes": [
+      {
+        "text": "As of 9:00 am April 17, 2021, production restarted at the N3 Building.",
+        "url": "https://www.renesas.com/en/about/press-room/update-6-notice-regarding-semiconductor-manufacturing-factory-naka-factory-fire",
+        "language": "en",
+        "published": "2021-04-19"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2021-04-17"
+  },
+  "days_to_50": {
+    "low": 29,
+    "high": 73,
+    "quotes": [
+      {
+        "text": "As of April 17, 2021, our production capacity is just under 10% in comparison to the production capacity before the occurrence of the fire.",
+        "url": "https://www.renesas.com/en/about/press-room/update-6-notice-regarding-semiconductor-manufacturing-factory-naka-factory-fire",
+        "language": "en",
+        "published": "2021-04-19"
+      },
+      {
+        "text": "has recovered to 88% as of the end of May in comparison to the production capacity before the occurrence of the fire.",
+        "url": "https://www.renesas.com/en/about/press-room/update-9-notice-regarding-semiconductor-manufacturing-factory-naka-factory-fire-production-capacity",
+        "language": "en",
+        "published": "2021-06-01"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_90": {
+    "low": 73,
+    "high": 97,
+    "quotes": [
+      {
+        "text": "has recovered to 88% as of the end of May in comparison to the production capacity before the occurrence of the fire.",
+        "url": "https://www.renesas.com/en/about/press-room/update-9-notice-regarding-semiconductor-manufacturing-factory-naka-factory-fire-production-capacity",
+        "language": "en",
+        "published": "2021-06-01"
+      },
+      {
+        "text": "the production level of the N3 Building has returned to 100% of the pre-fire level as of the evening of June 24.",
+        "url": "https://www.renesas.com/en/about/press-room/update-10-notice-regarding-semiconductor-manufacturing-factory-naka-factory-fire-production-capacity",
+        "language": "en",
+        "published": "2021-06-25"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_full": {
+    "low": 97,
+    "high": 97,
+    "quotes": [
+      {
+        "text": "the production level of the N3 Building has returned to 100% of the pre-fire level as of the evening of June 24.",
+        "url": "https://www.renesas.com/en/about/press-room/update-10-notice-regarding-semiconductor-manufacturing-factory-naka-factory-fire-production-capacity",
+        "language": "en",
+        "published": "2021-06-25"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2021-06-24"
+  },
+  "forecasts": [
+    {
+      "low": 42,
+      "high": 42,
+      "quotes": [
+        {
+          "text": "We aim to recover the capacity to 30% by the end of this week, 50% by the end of April and return to 100% by the end of May.",
+          "url": "https://www.renesas.com/en/about/press-room/update-6-notice-regarding-semiconductor-manufacturing-factory-naka-factory-fire",
+          "language": "en",
+          "published": "2021-04-19"
+        }
+      ],
+      "milestone": "days_to_50",
+      "made_by": "company"
+    },
+    {
+      "low": 73,
+      "high": 73,
+      "quotes": [
+        {
+          "text": "We aim to recover the capacity to 30% by the end of this week, 50% by the end of April and return to 100% by the end of May.",
+          "url": "https://www.renesas.com/en/about/press-room/update-6-notice-regarding-semiconductor-manufacturing-factory-naka-factory-fire",
+          "language": "en",
+          "published": "2021-04-19"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Only the N3 building, which makes chips on 300 mm wafers. Capacity was just under 10% on 17 April and 88% at the end of May, so 50% and 90% came somewhere between."
+}

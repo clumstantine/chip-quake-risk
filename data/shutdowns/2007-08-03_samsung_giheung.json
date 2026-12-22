@@ -1,0 +1,80 @@
+{
+  "id": "2007-08-03_samsung_giheung",
+  "plant": "Samsung Giheung",
+  "company": "Samsung",
+  "country": "South Korea",
+  "event": "2007 Giheung power cut",
+  "start": "2007-08-03",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "세계 최대 반도체 생산공장인 삼성전자 기흥사업장에서 3일 오후 정전 사고가 일어나 일부 생산라인의 가동이 중단됐다.",
+      "url": "https://www.hani.co.kr/arti/economy/economy_general/226764.html",
+      "language": "ko",
+      "published": "2007-08-03"
+    }
+  ],
+  "days_stopped": {
+    "low": 0.9,
+    "high": 0.9,
+    "quotes": [
+      {
+        "text": "3일 오후 2시30분 기흥공장내 변전소 설비 고장으로 발생한 정전 사고로 K2 지역 6개 라인이 멈춘 지 21시간30분 만이다.",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1000294050",
+        "language": "ko",
+        "published": "2007-08-05"
+      },
+      {
+        "text": "21시간30분. 삼성전자 기흥공장 6개 라인이 정전으로 멈춘 뒤 다시 가동되기까지 걸린 시간이다.",
+        "url": "https://www.joongang.co.kr/article/2816063",
+        "language": "ko",
+        "published": "2007-08-05"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2007-08-04"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0.9,
+    "high": 0.9,
+    "quotes": [
+      {
+        "text": "3일 오후 2시30분 기흥공장내 변전소 설비 고장으로 발생한 정전 사고로 K2 지역 6개 라인이 멈춘 지 21시간30분 만이다.",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1000294050",
+        "language": "ko",
+        "published": "2007-08-05"
+      },
+      {
+        "text": "4일 정오부터 평일처럼 정상가동되고 있다",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1000294050",
+        "language": "ko",
+        "published": "2007-08-05"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2007-08-04"
+  },
+  "forecasts": [
+    {
+      "low": 1,
+      "high": 2,
+      "quotes": [
+        {
+          "text": "12인치 라인 복구(재가동)에는 하루, 늦어도 이틀을 넘기지 않을 것",
+          "url": "https://www.hani.co.kr/arti/economy/economy_general/226764.html",
+          "language": "ko",
+          "published": "2007-08-03"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Six lines in the K2 area stopped for 21.5 hours. The rest of the site kept running."
+}

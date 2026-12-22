@@ -1,0 +1,53 @@
+{
+  "id": "2025-01-21_umc_tainan",
+  "plant": "UMC Tainan",
+  "company": "UMC",
+  "country": "Taiwan",
+  "event": "2025 Chiayi earthquake",
+  "start": "2025-01-21",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "嘉義縣大埔鄉21日凌晨發生芮氏規模6.4地震，南部科學園區各廠商迅速啟動應變機制，採取停機檢修及人員疏散措施。",
+      "url": "https://www.cna.com.tw/news/afe/202501240176.aspx",
+      "language": "zh",
+      "published": "2025-01-24"
+    }
+  ],
+  "days_stopped": {
+    "low": 3,
+    "high": 3,
+    "quotes": [
+      {
+        "text": "園區內主要廠商的產線均已大致恢復正常運作，包括台積電於1月23日大致完成復原，聯電於今天復工",
+        "url": "https://www.cna.com.tw/news/afe/202501240176.aspx",
+        "language": "zh",
+        "published": "2025-01-24"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2025-01-24"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 3,
+    "high": 3,
+    "quotes": [
+      {
+        "text": "園區內主要廠商的產線均已大致恢復正常運作，包括台積電於1月23日大致完成復原，聯電於今天復工",
+        "url": "https://www.cna.com.tw/news/afe/202501240176.aspx",
+        "language": "zh",
+        "published": "2025-01-24"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": "2025-01-24"
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "According to the science park's managers, who said lines there had largely returned to normal on the day UMC restarted."
+}

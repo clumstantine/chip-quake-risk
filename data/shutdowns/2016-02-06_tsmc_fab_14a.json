@@ -1,0 +1,80 @@
+{
+  "id": "2016-02-06_tsmc_fab_14a",
+  "plant": "TSMC Fab 14A",
+  "company": "TSMC",
+  "country": "Taiwan",
+  "event": "2016 Meinong earthquake",
+  "start": "2016-02-06",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "2月6日凌晨規模6.4級的高雄美濃地震，不但造成台南慘重災情，台積電位於台南科學園區的14A廠，更因此停工7天。",
+      "url": "https://www.cw.com.tw/article/5074578",
+      "language": "zh",
+      "published": "2016-02-16"
+    },
+    {
+      "text": "the earthquake that struck southern Taiwan on February 6, 2016",
+      "url": "https://pr.tsmc.com/english/news/1883",
+      "language": "en",
+      "published": "2016-02-17"
+    }
+  ],
+  "days_stopped": {
+    "low": 7,
+    "high": 7,
+    "quotes": [
+      {
+        "text": "台積電位於台南科學園區的14A廠，更因此停工7天。",
+        "url": "https://www.cw.com.tw/article/5074578",
+        "language": "zh",
+        "published": "2016-02-16"
+      },
+      {
+        "text": "花了約一週才復工",
+        "url": "https://ec.ltn.com.tw/article/paper/958214",
+        "language": "zh",
+        "published": "2016-02-16"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 7,
+    "high": 7,
+    "quotes": [
+      {
+        "text": "直到13日才完全恢復產能。",
+        "url": "https://www.cw.com.tw/article/5074578",
+        "language": "zh",
+        "published": "2016-02-16"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2016-02-13"
+  },
+  "forecasts": [
+    {
+      "low": 2,
+      "high": 3,
+      "quotes": [
+        {
+          "text": "預計超過95％機台可在2～3天內完全恢復至正常運作",
+          "url": "https://www.ctee.com.tw/news/20160207700001-439901",
+          "language": "zh",
+          "published": "2016-02-07"
+        }
+      ],
+      "milestone": "days_to_90",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "The dates come from a magazine and a newspaper. TSMC gave none. On 17 February it said this fab's equipment would take longer to recover than it first estimated, and that wafers would arrive 10 to 50 days late."
+}

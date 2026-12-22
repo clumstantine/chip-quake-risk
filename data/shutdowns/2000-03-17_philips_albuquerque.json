@@ -1,0 +1,63 @@
+{
+  "id": "2000-03-17_philips_albuquerque",
+  "plant": "Philips Albuquerque",
+  "company": "Philips",
+  "country": "United States",
+  "event": "2000 Albuquerque plant fire",
+  "start": "2000-03-17",
+  "start_precision": "day",
+  "cause": "fire",
+  "evidence": [
+    {
+      "text": "About 8 p.m. on March 17, 2000, a lightning bolt struck a high-voltage electricity line in New Mexico.",
+      "url": "https://ptgmedia.pearsoncmg.com/images/9780137126651/samplepages/0137126654_Sample.pdf",
+      "language": "en",
+      "published": "2008-08-01"
+    },
+    {
+      "text": "a fire broke out in a fabrication line of the Royal Philips Elec-tronics radio frequency chip manufacturing plant in Albuquerque.",
+      "url": "https://ptgmedia.pearsoncmg.com/images/9780137126651/samplepages/0137126654_Sample.pdf",
+      "language": "en",
+      "published": "2008-08-01"
+    }
+  ],
+  "days_stopped": {
+    "low": 21,
+    "high": 42,
+    "quotes": [
+      {
+        "text": "which shut down a fully loaded 8-inch frontend last spring for about six weeks",
+        "url": "https://www.edn.com/philips-plans-300-mm-fab-as-part-of-new-manufacturing-strategy/",
+        "language": "en",
+        "published": "2000-10-06"
+      },
+      {
+        "text": "was forced to stop production for six weeks",
+        "url": "https://www.businessinsurance.com/ericsson-filing/",
+        "language": "en",
+        "published": "2000-10-08"
+      },
+      {
+        "text": "ultimately, the plant remained out of action for six weeks.",
+        "url": "https://ptgmedia.pearsoncmg.com/images/9780137126651/samplepages/0137126654_Sample.pdf",
+        "language": "en",
+        "published": "2008-08-01"
+      },
+      {
+        "text": "Two production lines were stopped for three weeks and were unable to reach normal capacity for months.",
+        "url": "https://assets.lloyds.com/media/a9c682f9-3e04-4397-9bf2-370f0f581dfa/Lloyds_Futureset_LooseConnections_SemiconductorSectorAnalysis_PartTwo.pdf",
+        "language": "en",
+        "published": "2023-03-16"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "Sources disagree: Lloyd's says three weeks, the others say six. Philips first told customers it would take about a week, but that was only reported years later."
+}

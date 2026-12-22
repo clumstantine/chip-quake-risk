@@ -1,0 +1,45 @@
+{
+  "id": "2011-03-11_elpida_akita",
+  "plant": "Elpida Akita",
+  "company": "Elpida",
+  "country": "Japan",
+  "event": "2011 Tohoku earthquake",
+  "start": "2011-03-11",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "同拠点では、2011年3月11日に発生した東日本巨大地震に伴う停電により、操業を停止していた。",
+      "url": "https://xtech.nikkei.com/dm/article/NEWS/20110317/190415",
+      "language": "ja",
+      "published": "2011-03-17"
+    }
+  ],
+  "days_stopped": {
+    "low": 5,
+    "high": 5,
+    "quotes": [
+      {
+        "text": "3月16日から段階的に電源供給が開始されたことを受けて、順次生産を再開した。",
+        "url": "https://xtech.nikkei.com/dm/article/NEWS/20110317/190415",
+        "language": "ja",
+        "published": "2011-03-17"
+      },
+      {
+        "text": "3月11日に発生した東北地方太平洋沖地震に伴う停電で操業を停止していた秋田エルピーダメモリでの生産を順次再開していると発表した。",
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/1103/17/news090.html",
+        "language": "ja",
+        "published": "2011-03-17"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2011-03-16"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "This plant packages and tests chips. The quake cut its power, but its equipment wasn't damaged."
+}

@@ -1,0 +1,120 @@
+{
+  "id": "2021-02-16_samsung_austin",
+  "plant": "Samsung Austin",
+  "company": "Samsung",
+  "country": "United States",
+  "event": "2021 Texas winter storm",
+  "start": "2021-02-16",
+  "start_precision": "day",
+  "cause": "storm",
+  "evidence": [
+    {
+      "text": "Samsung Austin Semiconductor gradually halted its operations around 1p.m. on February 16, as ordered by Austin Energy",
+      "url": "https://www.electronicsweekly.com/news/business/power-outage-shuts-samsung-austin-plant-2021-02",
+      "language": "en",
+      "published": "2021-02-17"
+    },
+    {
+      "text": "The announcement came after storms hit Texas, Tennessee, Kentucky and Louisiana.",
+      "url": "https://www.electronicsweekly.com/news/business/power-outage-shuts-samsung-austin-plant-2021-02",
+      "language": "en",
+      "published": "2021-02-17"
+    }
+  ],
+  "days_stopped": {
+    "low": 28,
+    "high": 40,
+    "quotes": [
+      {
+        "text": "This is the first time in Samsung's history that a chip plant halted production for a month.",
+        "url": "https://en.yna.co.kr/view/AEN20210317003151320",
+        "language": "en",
+        "published": "2021-03-17"
+      },
+      {
+        "text": "Our plant in Austin, Texas, has entered the normal stage of production from last week",
+        "url": "https://en.yna.co.kr/view/AEN20210330007100320",
+        "language": "en",
+        "published": "2021-03-30"
+      },
+      {
+        "text": "Samsung's Austin fab was offline for more than a month after it was shut down due to power outages during the freeze.",
+        "url": "https://www.statesman.com/story/business/2021/04/30/austin-fab-shutdown-during-texas-freeze-cost-samsung-millions/4891405001",
+        "language": "en",
+        "published": "2021-04-30"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": {
+    "low": 43,
+    "high": 43,
+    "quotes": [
+      {
+        "text": "the company was able to restore 90% of production by March 31.",
+        "url": "https://www.statesman.com/story/business/2021/04/30/austin-fab-shutdown-during-texas-freeze-cost-samsung-millions/4891405001",
+        "language": "en",
+        "published": "2021-04-30"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2021-03-31"
+  },
+  "days_to_full": {
+    "low": 44,
+    "high": 72,
+    "quotes": [
+      {
+        "text": "In the second quarter, we fully normalized the production line in Austin",
+        "url": "https://www.statesman.com/story/business/2021/04/30/austin-fab-shutdown-during-texas-freeze-cost-samsung-millions/4891405001",
+        "language": "en",
+        "published": "2021-04-30"
+      },
+      {
+        "text": "Samsung said the Austin factory was now fully normalized, achieving a 90 percent production level, March 31.",
+        "url": "https://www.koreatimes.co.kr/business/tech-science/20210429/w400-bil-losses-incurred-from-austin-fab-shutdown-samsung",
+        "language": "en",
+        "published": "2021-04-29"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [
+    {
+      "low": 57,
+      "high": null,
+      "quotes": [
+        {
+          "text": "at least four to six weeks are needed for the Texas factory to resume its operations at a normal level",
+          "url": "https://en.yna.co.kr/view/AEN20210317003151320",
+          "language": "en",
+          "published": "2021-03-17"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "analyst"
+    },
+    {
+      "low": 49,
+      "high": 56,
+      "quotes": [
+        {
+          "text": "Industry insiders now expect that Samsung's Austin plant may resume production at normal rates within one or two weeks.",
+          "url": "https://en.yna.co.kr/view/AEN20210330007100320",
+          "language": "en",
+          "published": "2021-03-30"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "other"
+    }
+  ],
+  "checks": [],
+  "notes": "Power and water failed in a winter storm. Test runs began in early March and aren't counted as a restart. The company never gave a restart date."
+}

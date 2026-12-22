@@ -1,0 +1,51 @@
+{
+  "id": "2026-07-28_jasm_kumamoto",
+  "plant": "JASM Kumamoto",
+  "company": "TSMC",
+  "country": "Japan",
+  "event": "2026 Kumamoto earthquake",
+  "start": "2026-07-28",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "7月28日に熊本県で発生した地震で同工場は震度5強を観測し、製造装置の検査や調整を続けていた。",
+      "url": "https://www.nikkei.com/article/DGXZQOGM039O70T00C26A8000000/",
+      "language": "ja",
+      "published": "2026-08-03"
+    },
+    {
+      "text": "熊本地震の影響で一時生産を停止していた熊本第１工場（熊本県菊陽町）について、同日までに通常の生産体制に復帰したと明らかにした。",
+      "url": "https://www.yomiuri.co.jp/local/kyushu/news/20260804-GYS1T00011/",
+      "language": "ja",
+      "published": "2026-08-04"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 6,
+    "high": 6,
+    "quotes": [
+      {
+        "text": "3日までに熊本工場（熊本県菊陽町）の生産を地震前の水準まで復旧した。",
+        "url": "https://www.nikkei.com/article/DGXZQOGM039O70T00C26A8000000/",
+        "language": "ja",
+        "published": "2026-08-03"
+      },
+      {
+        "text": "JASM announced it returned to normal production six days after the quake, on August 3.",
+        "url": "https://www.ajupress.com/view/20261119112070665",
+        "language": "en",
+        "published": "2026-11-19"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2026-08-03"
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "TSMC's first fab in Kumamoto. Some papers say \"by 3 August\", so it could have been a little sooner. None says when it first restarted."
+}

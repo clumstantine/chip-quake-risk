@@ -1,0 +1,122 @@
+{
+  "id": "2011-03-11_renesas_naka",
+  "plant": "Renesas Naka",
+  "company": "Renesas",
+  "country": "Japan",
+  "event": "2011 Tohoku earthquake",
+  "start": "2011-03-11",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "the impact of the earthquake in northern Japan on March 11",
+      "url": "https://www.renesas.com/en/about/newsroom/regarding-impact-march-11-earthquake-renesas-electronics-operations-and-its-response-blackouts",
+      "language": "en",
+      "published": "2011-03-14"
+    },
+    {
+      "text": "The Group has confirmed that seven out of 22 of its factories in Japan have temporarily shut down production.",
+      "url": "https://www.renesas.com/en/about/newsroom/regarding-impact-march-11-earthquake-renesas-electronics-operations-and-its-response-blackouts",
+      "language": "en",
+      "published": "2011-03-14"
+    },
+    {
+      "text": "Renesas Electronics, Naka Factory (Front-end line),Hitachinaka-shi, Ibaragi",
+      "url": "https://www.renesas.com/en/about/newsroom/regarding-impact-march-11-earthquake-renesas-electronics-operations-and-its-response-blackouts",
+      "language": "en",
+      "published": "2011-03-14"
+    }
+  ],
+  "days_stopped": {
+    "low": 82,
+    "high": 82,
+    "quotes": [
+      {
+        "text": "Renesas succeeded in resuming mass production of both the 200-mm (8-inch) and 300-mm wafer fabrication lines from June 1 and June 6, respectively, as scheduled.",
+        "url": "https://www.renesas.com/en/about/newsroom/update-3-renesas-electronics-announces-resumption-wafer-lines-production-naka-factory-moves-schedule-0",
+        "language": "en",
+        "published": "2011-06-10"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2011-06-01"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": {
+    "low": 174,
+    "high": 203,
+    "quotes": [
+      {
+        "text": "In September, the Naka plant reached 90 percent of its original capacity.",
+        "url": "https://www.designnews.com/industry/renesas-recounts-japan-earthquake-recovery",
+        "language": "en",
+        "published": "2011-10-05"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_full": {
+    "low": 184,
+    "high": 193,
+    "quotes": [
+      {
+        "text": "By mid-September, by supplementing product shipments with products procured elsewhere, the Naka Factory recovered to pre-disaster ship-ment levels.",
+        "url": "https://www.renesas.com/en/document/rep/csr-and-environment-report-2011",
+        "language": "en",
+        "published": "2011-10-17"
+      }
+    ],
+    "about": true,
+    "measures": "shipments",
+    "reached": null
+  },
+  "forecasts": [
+    {
+      "low": 142,
+      "high": 142,
+      "quotes": [
+        {
+          "text": "The company now expects the production capacity at a wafer input base of both lines to return to that of pre-earthquake levels at the end of July.",
+          "url": "https://www.renesas.com/en/about/newsroom/update-2-renesas-electronics-announces-schedule-resumption-operation-naka-factory",
+          "language": "en",
+          "published": "2011-05-11"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    },
+    {
+      "low": 234,
+      "high": 234,
+      "quotes": [
+        {
+          "text": "Renesas Electronics expects it will be capable of restoring supply to that of pre-earthquake levels by the end of October with additional supply from other factories and outside foundries that started in April.",
+          "url": "https://www.renesas.com/en/about/newsroom/update-2-renesas-electronics-announces-schedule-resumption-operation-naka-factory",
+          "language": "en",
+          "published": "2011-05-11"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    },
+    {
+      "low": 203,
+      "high": 203,
+      "quotes": [
+        {
+          "text": "Renesas now expects it will be capable of significantly moving up the schedule of when the shipment capacity will return to that of pre-earthquake levels with additional supply from other factories and outside foundries, from the end of October to the end of September.",
+          "url": "https://www.renesas.com/en/about/newsroom/update-3-renesas-electronics-announces-resumption-wafer-lines-production-naka-factory-moves-schedule-0",
+          "language": "en",
+          "published": "2011-06-10"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Test production began on 23 April (day 43), which isn't counted as a restart. The 300 mm line restarted on 6 June (day 87). Full means shipments, with help from other plants and outside suppliers. The plant itself was at 90% in September."
+}

@@ -1,0 +1,86 @@
+{
+  "id": "2026-07-28_mitsubishi_electric_kumamoto",
+  "plant": "Mitsubishi Electric Kumamoto",
+  "company": "Mitsubishi Electric",
+  "country": "Japan",
+  "event": "2026 Kumamoto earthquake",
+  "start": "2026-07-28",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "following the “2026 Kumamoto Earthquake,” which occurred mainly in Kumamoto Prefecture on July 28, 2026.",
+      "url": "https://www.mitsubishielectric.com/en/notice/2026/0729/",
+      "language": "en",
+      "published": "2026-07-30"
+    },
+    {
+      "text": "三菱電機は、熊本県合志、菊池両市のパワー半導体工場について、８月中に通常の生産体制に戻るとの見通しを示した。",
+      "url": "https://www.yomiuri.co.jp/local/kyushu/news/20260804-GYS1T00011/",
+      "language": "ja",
+      "published": "2026-08-04"
+    }
+  ],
+  "days_stopped": {
+    "low": 2,
+    "high": 2,
+    "quotes": [
+      {
+        "text": "Production operations have been resumed sequentially from the afternoon of July 30 in processes where equipment startup has been completed.",
+        "url": "https://www.mitsubishielectric.com/en/notice/2026/0729/",
+        "language": "en",
+        "published": "2026-07-30"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2026-07-30"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 6,
+    "high": 29,
+    "quotes": [
+      {
+        "text": "Production operations have resumed on lines where equipment startup has been completed, and Mitsubishi Electric is gradually expanding operations in phases toward full recovery.",
+        "url": "https://www.mitsubishielectric.com/en/notice/2026/0729/",
+        "language": "en",
+        "published": "2026-08-03"
+      },
+      {
+        "text": "August 26, 2026",
+        "url": "https://www.mitsubishielectric.com/en/notice/2026/0729/",
+        "language": "en",
+        "published": "2026-08-26"
+      },
+      {
+        "text": "production operations have recovered to a level comparable to that prior to the earthquake.",
+        "url": "https://www.mitsubishielectric.com/en/notice/2026/0729/",
+        "language": "en",
+        "published": "2026-08-26"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [
+    {
+      "low": 34,
+      "high": 34,
+      "quotes": [
+        {
+          "text": "Mitsubishi Electric is aiming to return to largely normal production operations by the end of August.",
+          "url": "https://www.mitsubishielectric.com/en/notice/2026/0729/",
+          "language": "en",
+          "published": "2026-08-03"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Power chip plants in Koshi and Kikuchi together. The company kept adding notices to one web page, so each quote has the date of its own notice."
+}

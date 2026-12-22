@@ -1,0 +1,53 @@
+{
+  "id": "2026-07-28_renesas_nishiki",
+  "plant": "Renesas Nishiki",
+  "company": "Renesas",
+  "country": "Japan",
+  "event": "2026 Kumamoto earthquake",
+  "start": "2026-07-28",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "struck the Kumamoto Region of Kumamoto Prefecture in Japan on July 28 (JST), Renesas suspended operations at the Kawashiri Factory (Kumamoto city, Kumamoto Prefecture) and Nishiki Factory (Kuma District, Kumamoto Prefecture)",
+      "url": "https://www.renesas.com/en/about/newsroom/impact-26-earthquake-kumamoto",
+      "language": "en",
+      "published": "2026-07-29"
+    }
+  ],
+  "days_stopped": {
+    "low": 1,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "At the Nishiki Factory, production resumed in phases beginning on the evening of July 29 and returned to pre-earthquake production capacity this morning.",
+        "url": "https://www.renesas.com/en/about/newsroom/impact-26-earthquake-kumamoto-3",
+        "language": "en",
+        "published": "2026-07-31"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2026-07-29"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 3,
+    "high": 3,
+    "quotes": [
+      {
+        "text": "At the Nishiki Factory, production resumed in phases beginning on the evening of July 29 and returned to pre-earthquake production capacity this morning.",
+        "url": "https://www.renesas.com/en/about/newsroom/impact-26-earthquake-kumamoto-3",
+        "language": "en",
+        "published": "2026-07-31"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2026-07-31"
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "This plant packages and tests chips."
+}

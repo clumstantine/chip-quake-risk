@@ -1,0 +1,59 @@
+{
+  "id": "2016-04-14_mitsubishi_electric_kumamoto",
+  "plant": "Mitsubishi Electric Kumamoto",
+  "company": "Mitsubishi Electric",
+  "country": "Japan",
+  "event": "2016 Kumamoto earthquake",
+  "start": "2016-04-14",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "三菱電機：「『平成28年熊 本地震』の影響に関するお 知らせ」、4月16日 ○パワーデバイス製作所［熊本］ （熊本県合志市）：4月14日夜から 操業を停止しています。",
+      "url": "https://irides.tohoku.ac.jp/media/files/earthquake/eq/20170224_kumamotoeq_bcp_maruya.pdf",
+      "language": "ja",
+      "published": "2017-02-24"
+    }
+  ],
+  "days_stopped": {
+    "low": 25,
+    "high": 25,
+    "quotes": [
+      {
+        "text": "5月9日より一部生産を再開いたしました",
+        "url": "https://irides.tohoku.ac.jp/media/files/earthquake/eq/20170224_kumamotoeq_bcp_maruya.pdf",
+        "language": "ja",
+        "published": "2017-02-24"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2016-05-09"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 47,
+    "high": 47,
+    "quotes": [
+      {
+        "text": "昨日5月31日に震災前の生産能力に復帰いたしました",
+        "url": "https://irides.tohoku.ac.jp/media/files/earthquake/eq/20170224_kumamotoeq_bcp_maruya.pdf",
+        "language": "ja",
+        "published": "2017-02-24"
+      },
+      {
+        "text": "【三菱電機パワーデバイス製作所（合志市）】 5月31日に震災前の生産能力に復帰している。",
+        "url": "https://www.sangyo-times.jp/article.aspx?ID=1885",
+        "language": "ja",
+        "published": "2016-06-10"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2016-05-31"
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "The Power Device Works in Koshi. A university's slides quote the company's notices from the time."
+}

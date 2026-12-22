@@ -1,0 +1,54 @@
+"""The records in data/ keep to the rules, and the two tables match them."""
+
+import re
+from collections import Counter
+from pathlib import Path
+
+import pytest
+
+from chipquake.record import forecasts_table, load_shutdowns, outcomes_table
+from chipquake.search import read_rows
+
+DATA = Path(__file__).parent.parent / "data"
+
+
+@pytest.fixture(scope="module")
+def records():
+    return load_shutdowns(DATA / "shutdowns")
+
+
+def test_there_are_records(records):
+    assert records
+
+
+def test_each_record_has_its_ids_file_name(records):
+    files = {path.stem for path in (DATA / "shutdowns").glob("*.json")}
+    assert files == {record.id for record in records}
+
+
+def test_each_id_is_the_start_and_the_plant(records):
+    for record in records:
+        start = f"{record.start}" if record.start_precision == "day" else f"{record.start:%Y-%m}"
+        plant = re.sub("[^a-z0-9]+", "_", record.plant.lower())
+        assert record.id == f"{start}_{plant}"
+
+
+def test_no_plant_has_two_records_for_one_start_date(records):
+    starts = Counter((record.plant, record.start) for record in records)
+    assert [start for start, times in starts.items() if times > 1] == []
+
+
+def test_a_plant_has_one_company_and_country_everywhere(records):
+    plants = [(record.plant, record.company, record.country) for record in records]
+    plants += [
+        (row["plant"], row["company"], row["country"])
+        for row in read_rows(DATA / "search_terms.csv")
+    ]
+    names = Counter(plant for plant, _, _ in set(plants))
+    assert [name for name, times in names.items() if times > 1] == []
+
+
+def test_the_tables_are_up_to_date(records):
+    outcomes = (DATA / "shutdowns.csv").read_text(encoding="utf-8")
+    forecasts = (DATA / "forecasts.csv").read_text(encoding="utf-8")
+    assert (outcomes, forecasts) == (outcomes_table(records), forecasts_table(records))

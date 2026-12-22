@@ -1,0 +1,45 @@
+{
+  "id": "2010-12-08_toshiba_yokkaichi",
+  "plant": "Toshiba Yokkaichi",
+  "company": "Toshiba",
+  "country": "Japan",
+  "event": "2010 Yokkaichi voltage dip",
+  "start": "2010-12-08",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "１２月８日午前５時２１分に発生した瞬低トラブルにより、四日市工場の一部の装置が停止し",
+      "url": "https://www.global.toshiba/jp/news/corporate/2010/12/pr1001.html",
+      "language": "ja",
+      "published": "2010-12-10"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 2,
+    "high": 2,
+    "quotes": [
+      {
+        "text": "復旧作業を行ってまいりましたが、本日１５時時点でほぼ通常どおりの操業に戻りましたので、お知らせします。",
+        "url": "https://www.global.toshiba/jp/news/corporate/2010/12/pr1001.html",
+        "language": "ja",
+        "published": "2010-12-10"
+      },
+      {
+        "text": "生産ラインは12 月10 日午後に復旧したが",
+        "url": "https://image.sompo-rc.co.jp/reports_org/101229_report.pdf",
+        "language": "ja",
+        "published": "2010-12-29"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": "2010-12-10"
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "The voltage dipped for a moment and only some of the equipment stopped. A newspaper wrote in 2024 that full recovery is said to have taken weeks to half a year, but it gave no source. The plant is now Kioxia Yokkaichi."
+}

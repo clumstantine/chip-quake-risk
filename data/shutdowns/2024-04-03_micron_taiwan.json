@@ -1,0 +1,51 @@
+{
+  "id": "2024-04-03_micron_taiwan",
+  "plant": "Micron Taiwan",
+  "company": "Micron",
+  "country": "Taiwan",
+  "event": "2024 Hualien earthquake",
+  "start": "2024-04-03",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "announced further information regarding the impact of the April 3, 2024 earthquake in Taiwan on the Company’s operations and supply chain.",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465924045952/tm2411566d1_8k.htm",
+      "language": "en",
+      "published": "2024-04-10"
+    },
+    {
+      "text": "以位於新北的南亞科Fab 3A及美光（Micron）林口廠受地震影響較大",
+      "url": "https://www.ctee.com.tw/news/20240405700208-430201",
+      "language": "zh",
+      "published": "2024-04-05"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 7,
+    "high": null,
+    "quotes": [
+      {
+        "text": "On April 10, 2024, Micron Technology, Inc.",
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465924045952/tm2411566d1_8k.htm",
+        "language": "en",
+        "published": "2024-04-10"
+      },
+      {
+        "text": "As of the date hereof, Micron is not yet at full DRAM production following the earthquake",
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465924045952/tm2411566d1_8k.htm",
+        "language": "en",
+        "published": "2024-04-10"
+      }
+    ],
+    "about": false,
+    "measures": "output",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "The company speaks of its fabs in Taiwan together. A research firm said the one in Linkou was hit hardest. I found no later notice that says when full production returned."
+}

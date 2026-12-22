@@ -1,0 +1,60 @@
+{
+  "id": "2016-02-06_tsmc_fab_6",
+  "plant": "TSMC Fab 6",
+  "company": "TSMC",
+  "country": "Taiwan",
+  "event": "2016 Meinong earthquake",
+  "start": "2016-02-06",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "the earthquake that struck southern Taiwan on February 6, 2016",
+      "url": "https://pr.tsmc.com/english/news/1883",
+      "language": "en",
+      "published": "2016-02-17"
+    },
+    {
+      "text": "the Company’s fabs in Tainan (Fab 6, Fab 14A and Fab 14B)",
+      "url": "https://pr.tsmc.com/english/news/1883",
+      "language": "en",
+      "published": "2016-02-17"
+    }
+  ],
+  "days_stopped": {
+    "low": 2,
+    "high": 3,
+    "quotes": [
+      {
+        "text": "另六廠則為成熟製程的八吋廠，也在兩到三天內恢復生產。",
+        "url": "https://ec.ltn.com.tw/article/paper/958214",
+        "language": "zh",
+        "published": "2016-02-16"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 2,
+      "high": 3,
+      "quotes": [
+        {
+          "text": "預計超過95％機台可在2～3天內完全恢復至正常運作",
+          "url": "https://www.ctee.com.tw/news/20160207700001-439901",
+          "language": "zh",
+          "published": "2016-02-07"
+        }
+      ],
+      "milestone": "days_to_90",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "On 17 February TSMC said some of this fab's equipment would also take longer than it first estimated, and that wafers would arrive 5 to 20 days late."
+}

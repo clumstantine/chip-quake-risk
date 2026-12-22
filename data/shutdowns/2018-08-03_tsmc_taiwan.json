@@ -1,0 +1,54 @@
+{
+  "id": "2018-08-03_tsmc_taiwan",
+  "plant": "TSMC Taiwan",
+  "company": "TSMC",
+  "country": "Taiwan",
+  "event": "2018 TSMC computer virus",
+  "start": "2018-08-03",
+  "start_precision": "day",
+  "cause": "malware",
+  "evidence": [
+    {
+      "text": "computer virus outbreak on the evening of August 3, which affected a number of computer systems and fab tools in Taiwan",
+      "url": "https://pr.tsmc.com/english/news/1969",
+      "language": "en",
+      "published": "2018-08-05"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 3,
+    "high": 3,
+    "quotes": [
+      {
+        "text": "All the impacted tools have been recovered by August 6, 2018.",
+        "url": "https://www.sec.gov/Archives/edgar/data/1046179/000119312518251028/d609383d6k.htm",
+        "language": "en",
+        "published": "2018-08-17"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": "2018-08-06"
+  },
+  "forecasts": [
+    {
+      "low": 3,
+      "high": 3,
+      "quotes": [
+        {
+          "text": "about 80% of the company’s impacted tools have been recovered, and the Company expects full recovery on August 6",
+          "url": "https://pr.tsmc.com/english/news/1969",
+          "language": "en",
+          "published": "2018-08-05"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Several fabs in Taiwan. The company said the infection varied from fab to fab, but didn't name them."
+}

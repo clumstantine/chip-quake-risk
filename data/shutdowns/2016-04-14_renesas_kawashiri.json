@@ -1,0 +1,74 @@
+{
+  "id": "2016-04-14_renesas_kawashiri",
+  "plant": "Renesas Kawashiri",
+  "company": "Renesas",
+  "country": "Japan",
+  "event": "2016 Kumamoto earthquake",
+  "start": "2016-04-14",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "2016年4月14日の夜以降、断続的に大きな揺れが続いている熊本県を中心とした九州の地震で、熊本地区の半導体工場が稼働を停止している",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/1604/18/news117.html",
+      "language": "ja",
+      "published": "2016-04-18"
+    },
+    {
+      "text": "今回の熊本地震では、ルネサスの川尻工場で一部の石英ガラス部材の損傷が確認されているという。",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/1604/18/news117.html",
+      "language": "ja",
+      "published": "2016-04-18"
+    }
+  ],
+  "days_stopped": {
+    "low": 8,
+    "high": 8,
+    "quotes": [
+      {
+        "text": "Renesas resumed production of part of the manufacturing processes starting April 22.",
+        "url": "https://www.renesas.com/en/about/newsroom/update-7-impact-2016-kumamoto-earthquake-renesas-electronics-operations",
+        "language": "en",
+        "published": "2016-05-10"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2016-04-22"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 38,
+    "high": 38,
+    "quotes": [
+      {
+        "text": "5月22日を目標に川尻工場を震災前の生産能力（生産着工ベース）へ復旧させるとしていましたが、予定通り昨日22日に復旧を完了いたしました。",
+        "url": "https://www.renesas.com/ja/about/newsroom/update-8-final-impact-2016-kumamoto-earthquake-renesas-electronics-operations",
+        "language": "ja",
+        "published": "2016-05-23"
+      }
+    ],
+    "about": false,
+    "measures": "wafer starts",
+    "reached": "2016-05-22"
+  },
+  "forecasts": [
+    {
+      "low": 38,
+      "high": 38,
+      "quotes": [
+        {
+          "text": "we expect to be able to restore full pre-earthquake production capacity (wafer input capacity) targeting May 22.",
+          "url": "https://www.renesas.com/en/about/newsroom/update-7-impact-2016-kumamoto-earthquake-renesas-electronics-operations",
+          "language": "en",
+          "published": "2016-05-10"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": ""
+}

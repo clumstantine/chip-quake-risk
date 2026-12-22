@@ -1,0 +1,74 @@
+{
+  "id": "2022-07-05_renesas_kawashiri",
+  "plant": "Renesas Kawashiri",
+  "company": "Renesas",
+  "country": "Japan",
+  "event": "2022 Kumamoto lightning strike",
+  "start": "2022-07-05",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "lightning hit a power line feeding into Renesas Group’s Kawashiri Factory on July 5 at 5:43 a.m. JST.",
+      "url": "https://www.renesas.com/en/about/newsroom/impact-instantaneous-voltage-drop-operation-kawashiri-factory",
+      "language": "en",
+      "published": "2022-07-06"
+    },
+    {
+      "text": "leading to a temporary suspension of approximately 90% of the production equipment",
+      "url": "https://www.renesas.com/en/about/newsroom/impact-instantaneous-voltage-drop-operation-kawashiri-factory",
+      "language": "en",
+      "published": "2022-07-06"
+    }
+  ],
+  "days_stopped": {
+    "low": 1,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "some of the production process has resumed operation on July 6 JST.",
+        "url": "https://www.renesas.com/en/about/newsroom/impact-instantaneous-voltage-drop-operation-kawashiri-factory",
+        "language": "en",
+        "published": "2022-07-06"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2022-07-06"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 6,
+    "high": 6,
+    "quotes": [
+      {
+        "text": "We have reached full production capacity (wafer input base) equivalent to before the instantaneous voltage drop on July 11 JST, as initially scheduled.",
+        "url": "https://www.renesas.com/en/about/newsroom/update-2-final-impact-instantaneous-voltage-drop-operation-kawashiri-factory",
+        "language": "en",
+        "published": "2022-07-11"
+      }
+    ],
+    "about": false,
+    "measures": "wafer starts",
+    "reached": "2022-07-11"
+  },
+  "forecasts": [
+    {
+      "low": 6,
+      "high": 6,
+      "quotes": [
+        {
+          "text": "We expect to reach full production capacity (wafer input base) equivalent to before the instantaneous voltage drop on July 11 JST.",
+          "url": "https://www.renesas.com/en/about/newsroom/impact-instantaneous-voltage-drop-operation-kawashiri-factory",
+          "language": "en",
+          "published": "2022-07-06"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "The voltage dropped for a moment. About a week's production was lost."
+}
