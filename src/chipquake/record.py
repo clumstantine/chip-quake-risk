@@ -152,12 +152,14 @@ class Shutdown(Model):
             last_start = self.start.replace(day=monthrange(self.start.year, self.start.month)[1])
         # Everywhere below, one day either way is allowed for time zones.
         for name, days in self.outcomes.items():
-            for quote in days.quotes:
-                published = (quote.published - self.start).days
-                if published < days.low - 1:
+            # Nothing can be reported before it happens. Every quote has to come after the low end,
+            # and at least one after the high end.
+            published = sorted((quote.published - self.start).days for quote in days.quotes)
+            for day, earliest in ((published[0], days.low), (published[-1], days.high or days.low)):
+                if day < earliest - 1:
                     raise ValueError(
-                        f"{name}: a quote published on day {published} can't show what happened by"
-                        f" day {days.low:g}. If it's what someone expected, put it in forecasts"
+                        f"{name}: a quote published on day {day} can't show what happened by day"
+                        f" {earliest:g}. If it's what someone expected, put it in forecasts"
                     )
             if days.reached:
                 most = (days.reached - self.start).days

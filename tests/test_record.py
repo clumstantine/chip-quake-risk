@@ -106,6 +106,21 @@ def test_a_forecast_cannot_pass_as_what_happened():
         shutdown(start="2013-09-04", days_to_full=days(90, 180, quotes=[early]))
 
 
+def test_a_first_day_promise_cannot_hide_behind_a_low_start():
+    # Said on day 0, this is a promise. Said on day 3, it's what happened.
+    words = "95% of tools back within 3 days"
+    on_day_0, on_day_3 = (quote(words, published=day) for day in ("2020-01-10", "2020-01-13"))
+    with pytest.raises(ValidationError, match="published on day 0"):
+        shutdown(days_stopped=NOT_STATED, days_to_90=days(0, 3, quotes=[on_day_0]))
+    assert shutdown(days_stopped=NOT_STATED, days_to_90=days(0, 3, quotes=[on_day_3]))
+
+
+def test_two_sources_that_disagree_can_share_a_range():
+    first = quote("full output after 38 days", published="2020-02-19")
+    second = quote("it took 60 days", published="2020-06-01")
+    assert shutdown(days_to_full=days(38, 60, quotes=[first, second]))
+
+
 def test_time_zones_can_make_a_quote_one_day_early_but_not_two():
     on_day_5 = quote(published="2020-01-15")
     assert shutdown(days_stopped=days(6, 6, quotes=[on_day_5]))
