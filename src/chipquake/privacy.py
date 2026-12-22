@@ -19,6 +19,11 @@ def find_leaks(text: str, blocklist: Sequence[str] = ()) -> list[str]:
     return [kind for _, kind in _find(text, blocklist)]
 
 
+def leaks_by_line(name: str, content: bytes, blocklist: Sequence[str] = ()) -> list[str]:
+    text = unicodedata.normalize("NFKC", content.decode("utf-8", errors="replace"))
+    return [f"{name}:{text.count('\n', 0, at) + 1}: {kind}" for at, kind in _find(text, blocklist)]
+
+
 def scan(root: Path, blocklist: Sequence[str] = ()) -> list[str]:
     """Check every file git tracks, and every earlier version that hasn't been pushed yet.
 
@@ -30,10 +35,11 @@ def scan(root: Path, blocklist: Sequence[str] = ()) -> list[str]:
         if not (root / name).is_file():
             continue
         found += [f"{name}: {kind} in the file name" for kind in find_leaks(name, blocklist)]
-        found += _lines(name, (root / name).read_bytes(), blocklist)
+        found += leaks_by_line(name, (root / name).read_bytes(), blocklist)
     for name, content in _unpushed_versions(root):
         if not (root / name).is_file() or (root / name).read_bytes() != content:
-            found += [f"{line} in an earlier version" for line in _lines(name, content, blocklist)]
+            earlier = leaks_by_line(name, content, blocklist)
+            found += [f"{line} in an earlier version" for line in earlier]
     return found
 
 
@@ -59,11 +65,6 @@ def _pattern(entry: str) -> re.Pattern[str]:
     return re.compile(
         r"(?<![^\W_])" + r"[\W_]*".join(map(re.escape, words)) + r"(?![^\W_])", re.IGNORECASE
     )
-
-
-def _lines(name: str, content: bytes, blocklist: Sequence[str]) -> list[str]:
-    text = unicodedata.normalize("NFKC", content.decode("utf-8", errors="replace"))
-    return [f"{name}:{text.count('\n', 0, at) + 1}: {kind}" for at, kind in _find(text, blocklist)]
 
 
 def _unpushed_versions(root: Path) -> Iterator[tuple[str, bytes]]:
