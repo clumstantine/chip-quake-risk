@@ -29,6 +29,10 @@ from pydantic import (
 NOT_STATED = "Not stated"
 MILESTONES = ("days_stopped", "days_to_50", "days_to_90", "days_to_full")
 
+MONTHS = (
+    "January February March April May June July August September October November December".split()
+)
+
 # The city of Yokkaichi (四日 is "four days"), and "as soon as possible" ("even a day sooner").
 NOT_NUMBERS = re.compile(r"四日市|一日も早|하루\s?(?:빨리|속히)")
 NUMBER = re.compile(
@@ -43,8 +47,7 @@ NUMBER = re.compile(
     r"|\b(?i:(?:(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)[-\s](?:\w+\s)?"
     r"|half\san?\s|an?\s)(?:hour|day|week|month|year)s?)\b"
     # An English month, with its capital letter so that "may" isn't May
-    r"|\b(?:January|February|March|April|May|June|July|August|September|October|November"
-    r"|December)\b"
+    rf"|\b(?:{'|'.join(MONTHS)})\b"
 )
 
 
@@ -142,6 +145,13 @@ class Shutdown(Model):
         """The milestones that a source states."""
         found = {name: getattr(self, name) for name in MILESTONES}
         return {name: days for name, days in found.items() if days != NOT_STATED}
+
+    @property
+    def quotes(self) -> list[Quote]:
+        """Every quote in the record, once each."""
+        numbers = [*self.outcomes.values(), *self.forecasts]
+        quotes = [*self.evidence, *(quote for number in numbers for quote in number.quotes)]
+        return list(dict.fromkeys(quotes))
 
     @model_validator(mode="after")
     def _check_dates(self):

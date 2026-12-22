@@ -174,6 +174,24 @@ def test_a_quake_without_any_recovery_time_is_no_use_to_the_simulator():
     assert not ready_for_simulator(shutdown(days_stopped=NOT_STATED, checks=[agrees()]))
 
 
+def test_a_record_lists_every_quote_once():
+    stopped, restarted, expected = map(
+        quote, ["stopped for 6 days", "restarted after 6 days", "back in 3 weeks"]
+    )
+    record = shutdown(
+        evidence=[stopped, restarted],
+        days_stopped=days(6, 6, quotes=[restarted]),
+        days_to_full=days(6, None, quotes=[quote("not yet back on day 6")]),
+        forecasts=[forecast(21, 21, quotes=[expected])],
+    )
+    assert [words.text for words in record.quotes] == [
+        "stopped for 6 days",
+        "restarted after 6 days",
+        "not yet back on day 6",
+        "back in 3 weeks",
+    ]
+
+
 def test_a_misspelt_field_is_an_error_and_not_a_silent_gap():
     with pytest.raises(ValidationError):
         shutdown(days_to_ful=days(9, 9))
