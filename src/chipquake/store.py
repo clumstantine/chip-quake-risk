@@ -11,6 +11,7 @@ import tomllib
 import unicodedata
 from collections.abc import Iterator
 from datetime import date
+from functools import lru_cache
 from pathlib import Path
 from typing import Literal
 from urllib.parse import urlsplit, urlunsplit
@@ -176,12 +177,13 @@ class ArticleStore:
 
     def _first_copy(self, article: Article) -> str | None:
         if article.status == "ok":
-            for other in self.all():
-                is_original = other.status == "ok" and other.duplicate_of is None
-                same_language = other.language == article.language  # only to save time
-                if other.id != article.id and is_original and same_language:
-                    if _is_copy(article, other):
-                        return other.id
+            for path in sorted(self.root.glob("*/meta.json")):
+                other = json.loads(path.read_text(encoding="utf-8"))
+                is_original = other["status"] == "ok" and other["duplicate_of"] is None
+                same_language = other["language"] == article.language  # only to save time
+                if path.parent.name != article.id and is_original and same_language:
+                    if _is_copy(article, self.get(path.parent.name)):
+                        return path.parent.name
         return None
 
 
@@ -261,6 +263,7 @@ def _site(url: str) -> str:
     return urlsplit(url).netloc.lower().removeprefix("www.")
 
 
+@lru_cache(maxsize=4096)  # each article is compared with many others
 def _squash(text: str) -> str:
     return re.sub(r"\s+", "", unicodedata.normalize("NFKC", text))
 

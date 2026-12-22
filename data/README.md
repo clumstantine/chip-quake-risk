@@ -20,3 +20,9 @@ Past shutdowns of chip plants, from 1995 on, and how long each plant took to com
 | `person_check` | `agrees` or `differs` if a person has compared the row with its sources, and `none` if nobody has yet |
 
 The JSON files also say when a source wrote "about", and which date it gave.
+
+## Search lists
+
+- `search_terms.csv` has each plant's name in English, Japanese, Korean, and Chinese in both of its scripts.
+- `search_windows.csv` has the dates to search for each plant.
+- `shutdown_words.csv` has words such as "shutdown" in each language. The keyword search that the AI has to beat uses this list. It was locked with the git tag `shutdown-words-v1` before anyone read the test articles.

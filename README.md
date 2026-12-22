@@ -22,6 +22,14 @@ Install [uv](https://docs.astral.sh/uv/), then run this in the project's folder:
 uv run pytest
 ```
 
+## Collect the articles
+
+The articles belong to their publishers, so they aren't here. You can collect your own copies with a free key from [Tavily](https://www.tavily.com), a search service. Put it in `TAVILY_API_KEY`, then run:
+
+```bash
+uv run chipquake collect --private ../my-articles
+```
+
 ## Licences
 
 - The code is under the [MIT licence](LICENSE).

@@ -3,31 +3,45 @@ en,shutdown
 en,production halted
 en,restart
 en,shut down
+en,shutting down
 en,halt
-en,suspended
+en,suspend
 en,stoppage
 en,outage
 en,offline
+en,back online
 en,resume
-en,resumed
-en,restored
+en,resuming
+en,resumption
+en,restore
+en,restoration
+en,production loss
 ja,生産停止
 ja,操業停止
 ja,再開
 ja,稼働停止
-ja,停電
-ja,復旧
+ja,一部停止
 ja,生産を停止
 ja,操業を停止
 ja,稼働を停止
+ja,工場を停止
+ja,操業を見合わせ
+ja,停電
+ja,復旧
+ja,再稼働
 zh_hant,停工
 zh_hant,停產
 zh_hant,復工
 zh_hant,停機
 zh_hant,跳電
 zh_hant,停電
+zh_hant,復產
+zh_hant,復機
+zh_hant,復原
 zh_hant,恢復生產
+zh_hant,恢復量產
 zh_hant,恢復正常
+zh_hant,恢復運作
 zh_hant,疏散
 zh_hans,停工
 zh_hans,停产
@@ -35,15 +49,25 @@ zh_hans,复工
 zh_hans,停机
 zh_hans,跳闸
 zh_hans,停电
+zh_hans,复产
+zh_hans,复机
 zh_hans,恢复生产
+zh_hans,恢复量产
 zh_hans,恢复正常
+zh_hans,恢复运转
 zh_hans,疏散
 ko,가동 중단
 ko,생산 중단
 ko,재가동
 ko,조업 중단
 ko,셧다운
+ko,가동을 중단
+ko,가동이 중단
+ko,생산을 중단
+ko,생산이 중단
+ko,생산 차질
 ko,정전
 ko,생산 재개
+ko,생산을 재개
 ko,정상화
 ko,복구
