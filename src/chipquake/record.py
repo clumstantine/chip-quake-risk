@@ -49,6 +49,12 @@ NUMBER = re.compile(
     # An English month, with its capital letter so that "may" isn't May
     rf"|\b(?:{'|'.join(MONTHS)})\b"
 )
+# "Saturday", "today" or "yesterday". News says these more often than the date.
+DAY = re.compile(
+    r"\b(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day\b|\b(?i:today|yesterday)\b"
+    r"|(?:星期|週|周)[一二三四五六日天]|[月火水木金土日]曜|本日|[今昨][天日]"
+    r"|[월화수목금토일]요일|오늘|어제"
+)
 
 
 def _web_link(url: str) -> str:
@@ -88,9 +94,12 @@ class Range(Model):
         if self.high is not None and self.high < self.low:
             raise ValueError("the high end is below the low end")
         never_stopped = self.low == self.high == 0
-        if not never_stopped and not any(_holds_a_number(quote.text) for quote in self.quotes):
+        if not never_stopped and not any(self._is_backed_by(quote.text) for quote in self.quotes):
             raise ValueError("there is no number or date in any of the quotes")
         return self
+
+    def _is_backed_by(self, text: str) -> bool:
+        return _holds(NUMBER, text)
 
     def __str__(self) -> str:
         if self.high is None:
@@ -104,6 +113,11 @@ class Days(Range):
     about: bool = False
     measures: Literal["tools running", "wafer starts", "output", "shipments", "not stated"]
     reached: date | None = None  # the date the source gives for reaching the milestone
+
+    def _is_backed_by(self, text: str) -> bool:
+        # A day of the week is a date only if we know which one. Otherwise, "It said on Monday that
+        # it may take several days" would count.
+        return super()._is_backed_by(text) or (self.reached is not None and _holds(DAY, text))
 
 
 class Forecast(Range):
@@ -161,6 +175,8 @@ class Shutdown(Model):
                 raise ValueError("when only the month is known, start is its first day")
             last_start = self.start.replace(day=monthrange(self.start.year, self.start.month)[1])
         # Everywhere below, one day either way is allowed for time zones.
+        if (self.start - max(quote.published for quote in self.evidence)).days > 1:
+            raise ValueError("every quote in the evidence was published before the start")
         for name, days in self.outcomes.items():
             # Nothing can be reported before it happens. Every quote has to come after the low end,
             # and at least one after the high end.
@@ -245,9 +261,9 @@ def forecasts_table(records: Iterable[Shutdown]) -> str:
     return _csv([*facts, "milestone", "low", "high", "made_by", "published", "links"], rows)
 
 
-def _holds_a_number(text: str) -> bool:
+def _holds(pattern: re.Pattern, text: str) -> bool:
     text = unicodedata.normalize("NFKC", text)
-    return bool(NUMBER.search(NOT_NUMBERS.sub(" ", text)))
+    return bool(pattern.search(NOT_NUMBERS.sub(" ", text)))
 
 
 def _person_check(record: Shutdown) -> str:

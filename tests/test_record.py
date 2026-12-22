@@ -1,5 +1,6 @@
 """The rules every shutdown record has to follow."""
 
+import json
 from pathlib import Path
 
 import pytest
@@ -16,6 +17,9 @@ from chipquake.record import (
     outcomes_table,
     ready_for_simulator,
 )
+
+# The reading page has its own copy of the rule about numbers, so its tests use this file too.
+QUOTES = json.loads((Path(__file__).parent / "numbers_in_quotes.json").read_text(encoding="utf-8"))
 
 
 def test_a_number_needs_a_quote_and_a_link():
@@ -43,51 +47,28 @@ def test_not_stated_is_a_valid_answer():
     assert shutdown(days_to_50="Not stated").days_to_50 == NOT_STATED
 
 
-@pytest.mark.parametrize(
-    ("text", "language"),
-    [
-        ("it may take several days", "en"),
-        ("restarted a few days later", "en"),
-        ("one of the lines has restarted", "en"),
-        ("需要數日才能恢復", "zh"),
-        ("半導體廠已陸續恢復", "zh"),  # 半導體 is "semiconductor", and 半 alone is "half"
-        ("三星的產線已恢復", "zh"),  # 三星 is Samsung, and 三 alone is "three"
-        ("半導体の生産を一部再開しました", "ja"),  # 一部 is "partly", and 一 alone is "one"
-        ("四日市と九州の工場は操業を続けています", "ja"),  # Yokkaichi and Kyushu
-        ("一日も早い復旧をめざします", "ja"),  # "as soon as possible"
-        ("하루빨리 복구하겠다", "ko"),  # "as soon as possible"
-        ("며칠 안에 재개할 예정이다", "ko"),
-    ],
-)
-def test_vague_words_are_not_numbers(text, language):
+@pytest.mark.parametrize("example", QUOTES["not numbers"])
+def test_vague_words_are_not_numbers(example):
+    text, language, *_ = example
     with pytest.raises(ValidationError, match="no number"):
         days(3, 5, quotes=[quote(text, language=language)])
     with pytest.raises(ValidationError, match="no number"):
         forecast(3, 5, quotes=[quote(text, language=language)])
 
 
-@pytest.mark.parametrize(
-    ("text", "language"),
-    [
-        ("restarted after 8 days", "en"),
-        ("Two full weeks later, it restarted", "en"),
-        ("after a three-week halt", "en"),
-        ("back within half a day", "en"),
-        ("a month after the fire", "en"),
-        ("back to normal in May", "en"),
-        ("生産は８日後に再開した", "ja"),
-        ("二週間で復旧した", "ja"),
-        ("一ヶ月かかった", "ja"),
-        ("停工三天後復工", "zh"),
-        ("歷時兩個多月", "zh"),
-        ("两周后恢复生产", "zh"),
-        ("十一月二十日恢復", "zh"),
-        ("사흘 만에 재개했다", "ko"),
-        ("두 달 뒤 정상화됐다", "ko"),
-    ],
-)
-def test_numbers_and_dates_count_in_all_four_languages(text, language):
+@pytest.mark.parametrize("example", QUOTES["numbers"])
+def test_numbers_and_dates_count_in_all_four_languages(example):
+    text, language, *_ = example
     assert days(3, 5, quotes=[quote(text, language=language)]).low == 3
+
+
+@pytest.mark.parametrize("example", QUOTES["days of the week"])
+def test_a_day_of_the_week_counts_only_beside_the_date_it_means(example):
+    text, language, *_ = example
+    quotes = [quote(text, language=language)]
+    assert days(3, 3, quotes=quotes, reached="2020-01-13").low == 3
+    with pytest.raises(ValidationError, match="no number"):
+        days(3, 3, quotes=quotes)
 
 
 def test_a_plant_that_never_stopped_needs_no_number():
@@ -126,6 +107,16 @@ def test_time_zones_can_make_a_quote_one_day_early_but_not_two():
     assert shutdown(days_stopped=days(6, 6, quotes=[on_day_5]))
     with pytest.raises(ValidationError, match="published on day 5"):
         shutdown(days_stopped=days(7, 7, quotes=[on_day_5]))
+
+
+def test_nothing_is_reported_before_it_starts():
+    a_day_before, two_days_before = (quote(published=day) for day in ("2020-01-09", "2020-01-08"))
+    on_the_day = quote(published="2020-01-10")
+    nothing = {"days_stopped": NOT_STATED}
+    assert shutdown(evidence=[a_day_before], **nothing)  # the time zones again
+    assert shutdown(evidence=[two_days_before, on_the_day], **nothing)
+    with pytest.raises(ValidationError, match="before the start"):
+        shutdown(evidence=[two_days_before], **nothing)
 
 
 def test_days_must_match_the_date_the_source_gives():

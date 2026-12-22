@@ -1,0 +1,42 @@
+{
+ "not numbers": [
+  ["it may take several days", "en"],
+  ["restarted a few days later", "en"],
+  ["one of the lines has restarted", "en"],
+  ["需要數日才能恢復", "zh"],
+  ["半導體廠已陸續恢復", "zh", "半導體 is a semiconductor, and 半 alone is half"],
+  ["三星的產線已恢復", "zh", "三星 is Samsung, and 三 alone is three"],
+  ["半導体の生産を一部再開しました", "ja", "一部 is partly, and 一 alone is one"],
+  ["四日市と九州の工場は操業を続けています", "ja", "Yokkaichi and Kyushu, though 四日 is four days"],
+  ["一日も早い復旧をめざします", "ja", "as soon as possible, though 一日 is one day"],
+  ["하루빨리 복구하겠다", "ko", "as soon as possible, though 하루 is one day"],
+  ["며칠 안에 재개할 예정이다", "ko"]
+ ],
+ "numbers": [
+  ["restarted after 8 days", "en"],
+  ["Two full weeks later, it restarted", "en"],
+  ["after a three-week halt", "en"],
+  ["back within half a day", "en"],
+  ["a month after the fire", "en"],
+  ["back to normal in May", "en"],
+  ["生産は８日後に再開した", "ja"],
+  ["二週間で復旧した", "ja"],
+  ["一ヶ月かかった", "ja"],
+  ["停工三天後復工", "zh"],
+  ["歷時兩個多月", "zh"],
+  ["两周后恢复生产", "zh"],
+  ["十一月二十日恢復", "zh"],
+  ["사흘 만에 재개했다", "ko"],
+  ["두 달 뒤 정상화됐다", "ko"]
+ ],
+ "days of the week": [
+  ["One of the lines began running again on Saturday", "en"],
+  ["Production resumed today", "en"],
+  ["工場は土曜日に再開した", "ja"],
+  ["本日、生産を再開しました", "ja"],
+  ["產線已於星期六恢復", "zh"],
+  ["昨天已恢复生产", "zh"],
+  ["토요일부터 가동을 재개했다", "ko"],
+  ["어제 가동을 재개했다", "ko"]
+ ]
+}
