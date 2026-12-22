@@ -1,12 +1,15 @@
 """The `chipquake` command."""
 
 import argparse
+import csv
 from collections.abc import Sequence
+from datetime import UTC, datetime
 from pathlib import Path
 
+from chipquake import fetch
 from chipquake.privacy import scan, top_folder
 from chipquake.record import forecasts_table, load_shutdowns, outcomes_table
-from chipquake.store import ArticleStore
+from chipquake.store import Article, ArticleStore
 
 
 def main(argv: Sequence[str] | None = None) -> int:
@@ -23,6 +26,11 @@ def main(argv: Sequence[str] | None = None) -> int:
     command = commands.add_parser("check-quotes", help="look for each quote in its saved article")
     command.add_argument("--private", type=Path, required=True, help="the private folder")
     command.set_defaults(run=check_quotes)
+
+    command = commands.add_parser("save-links", help="save the page behind each link in a list")
+    command.add_argument("file", type=Path, help="a CSV file with a `url` column")
+    command.add_argument("--private", type=Path, required=True, help="the private folder")
+    command.set_defaults(run=save_links)
 
     args = parser.parse_args(argv)
     return args.run(args)
@@ -55,3 +63,40 @@ def check_quotes(args: argparse.Namespace) -> int:
     ]
     print(*missing, f"{len(missing)} quotes missing", sep="\n")
     return 1 if missing else 0
+
+
+def save_links(args: argparse.Namespace) -> int:
+    """The list can also have a `published` column, for a date read from the page itself."""
+    store = ArticleStore(args.private / "articles")
+    rows = csv.DictReader(args.file.read_text(encoding="utf-8").splitlines())
+    saved = problems = 0
+    with fetch.connect() as client:
+        for row in rows:
+            url = row["url"].strip()
+            if not url:
+                continue
+            now = datetime.now(UTC)
+            try:
+                page = fetch.fetch_page(url, client)
+            except fetch.NoAnswer as error:
+                print(f"not saved: {url} ({error})")
+                problems += 1
+                continue
+            found = {"engine": "by hand", "kind": "by hand", "query": "", "rank": None}
+            article = Article(
+                url=url,
+                title=page.title,
+                text=page.text,
+                published=row.get("published") or None,
+                published_from="page",
+                fetched_at=now,
+                found_by=[found | {"found_at": now}],
+            )
+            store.save(article, page.raw)
+            if article.status == "unreadable":
+                print(f"unreadable: {url}")
+                problems += 1
+            else:
+                saved += 1
+    print(f"{saved} saved, {problems} not saved")
+    return 1 if problems else 0
