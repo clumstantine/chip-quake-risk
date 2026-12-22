@@ -9,6 +9,18 @@
   "cause": "earthquake",
   "evidence": [
     {
+      "text": "昨日(28日)16時頃の地震発生後、社内所定の手順に従って、安全予防措置などを直ちに発動しました。工場にいた従業員を即時に退避させ",
+      "url": "https://jp.linkedin.com/posts/jasm-kumamoto_%E3%81%93%E3%81%AE%E5%BA%A6%E3%81%AE%E4%BB%A4%E5%92%8C8%E5%B9%B4%E7%86%8A%E6%9C%AC%E5%9C%B0%E9%9C%87%E3%81%AB%E3%82%88%E3%82%8B%E7%81%BD%E5%AE%B3%E3%81%AE%E8%A2%AB%E7%81%BD%E8%80%85%E3%81%AE%E6%96%B9%E3%80%85%E3%81%AB%E8%AC%B9%E3%82%93%E3%81%A7%E3%81%8A%E8%A6%8B%E8%88%9E%E3%81%84%E7%94%B3%E3%81%97%E4%B8%8A%E3%81%92%E3%81%BE%E3%81%99%E3%81%A8%E3%81%A8%E3%82%82%E3%81%AB-activity-7488211820697047041-EvvP",
+      "language": "ja",
+      "published": "2026-07-29"
+    },
+    {
+      "text": "この度の地震の揺れが比較的大きかったため、装置の調整作業に一定の時間を要することが予想されます。",
+      "url": "https://jp.linkedin.com/posts/jasm-kumamoto_%E3%81%93%E3%81%AE%E5%BA%A6%E3%81%AE%E4%BB%A4%E5%92%8C8%E5%B9%B4%E7%86%8A%E6%9C%AC%E5%9C%B0%E9%9C%87%E3%81%AB%E3%82%88%E3%82%8B%E7%81%BD%E5%AE%B3%E3%81%AE%E8%A2%AB%E7%81%BD%E8%80%85%E3%81%AE%E6%96%B9%E3%80%85%E3%81%AB%E8%AC%B9%E3%82%93%E3%81%A7%E3%81%8A%E8%A6%8B%E8%88%9E%E3%81%84%E7%94%B3%E3%81%97%E4%B8%8A%E3%81%92%E3%81%BE%E3%81%99%E3%81%A8%E3%81%A8%E3%82%82%E3%81%AB-activity-7488211820697047041-EvvP",
+      "language": "ja",
+      "published": "2026-07-29"
+    },
+    {
       "text": "7月28日に熊本県で発生した地震で同工場は震度5強を観測し、製造装置の検査や調整を続けていた。",
       "url": "https://www.nikkei.com/article/DGXZQOGM039O70T00C26A8000000/",
       "language": "ja",
@@ -47,5 +59,5 @@
   },
   "forecasts": [],
   "checks": [],
-  "notes": "TSMC's first fab in Kumamoto. Some papers say \"by 3 August\", so it could have been a little sooner. None says when it first restarted."
+  "notes": "TSMC's first fab in Kumamoto. On the night of the quake TSMC said operations were gradually being restored. The next day JASM said adjusting its machines would take some time. Neither says when it first made chips again. Some papers say it was back to normal \"by 3 August\", so it could have been a little sooner."
 }

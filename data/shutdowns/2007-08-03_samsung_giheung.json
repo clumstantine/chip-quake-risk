@@ -55,7 +55,7 @@
         "published": "2007-08-05"
       }
     ],
-    "about": false,
+    "about": true,
     "measures": "not stated",
     "reached": "2007-08-04"
   },
@@ -76,5 +76,5 @@
     }
   ],
   "checks": [],
-  "notes": "Six lines in the K2 area stopped for 21.5 hours. The rest of the site kept running."
+  "notes": "Six lines in the K2 area stopped for 21.5 hours. The rest of the site kept running. The company said production was back to normal at noon the next day, but workers told a reporter that it wasn't quite complete yet."
 }

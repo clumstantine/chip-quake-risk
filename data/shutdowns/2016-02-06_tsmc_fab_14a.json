@@ -46,18 +46,30 @@
   "days_to_90": "Not stated",
   "days_to_full": {
     "low": 7,
-    "high": 7,
+    "high": 51,
     "quotes": [
       {
         "text": "直到13日才完全恢復產能。",
         "url": "https://www.cw.com.tw/article/5074578",
         "language": "zh",
         "published": "2016-02-16"
+      },
+      {
+        "text": "已于上周六全数正常运作",
+        "url": "http://www.tjic.com.cn/newsdetails/2072516733572509696.html",
+        "language": "zh",
+        "published": "2016-02-15"
+      },
+      {
+        "text": "雖然2月南台灣強震影響晶片產出，但目前所有生產線已回復正常量產",
+        "url": "https://www.chinatimes.com/newspapers/20160328000032-260202",
+        "language": "zh",
+        "published": "2016-03-28"
       }
     ],
     "about": false,
     "measures": "not stated",
-    "reached": "2016-02-13"
+    "reached": null
   },
   "forecasts": [
     {
@@ -73,8 +85,22 @@
       ],
       "milestone": "days_to_90",
       "made_by": "company"
+    },
+    {
+      "low": 7,
+      "high": 7,
+      "quotes": [
+        {
+          "text": "受損較嚴重的14A廠預計今天可100％恢復產能",
+          "url": "https://www.chinatimes.com/newspapers/20160213000215-260102",
+          "language": "zh",
+          "published": "2016-02-13"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
     }
   ],
   "checks": [],
-  "notes": "The dates come from a magazine and a newspaper. TSMC gave none. On 17 February it said this fab's equipment would take longer to recover than it first estimated, and that wafers would arrive 10 to 50 days late."
+  "notes": "TSMC's spokesperson said 85% of the tools were back by 12 February and all of them on the 13th. But on 17 February the company wrote that this fab's equipment would take longer to recover than it first estimated, and that wafers would arrive 10 to 50 days late. By 28 March a newspaper said every line was back to normal."
 }

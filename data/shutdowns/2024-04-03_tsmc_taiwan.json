@@ -19,6 +19,12 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000034/a20240403.htm",
       "language": "en",
       "published": "2024-04-03"
+    },
+    {
+      "text": "5／4／3奈米先進製程廠區，則未進行人員疏散，停機檢查已在震後6～8小時恢復逾9成運作",
+      "url": "https://www.ctee.com.tw/news/20240405700208-430201",
+      "language": "zh",
+      "published": "2024-04-05"
     }
   ],
   "days_stopped": "Not stated",
@@ -61,5 +67,5 @@
   },
   "forecasts": [],
   "checks": [],
-  "notes": "All of TSMC's fabs in Taiwan together. On 5 April it said some lines in the areas shaken hardest were still not back."
+  "notes": "All of TSMC's fabs in Taiwan together. TrendForce, a research firm, said the most advanced ones (5, 4 and 3 nm) stopped for checks and were over 90% back within 6 to 8 hours. On 5 April the company said some lines in the areas shaken hardest were still not back."
 }

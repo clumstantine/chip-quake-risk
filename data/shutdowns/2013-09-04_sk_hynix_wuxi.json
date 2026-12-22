@@ -36,11 +36,31 @@
     "measures": "not stated",
     "reached": "2013-09-07"
   },
-  "days_to_50": "Not stated",
+  "days_to_50": {
+    "low": 58,
+    "high": 87,
+    "quotes": [
+      {
+        "text": "Capacity at the Wuxi fab in October and November was 30K and 70K wafers per month, respectively.",
+        "url": "https://www.trendforce.com/presscenter/news/20131212-7964.html",
+        "language": "en",
+        "published": "2013-12-12"
+      },
+      {
+        "text": "the plant is expected to return to fully loaded 130K wafers per month in January 2014",
+        "url": "https://www.trendforce.com/presscenter/news/20131212-7964.html",
+        "language": "en",
+        "published": "2013-12-12"
+      }
+    ],
+    "about": false,
+    "measures": "wafer starts",
+    "reached": null
+  },
   "days_to_90": "Not stated",
   "days_to_full": {
     "low": 76,
-    "high": 87,
+    "high": 146,
     "quotes": [
       {
         "text": "2013년 11월 20일, 화재 사고로 가동이 중단되 었던 중국 우시FAB이 완전 정상화(웨이퍼 투 입 기준)가 되었습니다. 사고가 발생한 2013년 9월 4일로부터 76일 만이었습니다.",
@@ -49,15 +69,15 @@
         "published": "2014-04-01"
       },
       {
-        "text": "우시 공장은 지난해 11월말 웨이퍼 생산 기준으로 정상 수준에 도달했다",
-        "url": "https://www.seoulfn.com/news/articleView.html?idxno=185915",
+        "text": "중국 우시 공장은 지난 11월말 웨이퍼 투입 기준 정상화가 이뤄졌고 지금은 생산 기준으로 정상 수준까지 올라왔다",
+        "url": "https://www.ddaily.co.kr/page/view/2014012809221124531",
         "language": "ko",
         "published": "2014-01-28"
       }
     ],
     "about": false,
-    "measures": "wafer starts",
-    "reached": "2013-11-20"
+    "measures": "output",
+    "reached": null
   },
   "forecasts": [
     {
@@ -118,5 +138,5 @@
     }
   ],
   "checks": [],
-  "notes": "Two of the three lines restarted after three days. The damaged line restarted on 10 October (day 36). The company counts 20 November as day 76, but later spoke of late November. TrendForce, a research firm, still expected mid-January in December. Shipments took longer: the company expected them back to normal in the first quarter of 2014."
+  "notes": "Two of the three lines restarted after three days, and the damaged one on 10 October (day 36). The company says wafers going in were back to normal on 20 November (day 76), and chips coming out by 28 January (day 146). TrendForce, a research firm, counted 70,000 wafers a month in November, against 130,000 when full. That's how we know when half was back."
 }

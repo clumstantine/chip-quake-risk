@@ -1,10 +1,10 @@
 {
-  "id": "2016-04-14_sony_oita",
-  "plant": "Sony Oita",
+  "id": "2016-04-16_sony_nagasaki",
+  "plant": "Sony Nagasaki",
   "company": "Sony",
   "country": "Japan",
   "event": "2016 Kumamoto earthquake",
-  "start": "2016-04-14",
+  "start": "2016-04-16",
   "start_precision": "day",
   "cause": "earthquake",
   "evidence": [
@@ -15,10 +15,16 @@
       "published": "2016-04-18"
     },
     {
-      "text": "Oita Technology Center (located in Oita City, Oita Prefecture)",
+      "text": "Nagasaki Technology Center (located in Isahaya City, Nagasaki Prefecture)",
       "url": "https://www.sony.com/en/SonyInfo/News/Press/201604/16-039E",
       "language": "en",
       "published": "2016-04-18"
+    },
+    {
+      "text": "長崎県と大分県の半導体工場の一部ラインも16日から停止した。",
+      "url": "https://www.bousai.go.jp/kyoiku/kigyou/topics/pdf/kumamoto_report.pdf",
+      "language": "ja",
+      "published": "2017-03-01"
     },
     {
       "text": "Immediately following the earthquakes, we suspended operations at Kumamoto, Nagasaki and Oita, so as to investigate the impact on the building and equipment, but we quickly restarted production at Nagasaki and Oita.",
@@ -29,7 +35,7 @@
   ],
   "days_stopped": {
     "low": 1,
-    "high": 3,
+    "high": 1,
     "quotes": [
       {
         "text": "had been temporarily halted, the affected equipment has been sequentially restarted from April 17, and production has resumed.",
@@ -47,5 +53,5 @@
   "days_to_full": "Not stated",
   "forecasts": [],
   "checks": [],
-  "notes": "Only some of the equipment stopped. Sony doesn't say whether that was after the quake of 14 April or the larger one of 16 April, so this is one to three days."
+  "notes": "Only some of its lines stopped, on the day of the second and larger quake. The report that gives the day quotes a newspaper of 17 April 2016."
 }

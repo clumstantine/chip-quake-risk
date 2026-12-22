@@ -1,0 +1,39 @@
+{
+  "id": "2026-07-28_phenitec_kagoshima",
+  "plant": "Phenitec Kagoshima",
+  "company": "Phenitec",
+  "country": "Japan",
+  "event": "2026 Kumamoto earthquake",
+  "start": "2026-07-28",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "2026年7月28日 16時27分頃、熊本地方で発生した地震の影響により、鹿児島工場の 生産ラインは一時的に操業を停止いたしました。",
+      "url": "https://phenitec.co.jp/2026/07/28/4856/",
+      "language": "ja",
+      "published": "2026-07-28"
+    }
+  ],
+  "days_stopped": {
+    "low": 1,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "(2026.07.29 追記) 鹿児島工場は、クリーンルームの安全を確認を終え、生産設備の点検作業を行い、 全面的に生産を再開しております。",
+        "url": "https://phenitec.co.jp/2026/07/28/4856/",
+        "language": "ja",
+        "published": "2026-07-29"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2026-07-29"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "The company added a line to its notice on 29 July, saying production had restarted throughout the plant. That could have been less than a full day after the quake. It doesn't say when output was back to normal, or how much was lost."
+}

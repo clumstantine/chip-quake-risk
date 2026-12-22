@@ -9,6 +9,7 @@ id,event,plant,company,start,milestone,low,high,made_by,published,links
 2013-09-04_sk_hynix_wuxi,2013 Wuxi plant fire,SK Hynix Wuxi,SK Hynix,2013-09-04,days_to_full,91,182,analyst,2013-09-13,https://www.trendforce.com/presscenter/news/20130913-7802.html
 2013-09-04_sk_hynix_wuxi,2013 Wuxi plant fire,SK Hynix Wuxi,SK Hynix,2013-09-04,days_to_full,129,138,analyst,2013-12-12,https://www.trendforce.com/presscenter/news/20131212-7964.html
 2016-02-06_tsmc_fab_14a,2016 Meinong earthquake,TSMC Fab 14A,TSMC,2016-02-06,days_to_90,2,3,company,2016-02-07,https://www.ctee.com.tw/news/20160207700001-439901
+2016-02-06_tsmc_fab_14a,2016 Meinong earthquake,TSMC Fab 14A,TSMC,2016-02-06,days_to_full,7,7,company,2016-02-13,https://www.chinatimes.com/newspapers/20160213000215-260102
 2016-02-06_tsmc_fab_14b,2016 Meinong earthquake,TSMC Fab 14B,TSMC,2016-02-06,days_to_90,2,3,company,2016-02-07,https://www.ctee.com.tw/news/20160207700001-439901
 2016-02-06_tsmc_fab_6,2016 Meinong earthquake,TSMC Fab 6,TSMC,2016-02-06,days_to_90,2,3,company,2016-02-07,https://www.ctee.com.tw/news/20160207700001-439901
 2016-04-14_renesas_kawashiri,2016 Kumamoto earthquake,Renesas Kawashiri,Renesas,2016-04-14,days_to_full,38,38,company,2016-05-10,https://www.renesas.com/en/about/newsroom/update-7-impact-2016-kumamoto-earthquake-renesas-electronics-operations
