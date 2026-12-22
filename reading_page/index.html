@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Article reading</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Sofia+Sans+Condensed:wght@800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#000,#f7efe9);--soft:light-dark(#4a4a4a,#c9bcb4);--line:light-dark(#c9c9c6,#4a3b33);--pane:light-dark(#f0f0ed,#211813);--red:#ff4a1c;--mark:light-dark(#ffd3c6,#74290f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,legend.big{font-family:"Sofia Sans Condensed","Arial Narrow",system-ui,sans-serif;font-weight:800;line-height:1.08;margin:0}
+h1{font-size:clamp(28px,3.4vw,40px);overflow-wrap:anywhere}
+p,ul,fieldset,legend{margin:0;padding:0;border:0}
+a{color:inherit;text-underline-offset:3px}
+button,input,select,textarea{font:inherit;font-size:16px;color:inherit;border-radius:0}
+button{min-height:44px;padding:8px 16px;background:none;border:1px solid var(--ink);font-weight:600;cursor:pointer}
+button:disabled{opacity:.35;cursor:default}
+button.main{background:var(--ink);color:var(--bg)}
+input,select,textarea{width:100%;min-height:44px;padding:8px 10px;background:var(--bg);border:1px solid var(--line)}
+input[type=checkbox]{width:22px;min-height:22px;height:22px;flex:none;accent-color:var(--red)}
+textarea{resize:vertical;line-height:1.4}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 20px;background:var(--red);color:#000;padding:10px max(2.5vw,16px)}
+.bar button{border-color:#000}.bar :focus-visible{outline-color:#000}
+nav{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:10px 14px;align-items:center;padding:12px max(2.5vw,16px);border-bottom:1px solid var(--line)}
+article{padding:28px max(2.5vw,16px) 48px}
+article>*{max-width:1100px}
+.facts{display:flex;flex-wrap:wrap;align-items:start;gap:8px 28px;margin:14px 0 26px;color:var(--soft)}
+.facts label,.facts input{color:var(--ink)}
+.facts .f{width:190px}
+#text p{margin:0 0 .9em;overflow-wrap:anywhere;font-size:17px;max-width:70ch}
+.row,.heads{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 34px}
+.one .row{grid-template-columns:minmax(0,1fr)}
+.heads{font-weight:600;font-size:14px;padding-bottom:10px;margin-bottom:16px;border-bottom:1px solid var(--line)}
+.cited{background:var(--mark)}
+#hint{position:sticky;top:0;background:var(--ink);color:var(--bg);padding:10px 14px;margin-bottom:16px;font-weight:600}
+.picking [data-sentence]{cursor:pointer}
+.picking [data-sentence]:hover{background:var(--red);color:#000}
+form{background:var(--pane);padding:28px max(2.5vw,16px) 48px}
+form>*+*,.stop>*+*,.number>*+*,.forecast>*+*,[data-given]>*+*{margin-top:14px}
+#add-stop{margin-top:22px}
+legend.big{font-size:25px;padding:0 0 12px}
+.stop,.number,.forecast{border-top:1px solid var(--line);padding-top:16px}
+.stop{border-top:3px solid var(--ink);margin-top:26px}
+.stop>legend,.forecast>legend{float:left;width:100%;padding-bottom:10px}.stop>legend+*,.forecast>legend+*{clear:both}
+.number>legend,.forecast>legend{font-weight:600}
+.number>legend{float:left;width:100%}.number>legend+*{clear:both;padding-top:8px;margin:0}
+.f>label{display:block;font-size:15px;padding-bottom:3px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.check{display:flex;gap:10px;align-items:center;min-height:44px}
+.radios{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.radios label{position:relative;display:grid;place-items:center;min-height:48px;padding:6px;text-align:center;background:var(--bg);border:1px solid var(--line);font-weight:600}
+.radios input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.radios label:has(:checked){background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.radios label:has(:focus-visible){outline:3px solid var(--red);outline-offset:2px}
+.quote button{margin-top:8px}
+.warn{font-weight:600;padding:8px 10px;margin-top:6px;background:var(--mark)}
+.note{font-size:15px;color:var(--soft)}
+#missing:not(:empty),#finished:not(:empty){border:3px solid var(--red);padding:14px 16px;background:var(--bg)}
+#finished:not(:empty){border-color:var(--ink);font-weight:600}
+#removed{position:sticky;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--ink);color:var(--bg);padding:8px 8px 8px 16px;font-weight:600}
+#removed button{border-color:var(--bg)}
+#missing ul{list-style:none}
+#missing button{border:0;padding:6px 0;text-align:start;text-decoration:underline;text-underline-offset:3px;font-weight:400}
+details{border-bottom:1px solid var(--line);padding-bottom:14px}
+summary{font-weight:600;cursor:pointer;min-height:44px;display:flex;align-items:center}
+summary::after{content:"+";margin-inline-start:auto;font-size:22px}[open]>summary::after{content:"\2212"}
+details li{margin:0 0 9px 18px}
+.ends{display:flex;flex-wrap:wrap;gap:10px}
+.ends [data-do=drop]{margin-inline-start:auto}
+[hidden]{display:none!important}
+@media(min-width:1000px){
+html,body{height:100%}
+body{display:grid;grid-template-rows:auto auto minmax(0,1fr)}
+main{display:grid;grid-template-columns:minmax(0,1fr) 430px;min-height:0}
+article,form{overflow-y:auto}
+}
+@media(max-width:620px){
+nav{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+nav .f{grid-column:1/-1;grid-row:1}#count{grid-column:1/-1}
+.row,.heads{grid-template-columns:minmax(0,1fr)}
+.row p+p{font-size:15px!important;color:var(--soft);margin-top:-.5em!important}
+.pair{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="bar">
+  <p><b>Private: this page holds full articles. Don't share it.</b></p>
+  <p><span id="state" role="status">Loading your answers…</span> <button type="button" data-do="copy" id="copy-now" hidden>Copy all answers</button></p>
+</header>
+<nav aria-label="Articles">
+  <button type="button" data-do="previous" id="previous">Previous article</button>
+  <div class="f"><select id="go" aria-label="Go to an article"></select></div>
+  <button type="button" data-do="next" id="next">Next article</button>
+  <p id="count"></p>
+</nav>
+<main>
+  <article>
+    <h1 id="title"></h1>
+    <div class="facts">
+      <p><a id="link" rel="noreferrer"></a><br><span id="language"></span></p>
+      <div class="f"><label for="published">Published</label><input type="date" id="published" data-path="published" max="9999-12-31"><p class="note"></p></div>
+      <p class="note">Change the date if the<br>article shows another.</p>
+    </div>
+    <p id="hint" hidden>Click the sentence that shows it. Press Esc to stop.</p>
+    <div class="heads" id="heads"><span>AI translation. It can be wrong.</span><span>Original. Quotes come from here.</span></div>
+    <div id="text"></div>
+  </article>
+  <form id="form" autocomplete="off">
+    <fieldset>
+      <legend class="big">Does this article say a chip plant stopped?</legend>
+      <div class="radios">
+        <label><input type="radio" name="reports" id="yes" value="yes" data-path="reports_shutdown">Yes</label>
+        <label><input type="radio" name="reports" id="no" value="no" data-path="reports_shutdown">No</label>
+        <label><input type="radio" name="reports" id="cant-tell" value="can't tell" data-path="reports_shutdown">Can't tell</label>
+        <label><input type="radio" name="reports" id="not-an-article" value="not an article" data-path="reports_shutdown">Not an article</label>
+      </div>
+    </fieldset>
+    <details id="help">
+      <summary>How to answer</summary>
+      <ul>
+        <li>Use only this article, even if you know more about what happened.</li>
+        <li>Say yes if a chip plant stopped in 1995 or later, fully or partly, because of an earthquake, fire, power cut, flood, storm, contamination or malware. A short mention counts, even with no numbers.</li>
+        <li>Leave out plants that kept running. If only part of a plant stopped, answer for that part.</li>
+        <li>“Not stated” is a good answer. Don't work out a number the article doesn't support.</li>
+        <li>Count days from the day the plant stopped. Twelve hours are 0.5, a month is 30 days, three months are 91 and six months are 182. “Within a month” is between 0 and 30.</li>
+        <li>Test runs don't count as a restart. “Almost back to normal” counts as everything being back.</li>
+        <li>What someone expected goes under forecasts, however sure they sound.</li>
+        <li>“Not an article” is for menus, error messages, adverts and lists of products.</li>
+      </ul>
+    </details>
+    <div id="stops"></div>
+    <p id="removed" role="status" hidden><span></span><button type="button" data-do="undo">Undo</button></p>
+    <div class="f"><label for="note">Was anything confusing?</label><textarea id="note" data-path="note" rows="2"></textarea></div>
+    <div id="missing" role="alert"></div>
+    <div class="ends"><button type="button" class="main" data-do="done" id="done">Done, next article</button></div>
+    <p id="finished" role="status"></p>
+    <div class="ends"><button type="button" data-do="copy" id="copy">Copy all answers</button><button type="button" data-do="file" id="file" hidden>Save them as a file</button></div>
+    <p id="copied" class="note" role="status"></p>
+    <textarea id="all" rows="4" readonly hidden aria-label="All answers, to copy by hand"></textarea>
+  </form>
+</main>
+<script>
+{
+const $ = (selector, root = document) => root.querySelector(selector);
+const LANGUAGES = { en: "In English", zh: "In Chinese", ja: "In Japanese", ko: "In Korean" };
+const NUMBERS = {
+  days_stopped: "Days until anything restarted",
+  days_to_50: "Days until half was back",
+  days_to_90: "Days until 90% was back",
+  days_to_full: "Days until everything was back",
+};
+const HOW = [["days", "This many days"], ["between", "Between two numbers of days"], ["at least", "At least this many days"], ["date", "On this date"]];
+const CAUSES = ["earthquake", "fire", "power cut", "flood", "storm", "contamination", "malware"];
+const MEASURES = [["not stated", "It doesn't say"], ["tools running", "Tools running"], ["wafer starts", "Wafers started"], ["output", "Output"], ["shipments", "Shipments"]];
+const MADE_BY = [["", "Choose"], ["company", "The company"], ["analyst", "An analyst or research firm"], ["press", "The news outlet"], ["other", "Someone else"]];
+const BLANK = { how: "not stated", low: "", high: "", date: "", about: false, measures: "not stated", quote: "" };
+const blankStop = () => ({
+  plant: "", company: "", country: "", cause: "", start_known: "day", start: "", start_month: "", evidence: [""],
+  ...Object.fromEntries(Object.keys(NUMBERS).map((name) => [name, { ...BLANK }])), forecasts: [],
+});
+const blankForecast = () => ({ how: "days", low: "", high: "", date: "", quote: "", milestone: "", made_by: "" });
+const blankAnswer = (article) => ({
+  article_id: article.id, reports_shutdown: "", published: article.published, shutdowns: [], note: "", seconds: 0, done: false, saved_at: "",
+});
+
+const DAY = 864e5; // in milliseconds
+
+let articles = [], at = 0, picking = null, lastActive = Date.now();
+let removed = []; // what "Undo" can bring back: the shutdowns and forecasts taken out of this article
+const answers = {};
+const article = () => articles[at];
+const answer = () => answers[article().id];
+const newest = (a, b) => (!a || (b && b.saved_at > a.saved_at) ? b : a);
+
+/* ---------- Where the answers are. Every change goes into this browser at once. A site that hosts this page can store them
+   somewhere safer too, by setting window.host before this script runs. Each part of it is optional:
+     store()          gives { save(id, answer), watch(show, lost) } or nothing. show() is given every answer it holds
+     files()          gives a function that saves a file, given its name and its text, or nothing
+     begin(start)     calls start(), with what remember() was last given if the site has just replaced the page
+     remember(state)  asks for state() before it replaces the page ---------- */
+const host = window.host ?? { files: () => download };
+const download = (name, text) => make("a", "", { download: name, href: URL.createObjectURL(new Blob([text])) }).click();
+const ask = async (part) => { try { return (await host[part]?.()) ?? null; } catch { return null; } };
+const keep = () => { try { localStorage.setItem("reading-" + article().id, JSON.stringify(answer())); return true; } catch { return false; } };
+const kept = (id) => { try { return JSON.parse(localStorage.getItem("reading-" + id)); } catch { return null; } };
+
+const LIMIT = 15_000; // a save that takes longer than this has failed
+const waiting = new Map(); // answers whose newest version isn't known to be stored, each with the number of that version
+const sentAgain = new Set();
+let store = null, saveFile = null, ready = false, slow = false, failed = false, inBrowser = true;
+let versions = 0, writing = false, timer;
+
+/** Say where the answers are. Nothing else on this page may say that they're saved. */
+function tell() {
+  const all = `All ${articles.length} done`;
+  const [now, end, copy] =
+    !ready ? [slow ? "Still loading your answers. If this doesn't change, reload the page." : "Loading your answers…", ""]
+    : store && !waiting.size ? ["Saved", `${all}. They're saved here, so there's nothing to send.`]
+    : store && !failed ? ["Saving…", `${all}. Saving them…`]
+    : !window.host && inBrowser ? ["Kept in this browser only. Copy your answers when you finish.", `${all}. They're only in this browser, so copy them now.`, true]
+    : ["Not saved. Copy your answers before you close this page.", `${all}, but they aren't saved. Copy them before you close this page.`, true];
+  const put = (selector, text) => { if ($(selector).textContent !== text) $(selector).textContent = text; };
+  put("#state", now);
+  put("#finished", articles.every((one) => answers[one.id].done) ? end : "");
+  $("#copy-now").hidden = !copy;
+}
+function changed(done = false) {
+  answer().done = done;
+  answer().saved_at = new Date().toISOString();
+  inBrowser = keep();
+  if (store) {
+    waiting.set(article().id, ++versions);
+    writeSoon();
+  }
+  tell();
+}
+const writeSoon = () => { clearTimeout(timer); timer = setTimeout(write, 500); }; // after a pause in typing
+async function write() {
+  if (!store || writing) return;
+  writing = true;
+  try {
+    for (const id of waiting.keys()) await Promise.race([save(id), new Promise((_, late) => setTimeout(late, LIMIT))]);
+    failed = false;
+  } catch {
+    failed = true; // the next change tries again
+  }
+  writing = false;
+  tell();
+  if (waiting.size && !failed) writeSoon(); // something changed in the meantime
+}
+/** Store one answer. This still counts if the reply comes after the limit, unless the answer has changed since. */
+async function save(id) {
+  const version = waiting.get(id);
+  await store.save(id, structuredClone(answers[id]));
+  if (waiting.get(id) === version) waiting.delete(id);
+  if (!waiting.size) failed = false;
+  tell();
+}
+/** The store says what it holds. The newest version of each answer wins, whether it's here or there. */
+function stored(saved, open) {
+  const there = Object.fromEntries(saved.map((one) => [one.article_id, one])), first = !ready;
+  let shown = false, behind = false;
+  for (const { id } of articles) {
+    const mine = answers[id].saved_at, theirs = there[id]?.saved_at ?? "";
+    if (theirs > mine) {
+      answers[id] = structuredClone(there[id]);
+      waiting.delete(id);
+      shown ||= id === article().id;
+    } else if (mine > theirs && !waiting.has(id) && !sentAgain.has(mine)) {
+      sentAgain.add(mine); // once for each version, so that this can't go round in circles
+      waiting.set(id, ++versions);
+      behind = true;
+    }
+  }
+  if (first) {
+    unlock();
+    go(open ?? firstUnfinished());
+  } else if (shown) {
+    removed = [];
+    draw();
+  }
+  if (behind) write();
+  progress();
+  tell();
+}
+function unlock() {
+  ready = true;
+  $("#form").inert = $("#published").disabled = false;
+  tell();
+}
+
+/* ---------- The article. Every word of it is set as text, never as markup. ---------- */
+const lines = (text) => text.split("\n").map((line) => line.trim()).filter(Boolean);
+const squash = (text) => text.normalize("NFKC").replace(/\s+/g, "");
+const make = (tag, text = "", set = {}) => Object.assign(document.createElement(tag), { textContent: text }, set);
+
+function sentences(line, language) {
+  if (!Intl.Segmenter) return [line];
+  return [...new Intl.Segmenter(language, { granularity: "sentence" }).segment(line)].map((part) => part.segment);
+}
+function showArticle() {
+  const { title, url, language, text, translation } = article();
+  stopPicking();
+  removed = [];
+  $("#title").textContent = title;
+  $("#title").lang = language;
+  $("#link").textContent = URL.canParse(url) ? new URL(url).hostname : url;
+  if (/^https?:/.test(url)) $("#link").href = url;
+  $("#language").textContent = LANGUAGES[language];
+  const translated = translation && lines(translation);
+  $("#heads").hidden = !translated;
+  $("#text").className = translated ? "" : "one";
+  $("#text").replaceChildren(...lines(text).map((line, n) => {
+    const row = make("div", "", { className: "row" }), original = make("p", "", { lang: language });
+    for (const part of sentences(line, language)) {
+      const span = make("span", part);
+      span.dataset.sentence = "";
+      original.append(span);
+    }
+    row.append(...(translated ? [make("p", translated[n])] : []), original);
+    return row;
+  }));
+  $("article").scrollTop = $("#form").scrollTop = 0;
+  draw();
+  progress();
+}
+
+/* ---------- The form. The boxes are fixed text, and what was typed is put in afterwards. ---------- */
+const id = (path) => path.replace(/[._]/g, "-");
+const box = (path, label, type = "text", more = "") => `<div class="f"><label for="${id(path)}">${label}</label><input id="${id(path)}" data-path="${path}" type="${type}" ${more}${type === "date" ? 'max="9999-12-31"><p class="note"></p>' : ">"}</div>`;
+const choice = (path, label, options) => `<div class="f"><label for="${id(path)}">${label}</label><select id="${id(path)}" data-path="${path}">${options.map(([value, text]) => `<option value="${value}">${text}</option>`).join("")}</select></div>`;
+const words = (path, label) => `<div class="f quote"><label for="${id(path)}">${label}</label><textarea id="${id(path)}" data-path="${path}" data-quote rows="3"></textarea><p class="warn" hidden></p><button type="button" data-do="pick" data-at="${path}">Pick from the article</button></div>`;
+const days = 'min="0" step="any" inputmode="decimal"';
+const amount = (path, options) => `${choice(path + ".how", "How the article gives it", options)}
+  <div data-given="${path}"><div class="pair" data-days>${box(path + ".low", "Days", "number", days)}${box(path + ".high", "To", "number", days)}</div>
+  <div data-date>${box(path + ".date", "Date", "date")}<p class="note" data-count></p></div>`;
+const numberOf = (path, title) => `<fieldset class="number"><legend>${title}</legend>${amount(path, [["not stated", "Not stated"], ...HOW])}
+  <label class="check"><input type="checkbox" id="${id(path)}-about" data-path="${path}.about">The article says “about” or “around”</label>
+  ${choice(path + ".measures", "What was back?", MEASURES)}${words(path + ".quote", "Quote")}</div></fieldset>`;
+const forecastOf = (path, n) => `<fieldset class="forecast"><legend>Forecast ${n}</legend>
+  ${choice(path + ".milestone", "What they expected", [["", "Choose"], ...Object.entries(NUMBERS)])}${choice(path + ".made_by", "Who expected it", MADE_BY)}
+  ${amount(path, HOW)}${words(path + ".quote", "Quote")}</div><button type="button" data-do="drop" data-at="${path}">Remove this forecast</button></fieldset>`;
+const stopOf = (stop, n) => {
+  const path = `shutdowns.${n}`;
+  return `<fieldset class="stop"><legend class="big">Shutdown ${n + 1}</legend>
+  <div class="pair">${box(path + ".plant", "Plant")}${box(path + ".company", "Company")}</div>
+  <div class="pair">${box(path + ".country", "Country")}${choice(path + ".cause", "Cause", [["", "Choose"], ...CAUSES.map((cause) => [cause, cause[0].toUpperCase() + cause.slice(1)])])}</div>
+  <div class="pair">${choice(path + ".start_known", "When did it stop?", [["day", "It gives the day"], ["month", "It gives only the month"], ["not stated", "Not stated"]])}
+  <div data-start>${box(path + ".start", "Day it stopped", "date")}${box(path + ".start_month", "Month, like 2013-09", "month", 'placeholder="2013-09"')}</div></div>
+  ${stop.evidence.map((_, i) => words(`${path}.evidence.${i}`, i ? `Quote ${i + 1}` : "Quote for the plant, the date and the cause")).join("")}
+  <button type="button" data-do="add-quote" data-at="${path}.evidence">Add another quote</button>
+  ${Object.entries(NUMBERS).map(([name, title]) => numberOf(`${path}.${name}`, title)).join("")}
+  ${stop.forecasts.map((_, i) => forecastOf(`${path}.forecasts.${i}`, i + 1)).join("")}
+  <div class="ends"><button type="button" data-do="add-forecast" data-at="${path}.forecasts">Add a forecast</button><button type="button" data-do="drop" data-at="${path}">Remove this shutdown</button></div></fieldset>`;
+};
+const inWords = (date) => date && new Date(date).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+const get = (path) => path.split(".").reduce((value, key) => value?.[key], answer());
+const put = (path, value) => { const keys = path.split("."), last = keys.pop(); (keys.length ? get(keys.join(".")) : answer())[last] = value; };
+
+function draw() {
+  const { shutdowns } = answer();
+  $("#stops").innerHTML = shutdowns.map(stopOf).join("") + (shutdowns.length ? '<button type="button" data-do="add-stop" id="add-stop">Add another shutdown</button>' : "");
+  $("#missing").replaceChildren();
+  for (const field of document.querySelectorAll("[data-path]")) {
+    const value = get(field.dataset.path);
+    if (field.type === "radio") field.checked = field.value === value;
+    else if (field.type === "checkbox") field.checked = value;
+    else field.value = value;
+  }
+  sync();
+}
+/** Show what the answers so far call for, without touching what's being typed. */
+function sync() {
+  $("#stops").hidden = answer().reports_shutdown !== "yes";
+  $("#removed").hidden = $("#stops").hidden || !removed.length;
+  $("#removed span").textContent = removed.length ? `${removed.at(-1).name} removed` : "";
+  for (const part of document.querySelectorAll("[data-given]")) {
+    const { how, date } = get(part.dataset.given), between = how === "between";
+    part.hidden = how === "not stated";
+    $("[data-days]", part).hidden = how === "date";
+    $("[data-date]", part).hidden = how !== "date";
+    const [low, high] = part.querySelectorAll("[data-days] .f");
+    $("label", low).textContent = between ? "From" : "Days";
+    high.hidden = !between;
+    $("[data-count]", part).textContent = countDays(stopAt(part.dataset.given), date);
+  }
+  for (const part of document.querySelectorAll("[data-start]")) {
+    const { start_known } = stopAt($("[data-path]", part).dataset.path), [day, month] = part.children;
+    day.hidden = start_known !== "day";
+    month.hidden = start_known !== "month";
+  }
+  // A box can show 9 October as 09/10 or 10/09, so the date is written out as well.
+  for (const field of document.querySelectorAll("[type=date]")) field.nextElementSibling.textContent = inWords(field.value);
+  for (const field of document.querySelectorAll("[data-quote]")) {
+    const wrong = quoteProblem(field.value), warning = field.nextElementSibling;
+    warning.hidden = !wrong;
+    warning.textContent = wrong ?? "";
+  }
+  const cited = answer().reports_shutdown === "yes" ? [...document.querySelectorAll("[data-quote]")].map((field) => squash(field.value)).filter((quote) => quote.length > 3) : [];
+  for (const span of document.querySelectorAll("[data-sentence]")) {
+    const text = squash(span.textContent);
+    span.className = text && cited.some((quote) => quote.includes(text) || text.includes(quote)) ? "cited" : "";
+  }
+}
+function progress() {
+  const done = articles.filter((one) => answers[one.id].done).length;
+  $("#count").textContent = `${done} of ${articles.length} done`;
+  $("#go").replaceChildren(...articles.map((one, n) => make("option", `${n + 1}. ${one.title}${answers[one.id].done ? " (done)" : ""}`, { value: n })));
+  $("#go").value = at;
+  $("#previous").disabled = at === 0;
+  $("#next").disabled = at === articles.length - 1;
+}
+const firstUnfinished = (from = 0) => {
+  const order = articles.map((_, n) => (from + n) % articles.length);
+  return order.find((n) => !answers[articles[n].id].done) ?? at;
+};
+
+/* ---------- What's still missing or can't be right. src/chipquake/record.py has the same rules, and it has the last word. ---------- */
+const MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December";
+const word = (options, flags = "") => new RegExp(`(?<![\\p{L}\\p{N}_])(?:${options})(?![\\p{L}\\p{N}_])`, `u${flags}`);
+const NOT_NUMBERS = /四日市|一日も早|하루\s?(?:빨리|속히)/g;
+const NUMBER = [
+  /\d/,
+  /[一二三四五六七八九十百兩两半][個个ヶケかカヵ箇多餘余來来數数幾几半]{0,3}(?:日|天|週|周|星期|月|年|季|小時|小时|時間)/,
+  /하루|이틀|사흘|나흘|닷새|엿새|열흘|일주일|보름|반나절|[한두세석넉]\s?달/,
+  word("(?:(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)[-\\s](?:\\w+\\s)?|half\\san?\\s|an?\\s)(?:hour|day|week|month|year)s?", "i"),
+  word(MONTHS), // with its capital letter, so that "may" isn't May
+];
+const DAY_OF_THE_WEEK = [
+  word("(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day"), word("today|yesterday", "i"),
+  /(?:星期|週|周)[一二三四五六日天]|[月火水木金土日]曜|本日|[今昨][天日]|[월화수목금토일]요일|오늘|어제/,
+];
+const holds = (patterns, quote) => patterns.some((pattern) => pattern.test(quote.normalize("NFKC").replace(NOT_NUMBERS, " ")));
+
+const stopAt = (path) => get(path.split(".").slice(0, 2).join("."));
+function startOf(stop) { // the first and last day on which it can have started
+  if (stop.start_known === "day" && stop.start) return [Date.parse(stop.start), Date.parse(stop.start)];
+  if (stop.start_known === "month" && /^\d{4}-(0[1-9]|1[0-2])$/.test(stop.start_month)) {
+    const [year, month] = stop.start_month.split("-").map(Number);
+    return [Date.UTC(year, month - 1, 1), Date.UTC(year, month, 0)];
+  }
+}
+/** The fewest and most days that a number can mean, or nothing if it isn't all there. "At least" has no most. */
+function rangeOf({ how, low, high, date }, start) {
+  if (how === "date") return date && start ? [Math.max(0, (Date.parse(date) - start[1]) / DAY), (Date.parse(date) - start[0]) / DAY] : undefined;
+  if (low === "" || (how === "between" && high === "")) return;
+  return [+low, { days: +low, between: +high, "at least": Infinity }[how]];
+}
+function countDays(stop, date) {
+  const start = startOf(stop);
+  if (!date) return "";
+  if (!start) return "Say when it stopped, so that the days can be counted.";
+  const [least, most] = rangeOf({ how: "date", date }, start);
+  if (most < 0) return "That's before it stopped.";
+  return `${least === most ? most : `${least} to ${most}`} days after it stopped`;
+}
+/** Whether the quote is somewhere in the text without starting or ending inside a number, as "6 days" does in "16 days". */
+function isWhole(quote, text) {
+  const words = squash(quote), letters = [...words].map((letter) => letter.replace(/[\\^$.*+?()[\]{}|/-]/, "\\$&")).join("\\s*");
+  return new RegExp((/^\d/.test(words) ? "(?<!\\d|\\d[.,])" : "") + letters + (/\d$/.test(words) ? "(?!\\d|[.,]\\d)" : "")).test(text.normalize("NFKC"));
+}
+function quoteProblem(quote) {
+  if (!quote.trim()) return;
+  if (!squash(article().text).includes(squash(quote))) return "This isn't in the article word for word.";
+  if (!isWhole(quote, article().text)) return "This cuts a number in half. Take all of it.";
+  if (quote.trim().length > 300) return `This is ${quote.trim().length} characters. Keep the part that matters, up to 300.`;
+}
+function problems() {
+  const { reports_shutdown, published, shutdowns } = answer(), found = [];
+  const add = (path, text) => found.push([path, text]);
+  if (!published) add("published", "Published is empty");
+  if (!reports_shutdown) add("reports_shutdown", "Choose an answer to the first question");
+  if (reports_shutdown !== "yes") return found;
+  const lastDay = Date.parse(published) + DAY; // a day later than it says, because of time zones
+  shutdowns.forEach((stop, n) => {
+    const path = `shutdowns.${n}`, start = startOf(stop), named = shutdowns.length > 1 ? `Shutdown ${n + 1}, ` : "";
+    for (const name of ["plant", "company", "country", "cause"]) {
+      if (!stop[name].trim()) add(`${path}.${name}`, `${named}${name[0].toUpperCase()}${name.slice(1)} is empty`);
+    }
+    const when = `${path}.${stop.start_known === "month" ? "start_month" : "start"}`;
+    if (stop.start_known !== "not stated" && !start) add(when, `${named}The ${stop.start_known} it stopped is empty`);
+    if (start?.[0] < Date.UTC(1995, 0, 1)) add(when, `${named}We only record shutdowns from 1995 on. Check the date, or remove this shutdown`);
+    if (start?.[0] > lastDay) add(when, `${named}It can't have stopped after the article came out`);
+    if (!stop.evidence.some((quote) => quote.trim())) add(`${path}.evidence.0`, `${named}Add a quote for the plant, the date and the cause`);
+    stop.evidence.forEach((quote, i) => quoteProblem(quote) && add(`${path}.evidence.${i}`, `${named}${quoteProblem(quote)}`));
+    const check = (at, title, given, happened) => {
+      const say = (part, text) => add(`${at}.${part}`, `${named}${title}: ${text}`), { how, low, high, date, quote } = given;
+      const range = rangeOf(given, start), box = how === "date" ? "date" : how === "between" ? "high" : "low";
+      if (how === "date" ? !date : low === "" || (how === "between" && high === "")) say(how === "date" ? "date" : low === "" ? "low" : "high", "add the number");
+      if (how === "date" && date && !start) say("date", "say when it stopped, so that the days can be counted");
+      if (how === "date" && range?.[1] < 0) say("date", "that's before it stopped");
+      if (how !== "date" && (+low < 0 || +high < 0)) say("low", "a number of days can't be below 0");
+      if (range?.[0] > range?.[1] && how === "between") say("low", "the first number is bigger than the second");
+      const most = range?.[1] === Infinity ? range[0] : range?.[1];
+      if (happened && start?.[0] + most * DAY > lastDay) say(box, "the article came out before that day. If someone expected it, add a forecast");
+      if (!quote.trim()) say("quote", "add a quote");
+      else if (quoteProblem(quote)) say("quote", quoteProblem(quote));
+      else if (!holds(happened && how === "date" ? [...NUMBER, ...DAY_OF_THE_WEEK] : NUMBER, quote) && most !== 0) say("quote", "the quote has no number or date in it");
+      return range;
+    };
+    const known = Object.entries(NUMBERS).filter(([name]) => stop[name].how !== "not stated");
+    const ranges = known.map(([name, title]) => check(`${path}.${name}`, title, stop[name], true));
+    known.forEach(([name, title], later) => {
+      const earlier = ranges.findIndex((range, i) => i < later && range?.[0] > ranges[later]?.[1]);
+      if (earlier >= 0) add(`${path}.${name}.${stop[name].how === "date" ? "date" : "low"}`, `${named}${title}: that's sooner than “${known[earlier][1]}”`);
+    });
+    stop.forecasts.forEach((forecast, i) => {
+      const at = `${path}.forecasts.${i}`, title = `Forecast ${i + 1}`;
+      if (!forecast.milestone) add(`${at}.milestone`, `${named}${title}: choose what they expected`);
+      if (!forecast.made_by) add(`${at}.made_by`, `${named}${title}: choose who expected it`);
+      check(at, title, forecast, false);
+    });
+  });
+  return found;
+}
+
+/* ---------- What the buttons do ---------- */
+const focusOn = (path) => { const field = $(`[data-path="${path}"]`); field?.focus(); field?.scrollIntoView({ block: "center" }); };
+function stopPicking() { picking = null; document.body.classList.remove("picking"); $("#hint").hidden = true; }
+const all = () => JSON.stringify(articles.map((one) => answers[one.id]).filter((one) => one.saved_at), null, 2);
+const go = (n) => { at = n; showArticle(); };
+const actions = {
+  previous: () => go(at - 1),
+  next: () => go(at + 1),
+  pick(path) {
+    picking = path;
+    document.body.classList.add("picking");
+    $("#hint").hidden = false;
+    $("#hint").scrollIntoView({ block: "nearest" });
+  },
+  "add-quote"(path) { get(path).push(""); changed(); draw(); focusOn(`${path}.${get(path).length - 1}`); },
+  "add-forecast"(path) { get(path).push(blankForecast()); changed(); draw(); focusOn(`${path}.${get(path).length - 1}.milestone`); },
+  "add-stop"() { answer().shutdowns.push(blankStop()); changed(); draw(); focusOn(`shutdowns.${answer().shutdowns.length - 1}.plant`); },
+  drop(path) {
+    const keys = path.split("."), n = +keys.pop(), list = keys.join("."), whole = list === "shutdowns";
+    const [gone] = get(list).splice(n, 1), emptied = whole && !get(list).length;
+    if (emptied) get(list).push(blankStop());
+    removed.push({ list, n, gone, emptied, name: `${whole ? "Shutdown" : "Forecast"} ${n + 1}` });
+    changed();
+    draw();
+    $("[data-do=undo]").focus({ preventScroll: true });
+  },
+  undo() {
+    const { list, n, gone, emptied } = removed.pop(), there = get(list);
+    const unused = emptied && there.length === 1 && JSON.stringify(there[0]) === JSON.stringify(blankStop());
+    there.splice(n, unused ? 1 : 0, gone);
+    changed();
+    draw();
+    focusOn(`${list}.${n}.${list === "shutdowns" ? "plant" : "milestone"}`);
+  },
+  done() {
+    const found = problems();
+    if (found.length) {
+      const list = make("ul");
+      for (const [path, text] of found) {
+        const button = make("button", text, { type: "button" }), item = make("li");
+        button.onclick = () => focusOn(path);
+        item.append(button);
+        list.append(item);
+      }
+      $("#missing").replaceChildren(make("p", "Not done yet:", { className: "note" }), list);
+      return;
+    }
+    changed(true);
+    const next = firstUnfinished(at + 1);
+    if (next !== at) return go(next);
+    draw();
+    progress();
+    $("#finished").scrollIntoView({ block: "nearest" });
+  },
+  async copy() {
+    try {
+      await navigator.clipboard.writeText(all());
+      $("#copied").textContent = "Copied";
+    } catch {
+      $("#all").hidden = false;
+      $("#all").value = all();
+      $("#all").select();
+      $("#copied").textContent = "Press Ctrl+C or ⌘C to copy these.";
+    }
+  },
+  async file() {
+    try { await saveFile("answers.json", all()); $("#copied").textContent = "Saved as a file"; } catch { $("#copied").textContent = "The file wasn't saved."; }
+  },
+};
+addEventListener("click", (event) => {
+  const button = event.target.closest("[data-do]"), sentence = event.target.closest("[data-sentence]");
+  if (button) actions[button.dataset.do](button.dataset.at);
+  if (sentence && picking) {
+    const path = picking;
+    put(path, sentence.textContent.trim());
+    stopPicking();
+    changed();
+    $(`[data-path="${path}"]`).value = get(path);
+    sync();
+    progress();
+    focusOn(path);
+  }
+});
+addEventListener("input", ({ target }) => {
+  const { path } = target.dataset;
+  if (!path) return;
+  put(path, target.type === "checkbox" ? target.checked : target.value);
+  const first = path === "reports_shutdown" && target.value === "yes" && !answer().shutdowns.length;
+  if (first) answer().shutdowns.push(blankStop());
+  changed();
+  first ? draw() : sync();
+  progress();
+});
+$("#go").addEventListener("change", ({ target }) => go(+target.value));
+$("#form").addEventListener("submit", (event) => event.preventDefault());
+addEventListener("keydown", (event) => event.key === "Escape" && stopPicking());
+addEventListener("online", write);
+
+/* ---------- Reading time: only while this article is unfinished and someone is here ---------- */
+for (const sign of ["pointermove", "pointerdown", "keydown", "scroll", "touchmove"]) addEventListener(sign, () => (lastActive = Date.now()), { capture: true, passive: true });
+setInterval(() => {
+  if (articles.length && !document.hidden && !answer().done && Date.now() - lastActive < 2 * 60_000) answer().seconds += 5;
+}, 5000);
+
+async function start(before) {
+  $("#form").inert = $("#published").disabled = true;
+  try {
+    articles = await (await fetch("articles.json")).json();
+  } catch {
+    $("nav").hidden = $("#form").hidden = $(".facts").hidden = $("#heads").hidden = true;
+    $("#state").textContent = "";
+    $("#title").textContent = "The articles didn't load";
+    $("#text").replaceChildren(make("p", "Reload the page. If that doesn't help, check that a file called articles.json is beside it, and that the page comes from a web server. Opening it with a double-click isn't enough."));
+    return;
+  }
+  for (const one of articles) answers[one.id] = newest(before?.answers?.[one.id], kept(one.id)) ?? blankAnswer(one);
+  go(before?.at ?? firstUnfinished());
+  host.remember?.(() => ({ at, answers }));
+  setTimeout(() => { slow = true; tell(); }, 10_000);
+  store = await ask("store");
+  store ? store.watch((saved) => stored(saved, before?.at), () => { store = null; unlock(); }) : unlock();
+  saveFile = await ask("files");
+  $("#file").hidden = !saveFile;
+}
+(host.begin ?? ((start) => start()))(start);
+}
+</script>
+</body>
+</html>

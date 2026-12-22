@@ -1,0 +1,30 @@
+[
+  {
+    "article_id": "3eaea8abd01c",
+    "reports_shutdown": "yes",
+    "published": "2020-01-28",
+    "shutdowns": [
+      {
+        "plant": "Fab 1",
+        "company": "Example Chips",
+        "country": "Taiwan",
+        "cause": "earthquake",
+        "start_known": "day",
+        "start": "2020-01-10",
+        "start_month": "",
+        "evidence": ["A quake stopped Fab 1 on 10 January 2020."],
+        "days_stopped": {"how": "days", "low": "6", "high": "", "date": "", "about": false, "measures": "not stated", "quote": "restarted after 6 days"},
+        "days_to_50": {"how": "not stated", "low": "", "high": "", "date": "", "about": false, "measures": "not stated", "quote": ""},
+        "days_to_90": {"how": "not stated", "low": "", "high": "", "date": "", "about": false, "measures": "not stated", "quote": ""},
+        "days_to_full": {"how": "date", "low": "", "high": "", "date": "2020-01-26", "about": false, "measures": "not stated", "quote": "fully back on January 26"},
+        "forecasts": [
+          {"how": "at least", "low": "21", "high": "", "date": "", "quote": "expected to need at least 3 weeks", "milestone": "days_to_full", "made_by": "company"}
+        ]
+      }
+    ],
+    "note": "It gives two dates",
+    "seconds": 270,
+    "done": true,
+    "saved_at": "2027-01-25T03:04:05.000Z"
+  }
+]

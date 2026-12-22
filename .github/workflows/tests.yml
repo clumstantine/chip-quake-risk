@@ -12,3 +12,9 @@ jobs:
       - run: uv run ruff check .
       - run: uv run pytest
       - run: uv run chipquake check-privacy
+  reading-page:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: npm install --no-save playwright@1.63.0
+      - run: node --test tests/reading_page.test.mjs
