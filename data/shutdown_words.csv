@@ -1,0 +1,49 @@
+language,word
+en,shutdown
+en,production halted
+en,restart
+en,shut down
+en,halt
+en,suspended
+en,stoppage
+en,outage
+en,offline
+en,resume
+en,resumed
+en,restored
+ja,生産停止
+ja,操業停止
+ja,再開
+ja,稼働停止
+ja,停電
+ja,復旧
+ja,生産を停止
+ja,操業を停止
+ja,稼働を停止
+zh_hant,停工
+zh_hant,停產
+zh_hant,復工
+zh_hant,停機
+zh_hant,跳電
+zh_hant,停電
+zh_hant,恢復生產
+zh_hant,恢復正常
+zh_hant,疏散
+zh_hans,停工
+zh_hans,停产
+zh_hans,复工
+zh_hans,停机
+zh_hans,跳闸
+zh_hans,停电
+zh_hans,恢复生产
+zh_hans,恢复正常
+zh_hans,疏散
+ko,가동 중단
+ko,생산 중단
+ko,재가동
+ko,조업 중단
+ko,셧다운
+ko,정전
+ko,생산 재개
+ko,정상화
+ko,복구

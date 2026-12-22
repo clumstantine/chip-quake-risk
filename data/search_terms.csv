@@ -1,0 +1,26 @@
+plant,company,country,en,ja,zh_hant,zh_hans,ko
+Renesas Naka,Renesas,Japan,Renesas Naka factory,ルネサス 那珂工場,瑞薩 那珂工廠,瑞萨 那珂工厂,르네사스 나카 공장
+Renesas Kawashiri,Renesas,Japan,Renesas Kawashiri factory,ルネサス 川尻工場,瑞薩 川尻工廠,瑞萨 川尻工厂,르네사스 가와시리 공장
+Renesas Nishiki,Renesas,Japan,Renesas Nishiki factory,ルネサス 錦工場,瑞薩 錦工廠,瑞萨 锦工厂,르네사스 니시키 공장
+Renesas Takasaki,Renesas,Japan,Renesas Takasaki factory,ルネサス 高崎工場,瑞薩 高崎工廠,瑞萨 高崎工厂,르네사스 다카사키 공장
+Sony Kumamoto,Sony,Japan,Sony Kumamoto Technology Center,ソニー 熊本テクノロジーセンター,索尼 熊本工廠,索尼 熊本工厂,소니 구마모토 공장
+Mitsubishi Electric Kumamoto,Mitsubishi Electric,Japan,Mitsubishi Electric Kumamoto power device plant,三菱電機 熊本 パワーデバイス製作所,三菱電機 熊本工廠,三菱电机 熊本工厂,미쓰비시전기 구마모토 공장
+JASM Kumamoto,TSMC,Japan,JASM Kumamoto fab,JASM 熊本工場,台積電 熊本廠,台积电 熊本厂,TSMC 구마모토 공장
+Kioxia Yokkaichi,Kioxia,Japan,Kioxia Yokkaichi plant,キオクシア 四日市工場,鎧俠 四日市工廠,铠侠 四日市工厂,키옥시아 욧카이치 공장
+Kioxia Kitakami,Kioxia,Japan,Kioxia Kitakami plant,キオクシア 北上工場,鎧俠 北上工廠,铠侠 北上工厂,키옥시아 기타카미 공장
+Kaga Toshiba,Toshiba,Japan,Kaga Toshiba Electronics,加賀東芝エレクトロニクス,加賀東芝,加贺东芝,가가도시바
+TSMC Tainan,TSMC,Taiwan,TSMC Tainan fab,TSMC 台南工場,台積電 南科廠,台积电 南科厂,TSMC 타이난 공장
+TSMC Hsinchu,TSMC,Taiwan,TSMC Hsinchu fab,TSMC 新竹工場,台積電 竹科廠,台积电 竹科厂,TSMC 신주 공장
+UMC Tainan,UMC,Taiwan,UMC Tainan fab,UMC 台南工場,聯電 南科廠,联电 南科厂,UMC 타이난 공장
+Nanya,Nanya,Taiwan,Nanya Technology fab,南亜科技 工場,南亞科 晶圓廠,南亚科 晶圆厂,난야테크놀로지 공장
+Micron Taiwan,Micron,Taiwan,Micron Taiwan fab,マイクロン 台湾工場,美光 台灣廠,美光 台湾厂,마이크론 대만 공장
+Samsung Giheung,Samsung,South Korea,Samsung Giheung chip plant,サムスン 器興工場,三星 器興廠,三星 器兴工厂,삼성전자 기흥사업장
+Samsung Hwaseong,Samsung,South Korea,Samsung Hwaseong chip plant,サムスン 華城工場,三星 華城廠,三星 华城工厂,삼성전자 화성사업장
+Samsung Pyeongtaek,Samsung,South Korea,Samsung Pyeongtaek chip plant,サムスン 平沢工場,三星 平澤廠,三星 平泽工厂,삼성전자 평택사업장
+SK Hynix Icheon,SK Hynix,South Korea,SK hynix Icheon plant,SKハイニックス 利川工場,SK海力士 利川廠,SK海力士 利川工厂,SK하이닉스 이천공장
+SK Hynix Wuxi,SK Hynix,China,SK hynix Wuxi plant,SKハイニックス 無錫工場,SK海力士 無錫廠,SK海力士 无锡工厂,SK하이닉스 우시공장
+Samsung Xi'an,Samsung,China,Samsung Xi'an chip plant,サムスン 西安工場,三星 西安廠,三星 西安工厂,삼성전자 시안공장
+SMIC Shanghai,SMIC,China,SMIC Shanghai fab,SMIC 上海工場,中芯國際 上海廠,中芯国际 上海工厂,SMIC 상하이 공장
+Samsung Austin,Samsung,United States,Samsung Austin chip plant,サムスン オースティン工場,三星 奧斯汀廠,三星 奥斯汀工厂,삼성전자 오스틴공장
+NXP Austin,NXP,United States,NXP Austin fab,NXP オースティン工場,恩智浦 奧斯汀廠,恩智浦 奥斯汀工厂,NXP 오스틴 공장
+Infineon Austin,Infineon,United States,Infineon Austin fab,インフィニオン オースティン工場,英飛凌 奧斯汀廠,英飞凌 奥斯汀工厂,인피니언 오스틴 공장

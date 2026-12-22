@@ -50,6 +50,12 @@ def test_language_comes_from_the_writing():
     assert detect_language("The plant (工場) restarted on Monday after checks.") == "en"
 
 
+def test_web_addresses_do_not_decide_the_language():
+    menu = "* [경제](https://example.com/news/section.html?id=04&from=front_page_menu)\n" * 30
+    assert detect_language(menu + KOREAN) == "ko"
+    assert detect_language("https://example.com/news/section/chip-plants/ " * 9 + CHINESE) == "zh"
+
+
 def test_an_article_comes_back_as_it_was_saved(store):
     taipei = timezone(timedelta(hours=8))
     times = [
@@ -249,6 +255,35 @@ def test_a_login_page_is_not_a_copy_of_anything(store):
     store.save(article(url=THIRD_SITE, text=ENGLISH + "Log in to read on."), RAW)
     pages = [store.save(article(url=u, text="Log in to read on."), RAW) for u in (A, OTHER_SITE)]
     assert [store.get(page).duplicate_of for page in pages] == [None, None]
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "La fábrica de chips sigue parada tras el terremoto. La empresa dice que todos los"
+        " empleados están a salvo y que el edificio no tiene daños graves. Los ingenieros han"
+        " revisado las salas limpias, las tuberías de gas y el suministro de electricidad.",
+        "Fabryka po trzęsieniu ziemi nadal nie pracuje. Firma podaje, że wszyscy pracownicy są"
+        " bezpieczni, a budynek nie ma poważnych uszkodzeń. Inżynierowie sprawdzili instalacje"
+        " gazowe oraz zasilanie i badają teraz wafle, które zostały w maszynach.",
+    ],
+)
+def test_a_page_in_another_language_is_unreadable(text):
+    assert article(text=text).status == "unreadable"
+
+
+def test_a_page_the_search_engine_cut_off_is_marked():
+    cut = (KOREAN * 60).encode()[:10_240].decode(errors="ignore")
+    assert article(text=cut).status == "cut short"
+    assert article(text=cut + KOREAN).status == "ok"
+
+
+def test_part_of_a_page_never_replaces_the_whole_page(store):
+    whole, part = KOREAN * 60, (KOREAN * 60).encode()[:10_240].decode(errors="ignore")
+    for first, second in ((whole, part), (part, whole)):
+        saved = store.save(article(url=A, text=first), RAW)
+        assert store.get(store.save(article(url=A, text=second), RAW)).text == whole
+        assert store.get(saved).status == "ok"
 
 
 def test_times_need_a_time_zone():

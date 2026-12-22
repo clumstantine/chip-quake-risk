@@ -38,6 +38,11 @@ KANA = "\u3041-\u3096\u30a1-\u30fa\u30fc"
 HANGUL = "\u1100-\u11ff\u3130-\u318f\uac00-\ud7af"
 HAN = "\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\U00020000-\U0003ffff"
 OUR_LETTERS = re.compile(f"[A-Za-z{KANA}{HANGUL}{HAN}]")
+WEB_ADDRESS = re.compile(r"\]\([^)]*\)|https?://\S+")
+COMMON_ENGLISH = re.compile(r"(?i:\b(?:the|and|of|to|for|with|that|from|by)\b)")
+WORD = re.compile(r"[^\W\d_]+")
+CUT_AT = 10_240  # bytes: where the search service stops when a page is long
+STATUSES = ("unreadable", "cut short", "ok")  # from worst to best
 
 
 def clean_url(url: str) -> str:
@@ -49,7 +54,7 @@ def clean_url(url: str) -> str:
 
 def detect_language(text: str) -> str:
     """Tell en, zh, ja and ko apart by their letters. Japanese is the one that uses kana."""
-    text = unicodedata.normalize("NFKC", text)
+    text = WEB_ADDRESS.sub(" ", unicodedata.normalize("NFKC", text))
     letters = max(1, sum(map(str.isalpha, text)))
     for language, script, share in (("ja", KANA, 0.05), ("ko", HANGUL, 0.2), ("zh", HAN, 0.2)):
         if len(re.findall(f"[{script}]", text)) >= share * letters:
@@ -57,9 +62,16 @@ def detect_language(text: str) -> str:
     return "en"
 
 
+def is_cut_short(text: str) -> bool:
+    """Whether the search service stopped partway. It never splits a letter of up to four bytes."""
+    return CUT_AT - 4 < len(text.encode()) <= CUT_AT
+
+
 def _status(text: str, language: str) -> str:
-    """A page is unreadable if it's too short to be an article, or its letters came out wrong."""
-    text = " ".join(unicodedata.normalize("NFKC", text).split())
+    """A page is unreadable if it's too short to be an article, its letters came out wrong, or it's
+    in none of our four languages."""
+    cut = is_cut_short(text)
+    text = " ".join(WEB_ADDRESS.sub(" ", unicodedata.normalize("NFKC", text)).split())
     if len(text) < (200 if language == "en" else 80) or text.count("\ufffd") > len(text) / 100:
         return "unreadable"
     # A garbled page is full of letters that none of our four languages uses. On the first garbled
@@ -67,7 +79,13 @@ def _status(text: str, language: str) -> str:
     ours = len(OUR_LETTERS.findall(text))
     others = map(unicodedata.category, OUR_LETTERS.sub("", text))
     strange = sum(kind[0] in "LM" or kind in ("Cc", "Cn", "Co") for kind in others)
-    return "unreadable" if strange > 0.05 * (ours + strange) else "ok"
+    if strange > 0.05 * (ours + strange):
+        return "unreadable"
+    # These nine words were at least 5.7% of every English page we tried, even datasheets, and at
+    # most 0.8% of the Spanish, Portuguese, German, Polish and Slovak ones.
+    if language == "en" and len(COMMON_ENGLISH.findall(text)) < 0.03 * len(WORD.findall(text)):
+        return "unreadable"
+    return "cut short" if cut else "ok"
 
 
 class Finding(Model):
@@ -91,7 +109,7 @@ class Article(Model):
     published_from: Literal["page", "search engine", "person"]
     fetched_at: AwareDatetime
     found_by: list[Finding] = Field(min_length=1)
-    status: Literal["ok", "unreadable"] = Field(
+    status: Literal["ok", "cut short", "unreadable"] = Field(
         default_factory=lambda known: _status(known["text"], known["language"])
     )
     duplicate_of: str | None = None
@@ -168,8 +186,8 @@ class ArticleStore:
 
 
 def _merge(old: Article, new: Article) -> Article:
-    """The newer page, unless it's unreadable, with every way it was found."""
-    page = old if (old.status, new.status) == ("ok", "unreadable") else new
+    """The newer page, unless the older one is better, with every way it was found."""
+    page = old if STATUSES.index(old.status) > STATUSES.index(new.status) else new
     dated = old if _trust_in_date(old) > _trust_in_date(new) else new
     known = {(finding.engine, finding.kind, finding.query) for finding in old.found_by}
     found_by = old.found_by + [

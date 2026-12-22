@@ -48,6 +48,14 @@ def test_a_page_has_its_title_its_text_and_exactly_what_was_sent():
     assert json.loads(page.raw)["results"][0]["url"] == A
 
 
+def test_a_page_is_read_as_plain_text():
+    asked = []
+    fetch_page(
+        A, client(lambda request: asked.append(json.loads(request.content)) or answer(request))
+    )
+    assert asked == [{"urls": [A], "format": "text"}]
+
+
 def test_a_page_without_a_title_is_still_read():
     page = {"url": A, "title": None, "raw_content": ENGLISH}
     response = httpx.Response(200, json={"results": [page], "failed_results": []})

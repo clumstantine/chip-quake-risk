@@ -1,7 +1,6 @@
 """The `chipquake` command."""
 
 import argparse
-import csv
 from collections.abc import Sequence
 from datetime import UTC, datetime
 from pathlib import Path
@@ -9,6 +8,7 @@ from pathlib import Path
 from chipquake import fetch
 from chipquake.privacy import scan, top_folder
 from chipquake.record import forecasts_table, load_shutdowns, outcomes_table
+from chipquake.search import collect, plain_queries, read_rows, read_words, targeted_queries
 from chipquake.store import Article, ArticleStore
 
 
@@ -31,6 +31,11 @@ def main(argv: Sequence[str] | None = None) -> int:
     command.add_argument("file", type=Path, help="a CSV file with a `url` column")
     command.add_argument("--private", type=Path, required=True, help="the private folder")
     command.set_defaults(run=save_links)
+
+    command = commands.add_parser("collect", help="run every search in data/search_windows.csv")
+    command.add_argument("--private", type=Path, required=True, help="the private folder")
+    command.add_argument("--max-credits", type=float, default=200, help="stop before spending more")
+    command.set_defaults(run=run_searches)
 
     args = parser.parse_args(argv)
     return args.run(args)
@@ -68,10 +73,9 @@ def check_quotes(args: argparse.Namespace) -> int:
 def save_links(args: argparse.Namespace) -> int:
     """The list can also have a `published` column, for a date read from the page itself."""
     store = ArticleStore(args.private / "articles")
-    rows = csv.DictReader(args.file.read_text(encoding="utf-8").splitlines())
     saved = problems = 0
     with fetch.connect() as client:
-        for row in rows:
+        for row in read_rows(args.file):
             url = row["url"].strip()
             if not url:
                 continue
@@ -100,3 +104,20 @@ def save_links(args: argparse.Namespace) -> int:
                 saved += 1
     print(f"{saved} saved, {problems} not saved")
     return 1 if problems else 0
+
+
+def run_searches(args: argparse.Namespace) -> int:
+    terms, windows = (read_rows(Path(f"data/search_{name}.csv")) for name in ("terms", "windows"))
+    words = read_words(Path("data/shutdown_words.csv"))
+    queries = plain_queries(terms, windows) + targeted_queries(terms, words, windows)
+    with fetch.connect() as client:
+        store = ArticleStore(args.private / "articles")
+        report = collect(queries, store, client, args.max_credits)
+    print(*report.problems, sep="\n", end="\n" if report.problems else "")
+    print(
+        f"{report.saved} saved, {report.copies} copies, {report.cut_short} cut short,"
+        f" {report.unreadable} unreadable, {report.failed} failed, about {report.credits:g} credits"
+    )
+    if report.not_run:
+        print(f"{report.not_run} searches not run: the credit limit was reached")
+    return 1 if report.problems or report.not_run else 0

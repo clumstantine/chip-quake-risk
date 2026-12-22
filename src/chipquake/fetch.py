@@ -27,7 +27,7 @@ def connect() -> httpx.Client:
 
 
 def fetch_page(url: str, client: httpx.Client) -> Page:
-    response, answer = ask(client, "extract", urls=[url], format="markdown")
+    response, answer = ask(client, "extract", urls=[url], format="text")
     if not answer.get("results"):
         failed = answer.get("failed_results")
         raise NoAnswer(failed[0]["error"] if failed else "nothing came back")
