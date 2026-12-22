@@ -5,6 +5,7 @@ from collections.abc import Sequence
 from pathlib import Path
 
 from chipquake.privacy import scan, top_folder
+from chipquake.record import forecasts_table, load_shutdowns, outcomes_table
 
 
 def main(argv: Sequence[str] | None = None) -> int:
@@ -14,6 +15,9 @@ def main(argv: Sequence[str] | None = None) -> int:
     command = commands.add_parser("check-privacy", help="look for personal details")
     command.add_argument("--blocklist", type=Path, help="a private file, one word or name a line")
     command.set_defaults(run=check_privacy)
+
+    command = commands.add_parser("tables", help="rebuild the two CSV tables from the records")
+    command.set_defaults(run=build_tables)
 
     args = parser.parse_args(argv)
     return args.run(args)
@@ -27,3 +31,11 @@ def check_privacy(args: argparse.Namespace) -> int:
     found = scan(top_folder(Path.cwd()), blocklist)
     print(*found, f"{len(found)} personal details found", sep="\n")
     return 1 if found else 0
+
+
+def build_tables(args: argparse.Namespace) -> int:
+    records = load_shutdowns(Path("data/shutdowns"))
+    Path("data/shutdowns.csv").write_text(outcomes_table(records), encoding="utf-8")
+    Path("data/forecasts.csv").write_text(forecasts_table(records), encoding="utf-8")
+    print(f"{len(records)} shutdowns in the tables")
+    return 0
