@@ -12,7 +12,19 @@ It sets out to answer three questions:
 
 ## How AI was used
 
-Claude, an AI made by Anthropic, wrote most of this code, and the idea for the project came out of the author's chats with it. The code is not yet reviewed by a person. In the dataset, each row says whether a person has checked it, and an AI can't mark a row as checked.
+Claude, an AI made by Anthropic, wrote most of this code, and the idea for the project came out of the author's chats with it. The code is not yet reviewed by a person. In the dataset, each row says whether a person has checked it. The AI never marks a row as checked.
+
+## What's here
+
+| Where | What it is |
+|---|---|
+| `data/` | The dataset and the search words. [Its README](data/README.md) explains every column |
+| `src/chipquake/record.py` | The rules for a shutdown, such as no number without a quote and a link |
+| `src/chipquake/store.py` | Keeps private copies of the articles, and checks that every quote is really in one |
+| `src/chipquake/search.py`, `fetch.py` | Find articles in four languages and read web pages |
+| `reading_page/`, `src/chipquake/reading.py` | The page where a person reads the articles by hand, and the code that reads the answers back |
+| `src/chipquake/privacy.py` | Looks for personal details before anything is saved here |
+| `tests/` | What has to stay true. GitHub runs these after every change |
 
 ## Run the tests
 
@@ -30,8 +42,29 @@ The articles belong to their publishers, so they aren't here. You can collect yo
 uv run chipquake collect --private ../my-articles
 ```
 
+## Read the articles by hand
+
+`reading_page/` is the page where a person reads each article and records what it says, with a quote for every number. Those answers are what the AI's reading will be marked against.
+
+1. Make `reading_page/articles.json`, the list of articles to read. `build_batch` in `src/chipquake/reading.py` makes it from the ones you've collected.
+2. Start a small web server, because the page can't load the articles when it's opened with a double-click. Then go to `http://localhost:8000`.
+
+   ```bash
+   uv run python -m http.server --directory reading_page
+   ```
+
+3. The answers stay in that browser. When you've finished, press "Save them as a file".
+4. `read_answers`, also in `reading.py`, turns that file into records. It lists each answer it had to leave out, and why.
+
+The page's tests run in a real browser, with [Node](https://nodejs.org) 22 or later:
+
+```bash
+npm install --no-save playwright && npx playwright install chromium
+node --test tests/reading_page.test.mjs
+```
+
 ## Licences
 
 - The code is under the [MIT licence](LICENSE).
-- The dataset, which is everything in `data/`, is under [CC BY 4.0](LICENSE-DATA).
+- The dataset, which is everything in `data/`, is under [CC BY 4.0](LICENSE-DATA). The short quotes in it still belong to their publishers.
 - The earthquake simulator isn't here yet. It will be under AGPL-3.0, because it builds on [OpenQuake](https://github.com/gem/oq-engine), which is.
