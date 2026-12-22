@@ -17,7 +17,9 @@ from examples import (
     A,
     article,
     notice,
+    quote,
     record_quoting,
+    shutdown,
 )
 from pydantic import ValidationError
 
@@ -25,6 +27,7 @@ from chipquake.cli import main
 from chipquake.store import ArticleStore, clean_url, detect_language
 
 PUBLIC_REPO = Path(__file__).resolve().parents[1]
+CUT = json.loads((PUBLIC_REPO / "tests/cut_quotes.json").read_text(encoding="utf-8"))
 
 
 @pytest.fixture
@@ -133,6 +136,41 @@ def test_a_story_that_adds_a_recovery_time_is_not_a_copy(store, story, news):
     assert store.get(later).duplicate_of is None
 
 
+@pytest.mark.parametrize(
+    ("before", "after"),
+    [
+        (ENGLISH, ENGLISH + "Production has fully resumed today."),
+        (ENGLISH, ENGLISH + "The plant is back to normal output."),
+        (ENGLISH, ENGLISH + "Production restarted on Monday."),
+        (ENGLISH, ENGLISH + "Every line is running again."),
+        (ENGLISH + "Production remains suspended.", ENGLISH + "Production has fully resumed."),
+        (ENGLISH + "Half of its output is back.", ENGLISH + "All of its output is back."),
+        (JAPANESE, JAPANESE + "本日、生産を全面的に再開しました。"),
+        (JAPANESE, JAPANESE + "通常の稼働に戻りました。"),
+        (JAPANESE + "生産は停止しています。", JAPANESE + "生産を再開しました。"),
+        (CHINESE, CHINESE + "今日已全面恢復生產。"),
+        (CHINESE, CHINESE + "昨日已全面復工。"),
+        (KOREAN, KOREAN + "오늘 생산을 완전히 재개했다."),
+        (KOREAN, KOREAN + "어제 공장을 정상 가동했다."),
+    ],
+)
+def test_news_that_a_plant_is_back_is_not_a_copy_even_without_a_number(store, before, after):
+    pages = [article(url=A, text=before), article(url=OTHER_SITE, text=after)]
+    for number, order in enumerate((pages, pages[::-1])):
+        store = ArticleStore(store.root / f"{number}")
+        for page in order:
+            saved = store.save(page, RAW)
+        assert store.get(saved).duplicate_of is None
+
+
+def test_a_sites_own_words_and_links_do_not_hide_a_copy(store):
+    news = "{} said it had restarted production, and that the fab was back to normal."
+    text = f"Read the full story\n{ENGLISH}{news.format('[Example Chips](https://example.com)')}"
+    first = store.save(article(url=A, text=text), RAW)
+    text = f"{ENGLISH}{news.format('**EXAMPLE CHIPS**')}\nForgot it? Recover your password"
+    assert store.get(store.save(article(url=OTHER_SITE, text=text), RAW)).duplicate_of == first
+
+
 def test_two_stories_that_share_a_paragraph_are_not_copies(store):
     sensors = (
         "Its sensors go into cars, and carmakers have been told to expect a delay. Suppliers were"
@@ -193,6 +231,13 @@ def test_finds_quotes_that_are_not_word_for_word(store):
     store.save(article(url=A, text=JAPANESE + "生産は８日後に再開した。"), RAW)
     assert store.missing_quotes(record_quoting(A, "生産は8日後に再開")) == []
     assert len(store.missing_quotes(record_quoting(A, "生産は8日後に完全再開"))) == 1
+
+
+@pytest.mark.parametrize("words", CUT["cut in half"] + CUT["whole"])
+def test_a_quote_cannot_start_or_end_inside_a_number(store, words):
+    store.save(article(url=A, text=CUT["text"]), RAW)
+    record = shutdown(evidence=[quote(words, url=A)], days_stopped="Not stated")
+    assert len(store.missing_quotes(record)) == (words in CUT["cut in half"])
 
 
 def test_a_quote_can_come_from_an_older_version_of_the_page(store):
@@ -276,6 +321,34 @@ def test_a_page_the_search_engine_cut_off_is_marked():
     cut = (KOREAN * 60).encode()[:10_240].decode(errors="ignore")
     assert article(text=cut).status == "cut short"
     assert article(text=cut + KOREAN).status == "ok"
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        JAPANESE + "[有料記事](https://example.com)です。残り**98**文字",
+        JAPANESE + "(残り:965文字/本文:1,015文字)",
+        JAPANESE + "この記事は会員限定です。登録すると続きをお読みいただけます。",
+        JAPANESE + "この記事は有料会員限定です",
+        "This article is for\n\n**subscribers only**.\n\n" + ENGLISH,
+        ENGLISH + "Subscribe to continue reading.",
+    ],
+)
+def test_a_page_that_stops_at_a_paywall_is_cut_short(text):
+    assert article(text=text).status == "cut short"
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        JAPANESE + "[会員登録](https://example.com) この機能は有料会員限定の機能です",
+        CHINESE + "加入會員 訂閱 Google News 登入後立即收藏",
+        KOREAN + "로그인·회원가입 뉴스레터 구독하기",
+        ENGLISH + "Example News has 5.44M subscribers. Subscribe to our newsletter. Log in",
+    ],
+)
+def test_a_menu_that_mentions_members_is_not_a_paywall(text):
+    assert article(text=text).status == "ok"
 
 
 def test_part_of_a_page_never_replaces_the_whole_page(store):

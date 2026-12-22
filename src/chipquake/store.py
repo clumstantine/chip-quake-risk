@@ -30,10 +30,21 @@ RECOVERY = re.compile(
     r"|\d+(?:日(?:間|後|后|內|内|ぶり)|天|週|周|星期|[個个ヶケかカヵ箇]月|時間|小時|小时)"
     r"|\d+(?:일\s?(?:만|간|뒤|후|동안)|주|개월|시간)"
 )
-# Words that say a plant is running again
+# Words that say something is running again
 RESTART = re.compile(
-    r"(?i:restor|resum|restart|recover|normal|full)"
-    r"|再開|復旧|回復|再开|恢復|恢复|復工|复工|재개|복구|정상"
+    r"(?i:restor|resum|restart|recover|normal|full|\b(?:back|running)\b)"
+    r"|再開|復旧|回復|稼働|再开|恢復|恢复|復工|复工|復機|재개|복구|정상|가동"
+)
+# A plant or its output. Without one of these, "full" or "back" is usually part of a website's menu.
+PLANT = re.compile(
+    r"(?i:produc|output|operation|plant|factor|wafer|\b(?:fab|line)s?\b)"
+    r"|生産|稼働|操業|工場|ライン|復旧|生產|生产|產能|产能|產線|产线|廠|厂|復工|复工|復機"
+    r"|생산|가동|공장|라인"
+)
+# What a site says where it stops for people who don't pay. Add the words of each new site we meet.
+PAYWALL = re.compile(
+    r"残り\W{0,4}[\d,]+\W{0,4}文字|この記事は(?:有料)?会員限定"
+    r"|(?i:this article is for\W*subscribers only|subscribe to continue reading)"
 )
 KANA = "\u3041-\u3096\u30a1-\u30fa\u30fc"
 HANGUL = "\u1100-\u11ff\u3130-\u318f\uac00-\ud7af"
@@ -70,13 +81,13 @@ def is_cut_short(text: str) -> bool:
 
 def _status(text: str, language: str) -> str:
     """A page is unreadable if it's too short to be an article, its letters came out wrong, or it's
-    in none of our four languages."""
+    in none of our four languages. It's cut short if the search service or a paywall stopped it."""
     cut = is_cut_short(text)
     text = " ".join(WEB_ADDRESS.sub(" ", unicodedata.normalize("NFKC", text)).split())
     if len(text) < (200 if language == "en" else 80) or text.count("\ufffd") > len(text) / 100:
         return "unreadable"
-    # A garbled page is full of letters that none of our four languages uses. On the first garbled
-    # page we met they made up 44%. On 174 readable pages they never passed 1.1%.
+    # A garbled page is full of letters that none of our four languages uses. On the first five
+    # garbled pages we met they made up 28% to 47%. On 183 readable pages they never passed 1.7%.
     ours = len(OUR_LETTERS.findall(text))
     others = map(unicodedata.category, OUR_LETTERS.sub("", text))
     strange = sum(kind[0] in "LM" or kind in ("Cc", "Cn", "Co") for kind in others)
@@ -86,7 +97,7 @@ def _status(text: str, language: str) -> str:
     # most 0.8% of the Spanish, Portuguese, German, Polish and Slovak ones.
     if language == "en" and len(COMMON_ENGLISH.findall(text)) < 0.03 * len(WORD.findall(text)):
         return "unreadable"
-    return "cut short" if cut else "ok"
+    return "cut short" if cut or PAYWALL.search(text) else "ok"
 
 
 class Finding(Model):
@@ -170,7 +181,7 @@ class ArticleStore:
 
     def _holds(self, quote: Quote) -> bool:
         versions = (self.root / _id(quote.url)).glob("text-*.txt")
-        return any(_squash(quote.text) in _squash(path.read_bytes().decode()) for path in versions)
+        return any(_is_in(quote.text, path.read_bytes().decode()) for path in versions)
 
     def _meta(self, id: str) -> dict:
         return json.loads((self.root / id / "meta.json").read_text(encoding="utf-8"))
@@ -213,7 +224,7 @@ def _trust_in_date(article: Article) -> int:
 
 
 def _is_copy(a: Article, b: Article) -> bool:
-    """The same words, the same recovery numbers, and no other number changed between them."""
+    """The same words, the same news and numbers about recovery, and no other number changed."""
     if _site(a.url) == _site(b.url):  # a company's updates repeat most of the earlier ones
         return a.text == b.text
     shorter, longer = sorted((_squash(a.text), _squash(b.text)), key=len)
@@ -223,6 +234,8 @@ def _is_copy(a: Article, b: Article) -> bool:
         and _share_found(runs, longer) >= 0.8
         and _recovery_numbers(a.text) == _recovery_numbers(b.text)
         and not _a_number_changed(a.text, b.text)
+        and all(news in _letters(b.text) for news in _restart_news(a.text))
+        and all(news in _letters(a.text) for news in _restart_news(b.text))
     )
 
 
@@ -241,6 +254,21 @@ def _recovery_numbers(text: str) -> set[str]:
     return found
 
 
+def _restart_news(text: str) -> set[str]:
+    """What each sentence that says a plant is running again consists of."""
+    sentences = re.split(
+        r"[。!?\n]|\.\s", WEB_ADDRESS.sub(" ", unicodedata.normalize("NFKC", text))
+    )
+    return {_letters(one) for one in sentences if RESTART.search(one) and PLANT.search(one)}
+
+
+@lru_cache(maxsize=4096)
+def _letters(text: str) -> str:
+    """Only the letters and digits, so that links, bold text and line breaks make no difference."""
+    text = WEB_ADDRESS.sub(" ", unicodedata.normalize("NFKC", text))
+    return re.sub(r"[\W_]+", "", text).casefold()
+
+
 def _a_number_changed(a: str, b: str) -> bool:
     """Whether two different numbers or dates sit between the same words."""
     a, b = _numbers_by_context(a), _numbers_by_context(b)
@@ -257,6 +285,17 @@ def _numbers_by_context(text: str) -> dict[tuple[str, str], set[str]]:
         if len(before) >= 3 and len(after) >= 3:
             found.setdefault((before[-10:], after[:10]), set()).add(_squash(number))
     return found
+
+
+def _is_in(words: str, text: str) -> bool:
+    """Word for word, and not starting or ending inside a number, as "6 days" does in "16 days"."""
+    words = _squash(words)
+    if words not in _squash(text):  # a quick look first
+        return False
+    letters = r"\s*".join(map(re.escape, words))
+    start = r"(?<!\d)(?<!\d[.,])" if words[0].isdecimal() else ""
+    end = r"(?![.,]?\d)" if words[-1].isdecimal() else ""
+    return re.search(start + letters + end, unicodedata.normalize("NFKC", text)) is not None
 
 
 def _site(url: str) -> str:
