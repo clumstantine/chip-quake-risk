@@ -2,6 +2,7 @@
 
 import re
 from collections import Counter
+from hashlib import sha256
 from pathlib import Path
 
 import pytest
@@ -52,3 +53,10 @@ def test_the_tables_are_up_to_date(records):
     outcomes = (DATA / "shutdowns.csv").read_text(encoding="utf-8")
     forecasts = (DATA / "forecasts.csv").read_text(encoding="utf-8")
     assert (outcomes, forecasts) == (outcomes_table(records), forecasts_table(records))
+
+
+def test_the_shutdown_words_are_still_the_ones_that_were_locked():
+    """The list was locked before anyone read the test articles, so it can't be made to fit them."""
+    words = (DATA / "shutdown_words.csv").read_text(encoding="utf-8")
+    locked = "dbb41c5b6cbbd460cdb1d48cff4f72fca8b322a8364149eefe13ea1aa0b1de2d"
+    assert sha256(words.encode()).hexdigest() == locked

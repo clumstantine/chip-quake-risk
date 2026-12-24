@@ -49,7 +49,7 @@ The JSON files also say when a source wrote "about", and which date it gave.
 
 - `search_terms.csv` has the names of the first 25 plants we searched for, in English, Japanese, Korean, and Chinese in both of its scripts. Some plants with records aren't in it yet.
 - `search_windows.csv` has the dates to search for each plant.
-- `shutdown_words.csv` has words such as "shutdown" in each language. The keyword search that the AI has to beat uses this list. It was locked with the git tag `shutdown-words-v1` before anyone read the test articles.
+- `shutdown_words.csv` has words such as "shutdown" in each language. The keyword search that the AI has to beat uses this list. It was locked in [this change](https://github.com/clumstantine/chip-quake-risk/commit/7aa299fb790ea24fa95e29618731d3ac728fbaf4), before anyone read the test articles, and a test fails if it's ever different.
 
 ## Licence
 
