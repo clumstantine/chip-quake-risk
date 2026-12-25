@@ -147,6 +147,26 @@ def test_the_date_is_marked_as_the_search_engines_guess(store):
     assert saved[B].published is None
 
 
+@pytest.mark.parametrize(
+    ("sent", "kept"),
+    [
+        ("2020-01-20", "2020-01-20"),
+        ("2020-01-20T01:30:00Z", "2020-01-20 01:30:00+00:00"),
+        ("2020-01-20T01:30:00", "2020-01-20"),  # no time zone, so only the day is sure
+        ("Mon, 20 Jan 2020 01:30:00 -0000", "2020-01-20"),
+        ("last Monday", "None"),
+        ("2020-13-45", "None"),
+        (20200120, "None"),
+    ],
+)
+def test_a_date_in_another_format_does_not_stop_the_run(store, sent, kept):
+    search = FakeSearch([result(date=sent)], [result(B, text=JAPANESE)])
+    report = collect([PLAIN, TARGETED], store, search)
+    saved = {found.url: found for found in store.all()}
+    assert str(saved[A].published) == kept
+    assert (report.saved, report.failed) == (2, 0)
+
+
 def test_the_place_in_the_results_is_kept(store):
     collect([PLAIN], store, FakeSearch([result(B), result()]))
     assert {found.url: found.found_by[0].rank for found in store.all()} == {B: 1, A: 2}
@@ -155,6 +175,24 @@ def test_the_place_in_the_results_is_kept(store):
 def test_stops_at_the_credit_limit(store):
     report = collect([PLAIN] * 10, store, FakeSearch([result()]), max_credits=3)
     assert (report.credits, report.not_run) == (3, 7)
+
+
+def test_reading_whole_pages_keeps_to_the_credit_limit_too(store):
+    """A search can send back twenty pages that were cut short, and reading five costs a credit."""
+    cut = [result(f"https://example.com/news/{number}", text=PART) for number in range(20)]
+    whole = {page["url"]: WHOLE for page in cut}
+    report = collect([PLAIN] * 3, store, FakeSearch(cut, pages=whole), max_credits=2)
+    assert report.credits == pytest.approx(2)
+    assert report.not_run == 2
+    statuses = [saved.status for saved in store.all()]
+    assert (statuses.count("ok"), statuses.count("cut short")) == (5, 15)
+
+
+def test_a_page_we_cannot_afford_to_read_is_named(store):
+    search = FakeSearch([result(text=None)], pages={A: ENGLISH})
+    report = collect([PLAIN], store, search, max_credits=1)
+    assert report.credits == 1
+    assert report.problems == [f"{A}: the credit limit was reached"]
 
 
 def test_uses_the_credits_the_service_reports(store):
@@ -179,6 +217,35 @@ def test_a_failed_search_does_not_stop_the_run(store):
     report = collect([PLAIN, TARGETED], store, FakeSearch(broken, [result()]))
     assert (report.saved, report.failed) == (1, 1)
     assert "Example Chips Fab 1: 500: Internal server error" in report.problems
+
+
+@pytest.mark.parametrize(
+    ("answer", "reason"),
+    [
+        (httpx.Response(200, json={"query": "Fab 1"}), "no list of results"),
+        (httpx.Response(200, json={"results": None}), "no list of results"),
+        (httpx.Response(200, json=["Fab 1"]), "isn't what we expected"),
+        (httpx.Response(429, json={"detail": "Too many requests"}), "429: Too many requests"),
+        (httpx.Response(432, json={"error": "Plan limit reached"}), "432: Plan limit reached"),
+        (httpx.Response(400, json={"detail": [{"msg": "query is too long"}]}), "query is too long"),
+        (httpx.Response(503, json={}), "503"),
+        (httpx.Response(500, json="Internal server error"), "500: Internal server error"),
+    ],
+)
+def test_an_odd_answer_is_noted_and_the_run_goes_on(store, answer, reason):
+    report = collect([PLAIN, TARGETED], store, FakeSearch(answer, [result()]))
+    assert (report.saved, report.failed) == (1, 1)
+    assert reason in report.problems[0]
+
+
+def test_an_answer_that_leaves_out_its_credits_counts_as_one(store):
+    answer = httpx.Response(200, json={"results": [result()], "usage": None})
+    assert collect([PLAIN], store, FakeSearch(answer)).credits == 1
+
+
+def test_a_result_without_a_link_is_passed_over(store):
+    report = collect([PLAIN], store, FakeSearch([{"title": "No link"}, result()]))
+    assert (report.saved, report.failed) == (1, 1)
 
 
 def test_counts_copies_and_unreadable_pages_apart(store):

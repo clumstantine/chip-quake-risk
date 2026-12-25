@@ -37,6 +37,7 @@ class Query(Model):
 
 @dataclass
 class CollectReport:
+    max_credits: float = 200
     saved: int = 0  # new, readable, and not a copy
     copies: int = 0
     cut_short: int = 0  # only the first part of the page could be read
@@ -48,6 +49,9 @@ class CollectReport:
     @property
     def failed(self) -> int:
         return len(self.problems)
+
+    def can_spend(self, credits: float) -> bool:
+        return self.credits + credits <= self.max_credits + 1e-9  # adding fifths isn't exact
 
 
 def read_rows(file: Path) -> list[dict[str, str]]:
@@ -94,10 +98,10 @@ def collect(
     queries: Sequence[Query], store: ArticleStore, client: httpx.Client, max_credits: float = 200
 ) -> CollectReport:
     """Run the searches and save every page. One that fails is noted, and the rest carry on."""
-    report = CollectReport()
+    report = CollectReport(max_credits)
     known = {article.id for article in store.all()}
     for number, query in enumerate(queries):
-        if report.credits + 1 > max_credits:
+        if not report.can_spend(1):
             report.not_run = len(queries) - number
             break
         try:
@@ -115,9 +119,16 @@ def collect(
         except NoAnswer as error:
             report.problems.append(f"{query.text}: {error}")
             continue
-        report.credits += answer.get("usage", {}).get("credits", 1)
-        for rank, result in enumerate(answer["results"], start=1):
-            _keep(result, rank, query, store, client, known, report)
+        report.credits += (answer.get("usage") or {}).get("credits", 1)
+        results = answer.get("results")
+        if not isinstance(results, list):
+            report.problems.append(f"{query.text}: the answer has no list of results")
+            continue
+        for rank, result in enumerate(results, start=1):
+            if result.get("url"):
+                _keep(result, rank, query, store, client, known, report)
+            else:
+                report.problems.append(f"{query.text}: result {rank} has no link")
     return report
 
 
@@ -142,8 +153,10 @@ def _keep(
 ) -> None:
     text, raw = result.get("raw_content"), json.dumps(result, ensure_ascii=False).encode()
     if not text or is_cut_short(text):
-        report.credits += CREDITS_FOR_A_PAGE
         try:
+            if not report.can_spend(CREDITS_FOR_A_PAGE):
+                raise NoAnswer("the credit limit was reached")
+            report.credits += CREDITS_FOR_A_PAGE
             page = fetch_page(result["url"], client)
             text, raw = page.text, page.raw
         except NoAnswer as error:
@@ -152,12 +165,11 @@ def _keep(
                 return
     now = datetime.now(UTC)
     found = {"engine": "tavily", "kind": query.kind, "query": query.text}
-    published = result.get("published_date")
     article = Article(
         url=result["url"],
         title=result.get("title") or "",
         text=text,
-        published=parsedate_to_datetime(published) if published else None,
+        published=_date(result.get("published_date")),
         published_from="search engine",
         fetched_at=now,
         found_by=[found | {"rank": rank, "found_at": now}],
@@ -174,3 +186,15 @@ def _keep(
         report.copies += 1
     else:
         report.saved += 1
+
+
+def _date(sent: object) -> datetime | date | None:
+    """The date the service gives, in whatever form it comes. No date is better than a wrong one."""
+    if isinstance(sent, str):
+        for read in (datetime.fromisoformat, parsedate_to_datetime):
+            try:
+                when = read(sent)
+            except ValueError:
+                continue
+            return when if when.tzinfo else when.date()  # with no time zone, only the day is sure
+    return None

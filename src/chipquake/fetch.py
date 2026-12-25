@@ -28,11 +28,11 @@ def connect() -> httpx.Client:
 
 def fetch_page(url: str, client: httpx.Client) -> Page:
     response, answer = ask(client, "extract", urls=[url], format="text")
-    if not answer.get("results"):
+    [page, *_] = answer.get("results") or [{}]
+    if not page.get("raw_content"):
         failed = answer.get("failed_results")
-        raise NoAnswer(failed[0]["error"] if failed else "nothing came back")
-    page = answer["results"][0]
-    return Page(page.get("title") or "", page["raw_content"] or "", response.content)
+        raise NoAnswer(_reason(failed) if failed else "nothing came back")
+    return Page(page.get("title") or "", page["raw_content"], response.content)
 
 
 def ask(client: httpx.Client, service: str, **question) -> tuple[httpx.Response, dict]:
@@ -47,6 +47,17 @@ def ask(client: httpx.Client, service: str, **question) -> tuple[httpx.Response,
         reason = "" if response.is_success else f"{response.status_code}: "
         raise NoAnswer(f"{reason}the answer isn't JSON") from error
     if response.is_error:
-        detail = answer.get("detail")
-        raise NoAnswer(f"{response.status_code}: {(detail or {}).get('error', detail)}")
+        raise NoAnswer(f"{response.status_code}: {_reason(answer)}")
+    if not isinstance(answer, dict):
+        raise NoAnswer("the answer isn't what we expected")
     return response, answer
+
+
+def _reason(answer: object) -> str:
+    """The service's own words, which can be a sentence, or inside a list or a dictionary."""
+    if isinstance(answer, list) and answer:
+        return _reason(answer[0])
+    if isinstance(answer, dict | list):
+        inside = [answer[key] for key in ("detail", "error", "msg") if key in answer]
+        return _reason(inside) if inside else "no reason given"
+    return str(answer)
