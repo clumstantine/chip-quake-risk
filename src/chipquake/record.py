@@ -65,6 +65,7 @@ def _web_link(url: str) -> str:
 
 
 Milestone = Literal["days_stopped", "days_to_50", "days_to_90", "days_to_full"]
+Cause = Literal["earthquake", "fire", "power cut", "flood", "storm", "contamination", "malware"]
 Name = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1)]
 NumberOfDays = Annotated[int | float, Field(ge=0)]
 
@@ -144,7 +145,7 @@ class Shutdown(Model):
     event: Name  # the disaster, so that a test can hide every plant it hit
     start: date = Field(ge=date(1995, 1, 1))
     start_precision: Literal["day", "month"]
-    cause: Literal["earthquake", "fire", "power cut", "flood", "storm", "contamination", "malware"]
+    cause: Cause
     evidence: list[Quote] = Field(min_length=1)  # for the plant, the date and the cause
     days_stopped: Days | Literal["Not stated"]  # until any production restarts
     days_to_50: Days | Literal["Not stated"]
@@ -203,6 +204,48 @@ class Shutdown(Model):
             if b.high is not None and a.low > b.high:
                 raise ValueError(f"{earlier} ({a}) and {later} ({b}) are out of order")
         return self
+
+
+class KeptRunning(Model):
+    """A plant that was in a disaster and didn't stop.
+
+    Without these, it would look as if every plant that shakes stops.
+    """
+
+    event: Name  # the same name as in the shutdown records
+    start: date
+    plant: Name
+    company: Name
+    country: Name
+    cause: Cause
+    quote: Quote
+
+    @property
+    def id(self) -> str:
+        return f"{self.event}, {self.plant}"
+
+    @property
+    def quotes(self) -> list[Quote]:
+        return [self.quote]
+
+    @model_validator(mode="after")
+    def _check_date(self):
+        if (self.start - self.quote.published).days > 1:  # one day is allowed for time zones
+            raise ValueError("the quote was published before the start")
+        return self
+
+
+def load_kept_running(table: Path) -> list[KeptRunning]:
+    with table.open(encoding="utf-8", newline="") as file:
+        rows = list(csv.DictReader(file))
+    plants = []
+    for number, row in enumerate(rows, start=2):
+        quote = {name: row.pop(name) for name in ("url", "language", "published")}
+        try:
+            plants.append(KeptRunning(**row | {"quote": quote | {"text": row["quote"]}}))
+        except ValidationError as error:
+            raise ValueError(f"{table.name} row {number}: {error}") from error
+    return plants
 
 
 def load_shutdowns(folder: Path) -> list[Shutdown]:

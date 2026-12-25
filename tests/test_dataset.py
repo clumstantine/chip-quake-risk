@@ -7,7 +7,12 @@ from pathlib import Path
 
 import pytest
 
-from chipquake.record import forecasts_table, load_shutdowns, outcomes_table
+from chipquake.record import (
+    forecasts_table,
+    load_kept_running,
+    load_shutdowns,
+    outcomes_table,
+)
 from chipquake.search import read_rows
 
 DATA = Path(__file__).parent.parent / "data"
@@ -16,6 +21,11 @@ DATA = Path(__file__).parent.parent / "data"
 @pytest.fixture(scope="module")
 def records():
     return load_shutdowns(DATA / "shutdowns")
+
+
+@pytest.fixture(scope="module")
+def kept_running():
+    return load_kept_running(DATA / "kept_running.csv")
 
 
 def test_there_are_records(records):
@@ -39,8 +49,26 @@ def test_no_plant_has_two_records_for_one_start_date(records):
     assert [start for start, times in starts.items() if times > 1] == []
 
 
-def test_a_plant_has_one_company_and_country_everywhere(records):
-    plants = [(record.plant, record.company, record.country) for record in records]
+def test_a_plant_either_stopped_or_kept_running(records, kept_running):
+    stopped = {(record.event, record.plant) for record in records}
+    ran = Counter((plant.event, plant.plant) for plant in kept_running)
+    assert [plant for plant, times in ran.items() if times > 1 or plant in stopped] == []
+
+
+def test_a_disaster_has_one_date_and_cause_everywhere(records, kept_running):
+    """Plants that stopped in the same disaster can stop on different days, but not months apart."""
+    days = {}
+    for row in [*records, *kept_running]:
+        days.setdefault(row.event, []).append((row.start, row.cause))
+    assert [
+        event
+        for event, rows in days.items()
+        if len({cause for _, cause in rows}) > 1 or (max(rows)[0] - min(rows)[0]).days > 31
+    ] == []
+
+
+def test_a_plant_has_one_company_and_country_everywhere(records, kept_running):
+    plants = [(row.plant, row.company, row.country) for row in [*records, *kept_running]]
     plants += [
         (row["plant"], row["company"], row["country"])
         for row in read_rows(DATA / "search_terms.csv")

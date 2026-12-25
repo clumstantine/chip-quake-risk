@@ -7,6 +7,7 @@ Past shutdowns of chip plants, from 1995 on, and how long each plant took to com
 - `shutdowns/` has one JSON file for each shutdown. This is the full record. Every number has a short quote from its source, in the original language, and a link.
 - `shutdowns.csv` has one row for each shutdown, for a spreadsheet. It's built from the JSON files and holds only what happened.
 - `forecasts.csv` has what companies, analysts and the press expected at the time. These often turned out wrong, so they're kept apart.
+- `kept_running.csv` has plants that a disaster reached but didn't stop. Without them, it would look as if every plant near a quake always stops, and the odds would come out too high.
 
 ## Columns in `shutdowns.csv`
 
@@ -44,6 +45,18 @@ The JSON files also say when a source wrote "about", and which date it gave.
 | `low`, `high` | How many days it expected, counted from `start`. A blank `high` means "at least" |
 | `made_by` | Whose forecast it was: the company, an analyst, the press or someone else |
 | `published` | The day the page with the forecast came out |
+
+## Columns in `kept_running.csv`
+
+`event`, `plant`, `company`, `country` and `cause` mean the same as in `shutdowns.csv`. The others are:
+
+| Column | Meaning |
+|---|---|
+| `start` | The day the disaster began |
+| `quote` | The words that say production carried on, copied from the source |
+| `url`, `language`, `published` | The page the quote comes from, its language, and the day it came out |
+
+A plant is here only if a source says its production wasn't stopped. A source that only says "no damage" isn't enough. Nobody has checked these rows by hand yet either.
 
 ## Search lists
 

@@ -18,7 +18,7 @@ from urllib.parse import urlsplit, urlunsplit
 
 from pydantic import AwareDatetime, Field
 
-from chipquake.record import MONTHS, NUMBER, Model, Quote, Shutdown
+from chipquake.record import MONTHS, NUMBER, KeptRunning, Model, Quote, Shutdown
 
 TRACKING = re.compile(r"(?:utm_\w+|fbclid|gclid|msclkid|igshid|mc_[ce]id)(?:=|$)")
 # A number, or a whole date or time, such as "7", "9月3日", "9월 3일", "July 28, 2026" or "09:00"
@@ -175,7 +175,7 @@ class ArticleStore:
         for path in sorted(self.root.glob("*/meta.json")):
             yield self.get(path.parent.name)
 
-    def missing_quotes(self, record: Shutdown) -> list[Quote]:
+    def missing_quotes(self, record: Shutdown | KeptRunning) -> list[Quote]:
         """The quotes that aren't in any saved version of their article, word for word."""
         return [quote for quote in record.quotes if not self._holds(quote)]
 

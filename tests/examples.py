@@ -1,6 +1,6 @@
 """Made-up quotes, shutdowns and articles for the tests. None of them is real."""
 
-from chipquake.record import Check, Days, Forecast, Quote, Shutdown
+from chipquake.record import Check, Days, Forecast, KeptRunning, Quote, Shutdown
 from chipquake.store import Article, Finding
 
 A = "https://example.com/news/1"
@@ -72,6 +72,19 @@ def shutdown(**changes):
         "days_to_full": "Not stated",
     }
     return Shutdown(**example | changes)
+
+
+def kept_running(**changes):
+    example = {
+        "event": "2020 example quake",
+        "start": "2020-01-10",
+        "plant": "Fab 2",
+        "company": "Example Chips",
+        "country": "Taiwan",
+        "cause": "earthquake",
+        "quote": quote("Fab 2 ran as usual."),
+    }
+    return KeptRunning(**example | changes)
 
 
 def article(url=A, text=ENGLISH, kinds=("plain",), **changes):

@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 import pytest
-from examples import agrees, days, forecast, quote, shutdown
+from examples import agrees, days, forecast, kept_running, quote, shutdown
 from pydantic import ValidationError
 
 from chipquake.cli import main
@@ -13,6 +13,7 @@ from chipquake.record import (
     Check,
     Days,
     forecasts_table,
+    load_kept_running,
     load_shutdowns,
     outcomes_table,
     ready_for_simulator,
@@ -261,6 +262,38 @@ def test_forecasts_have_their_own_table():
         "days_to_full,21,,press,2020-01-12,"
         "https://example.com/later https://example.com/notice\n"
     )
+
+
+KEPT_RUNNING = (
+    "event,start,plant,company,country,cause,quote,url,language,published\n"
+    '2020 example quake,2020-01-10,Fab 2,Example Chips,Taiwan,earthquake,"Fab 2 ran, as usual.",'
+    "https://example.com/notice,en,{published}\n"
+)
+
+
+def test_a_plant_that_kept_running_comes_with_a_quote(tmp_path):
+    table = tmp_path / "kept_running.csv"
+    table.write_text(KEPT_RUNNING.format(published="2020-01-11"), encoding="utf-8")
+    [plant] = load_kept_running(table)
+    assert (plant.plant, plant.event, str(plant.start)) == (
+        "Fab 2",
+        "2020 example quake",
+        "2020-01-10",
+    )
+    assert plant.quotes == [quote("Fab 2 ran, as usual.", published="2020-01-11")]
+
+
+def test_nobody_can_say_a_plant_kept_running_before_the_disaster():
+    kept_running(quote=quote("Fab 2 ran as usual.", published="2020-01-09"))  # another time zone
+    with pytest.raises(ValidationError, match="before the start"):
+        kept_running(quote=quote("Fab 2 ran as usual.", published="2020-01-08"))
+
+
+def test_a_bad_row_is_reported_by_its_number(tmp_path):
+    table = tmp_path / "kept_running.csv"
+    table.write_text(KEPT_RUNNING.format(published="last week"), encoding="utf-8")
+    with pytest.raises(ValueError, match="kept_running.csv row 2"):
+        load_kept_running(table)
 
 
 def test_the_command_rebuilds_both_tables(tmp_path, monkeypatch):

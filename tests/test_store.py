@@ -379,6 +379,7 @@ def test_the_command_lists_quotes_that_are_not_in_the_saved_article(tmp_path, mo
     store.save(article(url=A, text=JAPANESE + "生産は８日後に再開した。"), RAW)
     records = tmp_path / "data" / "shutdowns"
     records.mkdir(parents=True)
+    (tmp_path / "data" / "kept_running.csv").touch()
     monkeypatch.chdir(tmp_path)
 
     good = record_quoting(A, "生産は8日後に再開")
@@ -391,4 +392,19 @@ def test_the_command_lists_quotes_that_are_not_in_the_saved_article(tmp_path, mo
     assert main(["check-quotes", "--private", str(private)]) == 1
     printed = capsys.readouterr().out
     assert f"{bad.id}: 生産は8日後に完全再開 ({A})" in printed
+    assert "1 quotes missing" in printed
+
+
+def test_the_command_checks_the_plants_that_kept_running_too(tmp_path, monkeypatch, capsys):
+    private = tmp_path / "private"
+    ArticleStore(private / "articles").save(article(url=A, text=ENGLISH), RAW)
+    (tmp_path / "data" / "shutdowns").mkdir(parents=True)
+    monkeypatch.chdir(tmp_path)
+    table = "event,start,plant,company,country,cause,quote,url,language,published\n"
+    for words in ("the building has no serious damage", "the building is perfect"):
+        table += f"2020 quake,2020-01-10,{words},X,Y,earthquake,{words},{A},en,2020-01-20\n"
+    (tmp_path / "data" / "kept_running.csv").write_text(table, encoding="utf-8")
+    assert main(["check-quotes", "--private", str(private)]) == 1
+    printed = capsys.readouterr().out
+    assert f"2020 quake, the building is perfect: the building is perfect ({A})" in printed
     assert "1 quotes missing" in printed

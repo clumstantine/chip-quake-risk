@@ -7,7 +7,12 @@ from pathlib import Path
 
 from chipquake import fetch
 from chipquake.privacy import scan, top_folder
-from chipquake.record import forecasts_table, load_shutdowns, outcomes_table
+from chipquake.record import (
+    forecasts_table,
+    load_kept_running,
+    load_shutdowns,
+    outcomes_table,
+)
 from chipquake.search import collect, plain_queries, read_rows, read_words, targeted_queries
 from chipquake.store import Article, ArticleStore
 
@@ -61,9 +66,11 @@ def build_tables(args: argparse.Namespace) -> int:
 
 def check_quotes(args: argparse.Namespace) -> int:
     store = ArticleStore(args.private / "articles")
+    records = load_shutdowns(Path("data/shutdowns"))
+    kept_running = load_kept_running(Path("data/kept_running.csv"))
     missing = [
         f"{record.id}: {quote.text} ({quote.url})"
-        for record in load_shutdowns(Path("data/shutdowns"))
+        for record in [*records, *kept_running]
         for quote in store.missing_quotes(record)
     ]
     print(*missing, f"{len(missing)} quotes missing", sep="\n")
