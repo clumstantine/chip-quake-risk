@@ -1,0 +1,15 @@
+id,name,country,lon,lat,region
+hsinchu,"Hsinchu (TSMC Fab 12 and Fab 20)",Taiwan,121.012,24.773,taiwan
+taichung,"Taichung (TSMC Fab 15 and Fab 25)",Taiwan,120.616,24.212,taiwan
+tainan,"Tainan (TSMC Fab 18)",Taiwan,120.265,23.117,taiwan
+kaohsiung,"Kaohsiung (TSMC Fab 22)",Taiwan,120.303,22.712,taiwan
+hwaseong,"Hwaseong (Samsung)",South Korea,127.07,37.22,korea
+pyeongtaek,"Pyeongtaek (Samsung)",South Korea,127.045,37.025,korea
+kumamoto,"Kumamoto (JASM Fab 2)",Japan,130.846,32.887,kyushu
+chitose,"Chitose (Rapidus)",Japan,141.712,42.785,hokkaido
+phoenix,"Phoenix (TSMC Fab 21)",United States,-112.158,33.775,arizona
+chandler,"Chandler (Intel Fab 52 and Fab 62)",United States,-111.885,33.235,arizona
+taylor,"Taylor (Samsung)",United States,-97.445,30.533,texas
+hillsboro,"Hillsboro (Intel D1X)",United States,-122.918,45.543,oregon
+new_albany,"New Albany (Intel Ohio One)",United States,-82.73,40.117,ohio
+leixlip,"Leixlip (Intel Fab 34)",Ireland,-6.53,53.373,ireland
