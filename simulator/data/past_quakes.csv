@@ -1,0 +1,61 @@
+event,usgs_id,time_utc,magnitude,depth_km,shakemap,link
+1995 Kobe earthquake,usp0006rew,1995-01-16T20:46:52Z,6.9,21.9,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usp0006rew
+1999 Chi-Chi earthquake,usp0009eq0,1999-09-20T17:47:18Z,7.7,33,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usp0009eq0
+2000 Nantou earthquake,usp0009ucq,2000-06-10T18:23:29Z,6.4,33,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usp0009ucq
+2001 Geiyo earthquake,usp000abyg,2001-03-24T06:27:53Z,6.8,50,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usp000abyg
+2001 Yilan earthquake,usp000agks,2001-06-14T02:35:25Z,5.9,32.1,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usp000agks
+2002 Hualien earthquake,usp000b1e2,2002-03-31T06:52:50Z,7.1,32.8,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usp000b1e2
+26 May 2003 Miyagi earthquake,usp000by66,2003-05-26T09:24:33Z,7,68,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usp000by66
+2004 Chuetsu earthquake,usp000d6vk,2004-10-23T08:56:00Z,6.6,16,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usp000d6vk
+2004 Chuetsu earthquake,usp000d6vu,2004-10-23T09:34:04Z,6.3,10,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usp000d6vu
+2006 Pingtung earthquake,usp000f114,2006-12-26T12:26:21Z,7.1,10,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usp000f114
+2006 Pingtung earthquake,usp000f115,2006-12-26T12:34:13Z,6.9,10,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usp000f115
+2007 Chuetsu-oki earthquake,usp000fg9t,2007-07-16T01:13:22Z,6.6,12,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usp000fg9t
+2008 Wenchuan earthquake,usp000g650,2008-05-12T06:28:01Z,7.9,19,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g650
+2008 Iwate-Miyagi Nairiku earthquake,usp000g9h6,2008-06-13T23:43:45Z,6.9,7.8,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usp000g9h6
+2009 Hualien earthquake,usp000h56g,2009-12-19T13:02:15Z,6.4,43,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h56g
+2010 Jiasian earthquake,usp000h8nd,2010-03-04T00:18:51Z,6.3,21,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usp000h8nd
+2011 Tohoku earthquake,official20110311054624120_30,2011-03-11T05:46:24Z,9.1,29,yes,https://earthquake.usgs.gov/earthquakes/eventpage/official20110311054624120_30
+2011 Tohoku earthquake,usp000hvpa,2011-03-11T06:15:40Z,7.9,42.6,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hvpa
+2011 Tohoku earthquake,usp000hzf6,2011-04-07T14:32:43Z,7.1,42,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hzf6
+15 March 2011 Shizuoka earthquake,usp000hxc7,2011-03-15T13:31:46Z,6,9,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hxc7
+7 April 2011 Miyagi earthquake,usp000hzf6,2011-04-07T14:32:43Z,7.1,42,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hzf6
+11 April 2011 Fukushima earthquake,usp000hzq8,2011-04-11T08:16:12Z,6.6,11,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usp000hzq8
+27 March 2013 Nantou earthquake,usb000ftgc,2013-03-27T02:03:19Z,5.9,19,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usb000ftgc
+2 June 2013 Nantou earthquake,usb000hbrt,2013-06-02T05:43:03Z,6.2,17,yes,https://earthquake.usgs.gov/earthquakes/eventpage/usb000hbrt
+2016 Meinong earthquake,us20004y6h,2016-02-05T19:57:27Z,6.4,23,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us20004y6h
+2016 Kumamoto earthquake,us20005hzn,2016-04-14T12:26:35Z,6.2,9,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us20005hzn
+2016 Kumamoto earthquake,us20005iis,2016-04-15T16:25:06Z,7,10,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us20005iis
+31 August 2016 Kumamoto earthquake,us10006j11,2016-08-31T10:46:02Z,4.9,10,no,https://earthquake.usgs.gov/earthquakes/eventpage/us10006j11
+2018 Hokkaido Eastern Iburi earthquake,us2000h8ty,2018-09-05T18:07:59Z,6.6,35,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us2000h8ty
+2019 Hualien earthquake,us700038c1,2019-04-18T05:01:06Z,6.1,20,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us700038c1
+2019 Yilan earthquake,us6000522g,2019-08-07T21:28:03Z,5.8,20.8,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us6000522g
+2021 Fukushima earthquake,us6000dher,2021-02-13T14:07:49Z,7.1,44.0,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us6000dher
+2021 Yilan earthquake,us6000fx56,2021-10-24T05:11:34Z,6.2,69,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us6000fx56
+2022 Hyuga-nada earthquake,us7000gdwz,2022-01-21T16:08:37Z,6.3,39,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us7000gdwz
+2022 Fukushima earthquake,us6000h519,2022-03-16T14:36:30Z,7.3,41,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us6000h519
+23 March 2022 Hualien earthquake,us6000h6nr,2022-03-22T17:41:38Z,6.7,24,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us6000h6nr
+2022 Taitung earthquake,us7000i8ui,2022-09-17T13:41:17Z,6.5,10,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us7000i8ui
+2022 Taitung earthquake,us7000i90q,2022-09-18T06:44:13Z,6.9,10,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us7000i90q
+2024 Noto earthquake,us6000m0xl,2024-01-01T07:10:09Z,7.5,10,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us6000m0xl
+2024 Hualien earthquake,us7000m9g4,2024-04-02T23:58:12Z,7.4,40,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us7000m9g4
+2024 Bungo Channel earthquake,us7000mcpi,2024-04-17T14:14:46Z,6.3,32,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us7000mcpi
+23 April 2024 Hualien earthquake,us6000mt0r,2024-04-22T18:26:52Z,6.1,9,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us6000mt0r
+23 April 2024 Hualien earthquake,us6000mt0s,2024-04-22T18:32:48Z,6.1,10,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us6000mt0s
+2024 Hyuga-nada earthquake,us6000nith,2024-08-08T07:42:55Z,7.1,24,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us6000nith
+2024 Ibaraki earthquake,us7000n7tb,2024-08-18T15:50:49Z,4.8,35,no,https://earthquake.usgs.gov/earthquakes/eventpage/us7000n7tb
+2024 Tainan earthquake,us6000p6ze,2024-11-22T12:40:19Z,4.9,10,no,https://earthquake.usgs.gov/earthquakes/eventpage/us6000p6ze
+2025 Chiayi earthquake,us6000pl8h,2025-01-20T16:17:26Z,6,16,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us6000pl8h
+2025 Hualien earthquake,us6000qjj5,2025-06-11T11:00:28Z,5.9,29.3,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us6000qjj5
+2025 Kaohsiung earthquake,us6000rmjr,2025-11-10T05:00:48Z,5.1,10,no,https://earthquake.usgs.gov/earthquakes/eventpage/us6000rmjr
+25 November 2025 Kumamoto earthquake,us7000rdmh,2025-11-25T09:01:17Z,5.3,10,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us7000rdmh
+2025 Aomori earthquake,us6000rtdt,2025-12-08T14:15:09Z,7.6,40.7,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us6000rtdt
+2025 Yilan earthquake,us7000rl2n,2025-12-27T15:05:55Z,6.6,63,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us7000rl2n
+20 April 2026 Tohoku earthquake,us6000sri7,2026-04-20T07:52:58Z,7.4,25,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us6000sri7
+16 June 2026 Ibaraki earthquake,us7000std7,2026-06-16T10:46:35Z,5.3,63.6,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us7000std7
+25 June 2026 Tohoku earthquake,us6000t7zq,2026-06-24T22:30:12Z,6.9,34,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us6000t7zq
+2026 Yamanashi earthquake,us6000t8fe,2026-06-26T13:29:00Z,5.2,35,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us6000t8fe
+2026 New Taipei earthquake,us7000t3gt,2026-07-26T12:36:17Z,4.7,96.0,no,https://earthquake.usgs.gov/earthquakes/eventpage/us7000t3gt
+2026 Kumamoto earthquake,us6000tgb9,2026-07-28T07:27:14Z,6.8,8,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us6000tgb9
+23 August 2026 Ibaraki earthquake,us6000tmta,2026-08-22T17:00:39Z,5.8,61,yes,https://earthquake.usgs.gov/earthquakes/eventpage/us6000tmta
+19 November 2026 Kumamoto earthquake,us7000tz1n,2026-11-18T17:22:23Z,5.3,10,no,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tz1n
