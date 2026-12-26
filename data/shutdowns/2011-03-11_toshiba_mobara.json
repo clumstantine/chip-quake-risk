@@ -1,0 +1,66 @@
+{
+  "id": "2011-03-11_toshiba_mobara",
+  "plant": "Toshiba Mobara",
+  "company": "Toshiba",
+  "country": "Japan",
+  "event": "2011 Tohoku earthquake",
+  "start": "2011-03-11",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "3月11日の地震発生時、君津市と茂原市では震度4.7～4.9の揺れを観測した。人的被害はなく、建屋にも大きな損壊はなかったが、屋外排気ダクトや壁などの一部が破損した。",
+      "url": "https://xtech.nikkei.com/dm/article/NEWS/20110318/190475/",
+      "language": "ja",
+      "published": "2011-03-18"
+    },
+    {
+      "text": "製造装置については、被災後に全装置を停止しており、状況を確認中である。",
+      "url": "https://xtech.nikkei.com/dm/article/NEWS/20110318/190475/",
+      "language": "ja",
+      "published": "2011-03-18"
+    },
+    {
+      "text": "全装置停止。排気ダ クトに一部損傷あり",
+      "url": "https://doi.org/10.34382/00001003",
+      "language": "ja",
+      "published": "2011-09-01"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 9,
+      "high": 15,
+      "quotes": [
+        {
+          "text": "東芝コンポーネンツ（千葉県の君津市と茂原市）は、3月20日の週から逐次、稼働を再開する予定である。",
+          "url": "https://xtech.nikkei.com/dm/article/NEWS/20110318/190475/",
+          "language": "ja",
+          "published": "2011-03-18"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    },
+    {
+      "milestone": "days_stopped",
+      "low": 15,
+      "high": 15,
+      "made_by": "company",
+      "quotes": [
+        {
+          "text": "３月 26 日から 一部生産開始",
+          "url": "https://doi.org/10.34382/00001003",
+          "language": "ja",
+          "published": "2011-09-01"
+        }
+      ]
+    }
+  ],
+  "checks": [],
+  "notes": "Toshiba Components, a Toshiba company in Mobara, Chiba, that makes single semiconductor devices rather than chips with whole circuits. All its equipment stopped after the quake, and part of the exhaust ducting was damaged. A part restart on 26 March is the other forecast. The date is from a trade magazine's survey of plants, reprinted in a university paper. The magazine asked its questions between 13 and 19 March and updated only some answers later, and it uses the same words for restarts that were still to come, so this may have been only a plan. It's entered as a forecast. 'The week of 20 March' in the forecast is read as the 20th to the 26th. Its second plant, in Kimitsu, has its own record."
+}

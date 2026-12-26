@@ -1,0 +1,57 @@
+{
+  "id": "2000-03-20_intel_rio_rancho",
+  "plant": "Intel Rio Rancho",
+  "company": "Intel",
+  "country": "United States",
+  "event": "2000 New Mexico blackout",
+  "start": "2000-03-20",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "SitewidePower Loss on March 20, 2000",
+      "url": "http://static1.1.sqspcdn.com/static/f/764570/14681227/1318909557690/Intel+New+Mexico+Manufacturing+Operations.pdf?token=XE56GP7iU8J0rO1h9kOInh7gYWU%3D",
+      "language": "en",
+      "published": "2011-10-18"
+    },
+    {
+      "text": "at 17:18 hours power was lost to the entire site. Power was not restored until 19:15 hours.",
+      "url": "http://static1.1.sqspcdn.com/static/f/764570/14681227/1318909557690/Intel+New+Mexico+Manufacturing+Operations.pdf?token=XE56GP7iU8J0rO1h9kOInh7gYWU%3D",
+      "language": "en",
+      "published": "2011-10-18"
+    },
+    {
+      "text": "Impact to the site was that we lost nearly half of a week’s production (scrapped) and a number of facilities equipment were damaged.",
+      "url": "http://static1.1.sqspcdn.com/static/f/764570/14681227/1318909557690/Intel+New+Mexico+Manufacturing+Operations.pdf?token=XE56GP7iU8J0rO1h9kOInh7gYWU%3D",
+      "language": "en",
+      "published": "2011-10-18"
+    }
+  ],
+  "days_stopped": {
+    "low": 0.08,
+    "high": null,
+    "quotes": [
+      {
+        "text": "SitewidePower Loss on March 20, 2000",
+        "url": "http://static1.1.sqspcdn.com/static/f/764570/14681227/1318909557690/Intel+New+Mexico+Manufacturing+Operations.pdf?token=XE56GP7iU8J0rO1h9kOInh7gYWU%3D",
+        "language": "en",
+        "published": "2011-10-18"
+      },
+      {
+        "text": "at 17:18 hours power was lost to the entire site. Power was not restored until 19:15 hours.",
+        "url": "http://static1.1.sqspcdn.com/static/f/764570/14681227/1318909557690/Intel+New+Mexico+Manufacturing+Operations.pdf?token=XE56GP7iU8J0rO1h9kOInh7gYWU%3D",
+        "language": "en",
+        "published": "2011-10-18"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "0.08 days is the two hours the whole site had no power, so it's only the least it can have been. When production restarted isn't given. The company says it lost \"nearly half of a week's production (scrapped)\", and that some equipment was damaged. A brush fire near Farmington had tripped three main power lines. The page is a talk by the plant's manufacturing manager with no date on it. It has power figures for 2005, and the time stamp in its link is 18 October 2011, used here as the day it came out."
+}

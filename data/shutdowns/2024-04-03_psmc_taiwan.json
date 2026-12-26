@@ -1,0 +1,51 @@
+{
+  "id": "2024-04-03_psmc_taiwan",
+  "plant": "PSMC Taiwan",
+  "company": "PSMC",
+  "country": "Taiwan",
+  "event": "2024 Hualien earthquake",
+  "start": "2024-04-03",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "今天上午接連發生芮氏規模7.2及6.5地震，竹科管理局表示，台積電、力積電竹南廠部分預防性停機",
+      "url": "https://www.cna.com.tw/news/afe/202404030049.aspx",
+      "language": "zh",
+      "published": "2024-04-03"
+    },
+    {
+      "text": "and Powerchip Semiconductor Manufacturing Corp (力積電), as well as flat-panel maker Innolux Corp (群創), halted some of their production lines earlier yesterday in the park as a preventive step, she said.",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2024/04/04/2003815903",
+      "language": "en",
+      "published": "2024-04-04"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0,
+    "high": 5,
+    "quotes": [
+      {
+        "text": "Leading DRAM producers, including Micron, Nanya, PSMC, and Winbond had all returned to full operational status by April 8th.",
+        "url": "https://iconnect007.com/article/140313/dram-manufacturers-gradually-resume-production-impact-on-total-q2-dram-output-estimated-to-be-less-than-1/140310/design",
+        "language": "en",
+        "published": "2024-04-10"
+      },
+      {
+        "text": "美光、南亞科、力積電、華邦電等，均大致恢復 100% 產線運作",
+        "url": "https://technews.tw/2024/04/10/403-earthquake-2024q2-dram/",
+        "language": "zh",
+        "published": "2024-04-10"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "The science park said part of the Zhunan plant was stopped as a precaution and the Hsinchu plant was normal. The date for full operation is from TrendForce, a research firm, which wrote \"by April 8th\" in English and \"largely back to 100%\" in Chinese. The same sentence says Micron was back too, which Micron's own filing of 10 April contradicts, so treat it with care. TrendForce also wrote on 4 April that PSMC reported no damage."
+}

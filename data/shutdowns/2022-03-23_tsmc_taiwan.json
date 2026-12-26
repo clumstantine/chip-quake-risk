@@ -1,0 +1,51 @@
+{
+  "id": "2022-03-23_tsmc_taiwan",
+  "plant": "TSMC Taiwan",
+  "company": "TSMC",
+  "country": "Taiwan",
+  "event": "23 March 2022 Hualien earthquake",
+  "start": "2022-03-23",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "凌晨1時41分發生芮氏規模6.6地震，震央在花蓮縣政府南方62.6公里",
+      "url": "https://www.cna.com.tw/news/afe/202203230033.aspx",
+      "language": "zh",
+      "published": "2022-03-23"
+    },
+    {
+      "text": "大部分廠區都沒有達疏散標準，只有零星疏散，也都已回線，部分機台受影響，後續廠區環境巡檢無異常。",
+      "url": "https://www.cna.com.tw/news/afe/202203230033.aspx",
+      "language": "zh",
+      "published": "2022-03-23"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0.5,
+    "quotes": [
+      {
+        "text": "大部分廠區都沒有達疏散標準，只有零星疏散，也都已回線，部分機台受影響，後續廠區環境巡檢無異常。",
+        "url": "https://www.cna.com.tw/news/afe/202203230033.aspx",
+        "language": "zh",
+        "published": "2022-03-23"
+      },
+      {
+        "text": "凌晨1時41分發生芮氏規模6.6地震，震央在花蓮縣政府南方62.6公里",
+        "url": "https://www.cna.com.tw/news/afe/202203230033.aspx",
+        "language": "zh",
+        "published": "2022-03-23"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "TSMC spoke for the whole company. A few areas were cleared and some machines were affected. All were back when the article was last updated, at 12:33, about 11 hours after the quake. It doesn't say that a whole line stopped."
+}

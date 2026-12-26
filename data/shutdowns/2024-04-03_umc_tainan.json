@@ -1,0 +1,59 @@
+{
+  "id": "2024-04-03_umc_tainan",
+  "plant": "UMC Tainan",
+  "company": "UMC",
+  "country": "Taiwan",
+  "event": "2024 Hualien earthquake",
+  "start": "2024-04-03",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "Automatic safety measures at the company's fabs in Hsinchu and Fab 12A in Tainan were triggered and some wafers in the production line were affected.",
+      "url": "https://www.umc.com/en/News/press_release/Content/corporate/20240403",
+      "language": "en",
+      "published": "2024-04-03"
+    },
+    {
+      "text": "晶圓代工廠聯電表示，竹科、南科廠人員依作業標準進行疏散，人員均安、廠務設施正常，機台部分停機、工程人員正努力盤點與復機中。",
+      "url": "https://www.cna.com.tw/news/afe/202404030377.aspx",
+      "language": "zh",
+      "published": "2024-04-03"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "機台部分停機、工程人員正努力盤點與復機中",
+        "url": "https://www.cna.com.tw/news/afe/202404030377.aspx",
+        "language": "zh",
+        "published": "2024-04-03"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0,
+    "high": 1.17,
+    "quotes": [
+      {
+        "text": "As of noon on the 4th, major factories including TSMC, UMC, Innolux and Corning Taiwan in the area have all resumed normal operations.",
+        "url": "https://www.trendforce.com/news/2024/04/05/news-after-taiwans-strong-earthquake-latest-recovery-progress-of-major-foundries/",
+        "language": "en",
+        "published": "2024-04-05"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2024-04-04"
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "Fab 12A. The company said some of the machines stopped, so the days stopped are 0. The date for normal operation is from the science park's managers, not from UMC: noon on 4 April, about 28 hours after the quake."
+}

@@ -1,0 +1,86 @@
+{
+  "id": "2001-03-24_nec_hiroshima",
+  "plant": "NEC Hiroshima",
+  "company": "NEC",
+  "country": "Japan",
+  "event": "2001 Geiyo earthquake",
+  "start": "2001-03-24",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "The earthquake, which struck at 3:28 p.m. Saturday (March 24) in the Seto Inland Sea, western Japan, damaged nearly 4,000 buildings in Hiroshima and Ehime prefectures",
+      "url": "https://www.eetimes.com/japanese-fabs-suffer-minimal-quake-damage/",
+      "language": "en",
+      "published": "2001-03-26"
+    },
+    {
+      "text": "NEC Corp. late Monday said that its Hiroshima fab was closed down to check equipment after a magnitude 6.4 earthquake struck the area over the weekend.",
+      "url": "https://www.eetimes.com/dram-fab-shut-down-by-hiroshima-earthquake/",
+      "language": "en",
+      "published": "2001-03-26"
+    }
+  ],
+  "days_stopped": {
+    "low": 1,
+    "high": 2,
+    "quotes": [
+      {
+        "text": "NEC Corp. late Monday said that its Hiroshima fab was closed down to check equipment after a magnitude 6.4 earthquake struck the area over the weekend.",
+        "url": "https://www.eetimes.com/dram-fab-shut-down-by-hiroshima-earthquake/",
+        "language": "en",
+        "published": "2001-03-26"
+      },
+      {
+        "text": "A small portion of the line has been re-started, but NEC estimated it would take about another week to complete the evaluation of the fab and resume full production.",
+        "url": "https://www.eetimes.com/dram-fab-shut-down-by-hiroshima-earthquake/",
+        "language": "en",
+        "published": "2001-03-26"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 9,
+      "high": 9,
+      "quotes": [
+        {
+          "text": "NEC Corp. late Monday said that its Hiroshima fab was closed down to check equipment after a magnitude 6.4 earthquake struck the area over the weekend.",
+          "url": "https://www.eetimes.com/dram-fab-shut-down-by-hiroshima-earthquake/",
+          "language": "en",
+          "published": "2001-03-26"
+        },
+        {
+          "text": "A small portion of the line has been re-started, but NEC estimated it would take about another week to complete the evaluation of the fab and resume full production.",
+          "url": "https://www.eetimes.com/dram-fab-shut-down-by-hiroshima-earthquake/",
+          "language": "en",
+          "published": "2001-03-26"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    },
+    {
+      "low": 2,
+      "high": 12,
+      "quotes": [
+        {
+          "text": "While it is still unclear, it is expected that it may take up to 10 days to get the factory back to full working order,” said the spokesman.",
+          "url": "https://www.eetimes.com/japanese-fabs-suffer-minimal-quake-damage/",
+          "language": "en",
+          "published": "2001-03-26"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "A small part of the line was running again by late Monday 26 March. Both forecasts were made that day, so they're counted from there. That morning half of the equipment had been checked and found sound, which isn't half of the output. No page found gives the day it was back to full."
+}

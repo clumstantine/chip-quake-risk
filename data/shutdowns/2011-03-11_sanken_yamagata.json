@@ -1,0 +1,51 @@
+{
+  "id": "2011-03-11_sanken_yamagata",
+  "plant": "Sanken Yamagata",
+  "company": "Sanken Electric",
+  "country": "Japan",
+  "event": "2011 Tohoku earthquake",
+  "start": "2011-03-11",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "Yamagata Sanken Co., Ltd., Kashima Sanken Co., Ltd., and Fukushima Sanken Co., Ltd. (hereinafter referred to as “Yamagata SK,” “Kashima SK,” and “Fukushima SK,” respectively), subsidiaries of the Company, were affected by the Great East Japan Earthquake.",
+      "url": "https://www.sanken-ele.co.jp/corp/ch/news/contents/pdf/news_release_110510_2.pdf",
+      "language": "en",
+      "published": "2011-05-10"
+    },
+    {
+      "text": "山形サンケン（山形県東根市）と福島サンケン（福島県二本松市）については電力が回復し，現在は生産設備の復旧作業を急いでいるという。",
+      "url": "https://xtech.nikkei.com/dm/article/NEWS/20110317/190431/",
+      "language": "ja",
+      "published": "2011-03-17"
+    },
+    {
+      "text": "サンケン電気は，東日本巨大地震による生産活動への影響について，2011年3月17日15時時点での状況を発表した",
+      "url": "https://xtech.nikkei.com/dm/article/NEWS/20110317/190431/",
+      "language": "ja",
+      "published": "2011-03-17"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 31,
+    "high": 40,
+    "quotes": [
+      {
+        "text": "Meanwhile, as a result of an aftershock and blackout on April 7, 2011, Yamagata SK took longer to fully return to normal operation until the middle of April.",
+        "url": "https://www.sanken-ele.co.jp/corp/ch/news/contents/pdf/news_release_110510_2.pdf",
+        "language": "en",
+        "published": "2011-05-10"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "A wafer plant for power chips in Higashine. On 17 March its power was back but its equipment was still being restored. The quake of 7 April and its blackout set it back, so these days run through both quakes. The company doesn't say when production first restarted."
+}

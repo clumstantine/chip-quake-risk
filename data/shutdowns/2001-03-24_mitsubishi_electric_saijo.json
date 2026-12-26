@@ -1,0 +1,46 @@
+{
+  "id": "2001-03-24_mitsubishi_electric_saijo",
+  "plant": "Mitsubishi Electric Saijo",
+  "company": "Mitsubishi Electric",
+  "country": "Japan",
+  "event": "2001 Geiyo earthquake",
+  "start": "2001-03-24",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "The earthquake, which struck at 3:28 p.m. Saturday (March 24) in the Seto Inland Sea, western Japan, damaged nearly 4,000 buildings in Hiroshima and Ehime prefectures",
+      "url": "https://www.eetimes.com/japanese-fabs-suffer-minimal-quake-damage/",
+      "language": "en",
+      "published": "2001-03-26"
+    },
+    {
+      "text": "Among industry, worst hit was NEC's 128-Mbit DRAM facility in Hiroshima and Mitsubishi's Saijo plant.",
+      "url": "https://www.eetimes.com/japanese-fabs-suffer-minimal-quake-damage/",
+      "language": "en",
+      "published": "2001-03-26"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 4,
+      "high": 5,
+      "quotes": [
+        {
+          "text": "will be halted for two to three more days while the company checks for structural damage, according to a spokesman.",
+          "url": "https://www.eetimes.com/japanese-fabs-suffer-minimal-quake-damage/",
+          "language": "en",
+          "published": "2001-03-26"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Only a forecast, made on Monday 26 March while the plant was still stopped, so it's counted from there. No page found gives the day it restarted."
+}

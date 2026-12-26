@@ -1,0 +1,66 @@
+{
+  "id": "1999-09-21_powerchip_hsinchu",
+  "plant": "Powerchip Hsinchu",
+  "company": "Powerchip",
+  "country": "Taiwan",
+  "event": "1999 Chi-Chi earthquake",
+  "start": "1999-09-21",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "Ironically, Powerchip suffered a 40-minute blackout after the quake struck because it uses electricity from Taipower Co. Ltd. at night to get lower utility rates.",
+      "url": "https://www.eetimes.com/tour-of-hsinchu-shows-fabs-closed-but-probably-not-seriously-damaged-by-quake",
+      "language": "en",
+      "published": "1999-09-21"
+    },
+    {
+      "text": "\"We have already recovered about 30 to 40 percent of our production capacity,\" said Celia Yang of DRAM maker, Powerchip Semiconductor.",
+      "url": "https://www.taipeitimes.com/News/biz/archives/1999/09/28/0000004369",
+      "language": "en",
+      "published": "1999-09-28"
+    }
+  ],
+  "days_stopped": {
+    "low": 1,
+    "high": 7,
+    "quotes": [
+      {
+        "text": "The 28 semiconductor fabs located in the Hsinchu Science Park here remained closed Wednesday morning local time",
+        "url": "https://www.eetimes.com/tour-of-hsinchu-shows-fabs-closed-but-probably-not-seriously-damaged-by-quake",
+        "language": "en",
+        "published": "1999-09-21"
+      },
+      {
+        "text": "\"We have already recovered about 30 to 40 percent of our production capacity,\" said Celia Yang of DRAM maker, Powerchip Semiconductor.",
+        "url": "https://www.taipeitimes.com/News/biz/archives/1999/09/28/0000004369",
+        "language": "en",
+        "published": "1999-09-28"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 10,
+      "high": 19,
+      "quotes": [
+        {
+          "text": "If Powerchip is able to find all the spare parts it needs quickly, she predicted, production should be back to normal by the beginning of October.",
+          "url": "https://www.taipeitimes.com/News/biz/archives/1999/09/28/0000004369",
+          "language": "en",
+          "published": "1999-09-28"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Powerchip had its own power supply, so its power was out for only 40 minutes and repairs began before its neighbours'. All the fabs in the park were still closed on the morning of 22 September (day 1). Nobody says when this one restarted, only that 30 to 40% of capacity was back by 28 September (day 7). Another report has Powerchip calling itself largely unaffected. It was waiting for quartz furnace tubes."
+}

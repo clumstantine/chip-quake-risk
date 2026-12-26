@@ -1,0 +1,66 @@
+{
+  "id": "2020-12-03_micron_taoyuan",
+  "plant": "Micron Taoyuan",
+  "company": "Micron",
+  "country": "Taiwan",
+  "event": "2020 Taoyuan power cut",
+  "start": "2020-12-03",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "Micron experienced a power outage at its DRAM fabrication facilities in Taoyuan, Taiwan, on Thursday, Dec. 3,",
+      "url": "https://www.tomshardware.com/news/micron-fab11-outage",
+      "language": "en",
+      "published": "2020-12-04"
+    }
+  ],
+  "days_stopped": {
+    "low": 0.04,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "Micron's Fab 11, located near Taoyuan City, was taken offline by an unexpected power outage that lasted for a little over an hour.",
+        "url": "https://www.tomshardware.com/news/micron-fab11-outage",
+        "language": "en",
+        "published": "2020-12-04"
+      },
+      {
+        "text": "After the power supply resumed, the factory restarted, and the company is now assessing the consequences of the outage.",
+        "url": "https://www.tomshardware.com/news/micron-fab11-outage",
+        "language": "en",
+        "published": "2020-12-04"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "milestone": "days_to_full",
+      "low": 1,
+      "high": 8,
+      "made_by": "company",
+      "quotes": [
+        {
+          "text": "We estimate that the fab will return to normal production within the next few days.",
+          "url": "https://www.tomshardware.com/news/micron-fab11-outage",
+          "language": "en",
+          "published": "2020-12-04"
+        },
+        {
+          "text": "Micron experienced a power outage at its DRAM fabrication facilities in Taoyuan, Taiwan, on Thursday, Dec. 3,",
+          "url": "https://www.tomshardware.com/news/micron-fab11-outage",
+          "language": "en",
+          "published": "2020-12-04"
+        }
+      ]
+    }
+  ],
+  "checks": [],
+  "notes": "Power was off for a little over an hour. The factory had restarted by the next day, when this report came out, so the stop is one hour to one day. Micron expected normal production \"within the next few days\", said by 4 December (day 1), which is read as up to a week, and no page found says when it got there. An earthquake on 10 December cut its output too, and Micron blamed both for lower supply in the quarter that followed."
+}

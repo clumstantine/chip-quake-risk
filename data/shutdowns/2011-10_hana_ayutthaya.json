@@ -1,0 +1,74 @@
+{
+  "id": "2011-10_hana_ayutthaya",
+  "plant": "Hana Ayutthaya",
+  "company": "Hana Microelectronics",
+  "country": "Thailand",
+  "event": "2011 Thailand floods",
+  "start": "2011-10-01",
+  "start_precision": "month",
+  "cause": "flood",
+  "evidence": [
+    {
+      "text": "The plant of Hana Semiconductor (Ayutthaya) Co., LTD, a 100% owned subsidiary of the company, which is located in Hitech Industrial Estate in Ayutthaya province, was inundated in early October 2011 as a result of the extensive flooding in Thailand during the fourth quarter of 2011.",
+      "url": "https://www.hanagroup.com/Files/management_s_discussion_and_analysis_year_2011_[english].pdf",
+      "language": "en",
+      "published": "2012-02-01"
+    }
+  ],
+  "days_stopped": {
+    "low": 83,
+    "high": 118,
+    "quotes": [
+      {
+        "text": "The subsidiary impacted by the flood has restarted production in Jan 2012",
+        "url": "https://www.hanagroup.com/Files/management_s_discussion_and_analysis_year_2011_[english].pdf",
+        "language": "en",
+        "published": "2012-02-01"
+      },
+      {
+        "text": "Production has already resumed at the Ayutthaya factory, which is expected to return to half the pre-flood level by the end of June, he said.",
+        "url": "https://www.bangkokpost.com/business/general/277024/hana-budgets-us-45m-for-thai-and-china-expansion",
+        "language": "en",
+        "published": "2012-01-27"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 264,
+      "high": 273,
+      "quotes": [
+        {
+          "text": "Production has already resumed at the Ayutthaya factory, which is expected to return to half the pre-flood level by the end of June, he said.",
+          "url": "https://www.bangkokpost.com/business/general/277024/hana-budgets-us-45m-for-thai-and-china-expansion",
+          "language": "en",
+          "published": "2012-01-27"
+        }
+      ],
+      "milestone": "days_to_50",
+      "made_by": "company"
+    },
+    {
+      "low": 265,
+      "high": 457,
+      "quotes": [
+        {
+          "text": "Krungsri forecasts Hana's net profit in 2012 will be on par with this year at about 1.7 billion baht, although Ayutthaya is projected to resume normal production in the latter half.",
+          "url": "https://www.bangkokpost.com/business/general/277024/hana-budgets-us-45m-for-thai-and-china-expansion",
+          "language": "en",
+          "published": "2012-01-27"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "analyst"
+    }
+  ],
+  "checks": [],
+  "notes": "An assembly and test plant, run by the subsidiary Hana Semiconductor (Ayutthaya). It flooded in \"early October\" and restarted in January 2012, by the 27th at the latest. The ranges cover 1 to 10 October for the stop. No source found says when it was back to half or to full. The company report carries no date, and the one used is the earliest month it could be from, since it mentions a payment in February 2012."
+}

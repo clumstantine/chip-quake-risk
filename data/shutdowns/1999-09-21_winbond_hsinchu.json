@@ -1,0 +1,100 @@
+{
+  "id": "1999-09-21_winbond_hsinchu",
+  "plant": "Winbond Hsinchu",
+  "company": "Winbond",
+  "country": "Taiwan",
+  "event": "1999 Chi-Chi earthquake",
+  "start": "1999-09-21",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "Winbond Electronics Corp, one of Taiwan's largest makers of computer memory chips, said it expected its production halt to last three days, which would cost the firm NT$220 million (US$7 million).",
+      "url": "https://www.taipeitimes.com/News/biz/archives/1999/09/22/0000003585",
+      "language": "en",
+      "published": "1999-09-22"
+    },
+    {
+      "text": "Winbond Electronics Corp. today reported that its wafer-processing equipment and facilities have begun chip production one week after Taiwan's massive earthquake, and by the weekend, all three of its fabs are expected to be back in full production.",
+      "url": "https://www.eetimes.com/quake-update-winbond-gears-up-for-full-production-this-weekend/",
+      "language": "en",
+      "published": "1999-09-28"
+    }
+  ],
+  "days_stopped": {
+    "low": 4,
+    "high": 7,
+    "quotes": [
+      {
+        "text": "Electrical power was fully restored to Winbond's fabs on Saturday",
+        "url": "https://www.eetimes.com/quake-update-winbond-gears-up-for-full-production-this-weekend/",
+        "language": "en",
+        "published": "1999-09-28"
+      },
+      {
+        "text": "Winbond Electronics Corp. today reported that its wafer-processing equipment and facilities have begun chip production one week after Taiwan's massive earthquake, and by the weekend, all three of its fabs are expected to be back in full production.",
+        "url": "https://www.eetimes.com/quake-update-winbond-gears-up-for-full-production-this-weekend/",
+        "language": "en",
+        "published": "1999-09-28"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": {
+    "low": 4,
+    "high": 7,
+    "quotes": [
+      {
+        "text": "Electrical power was fully restored to Winbond's fabs on Saturday",
+        "url": "https://www.eetimes.com/quake-update-winbond-gears-up-for-full-production-this-weekend/",
+        "language": "en",
+        "published": "1999-09-28"
+      },
+      {
+        "text": "Winbond's Fab 1 plant was operating at 85% capacity on Tuesday, according to the company. The Fab 2 facility was operating at 50%, and Fab 4 was running at 70% capacity.",
+        "url": "https://www.eetimes.com/quake-update-winbond-gears-up-for-full-production-this-weekend/",
+        "language": "en",
+        "published": "1999-09-28"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 3,
+      "high": 3,
+      "quotes": [
+        {
+          "text": "Winbond Electronics Corp, one of Taiwan's largest makers of computer memory chips, said it expected its production halt to last three days, which would cost the firm NT$220 million (US$7 million).",
+          "url": "https://www.taipeitimes.com/News/biz/archives/1999/09/22/0000003585",
+          "language": "en",
+          "published": "1999-09-22"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    },
+    {
+      "low": 11,
+      "high": 12,
+      "quotes": [
+        {
+          "text": "Winbond Electronics Corp. today reported that its wafer-processing equipment and facilities have begun chip production one week after Taiwan's massive earthquake, and by the weekend, all three of its fabs are expected to be back in full production.",
+          "url": "https://www.eetimes.com/quake-update-winbond-gears-up-for-full-production-this-weekend/",
+          "language": "en",
+          "published": "1999-09-28"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Winbond's three fabs in Hsinchu. It said on 28 September (day 7) that it had begun production a week after the quake, but one fab was already at 85% that day and full power had been back since the 25th (day 4), so the ranges start there. Reports of that same day disagree: another puts Fab 1 at 100% and Fab 2 at 90%. A newspaper wrote in November that one of its fabs never went off line, and that Winbond had recovered, without saying when."
+}

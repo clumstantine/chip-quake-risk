@@ -1,0 +1,60 @@
+{
+  "id": "2003-05-26_oki_miyagi",
+  "plant": "Oki Miyagi",
+  "company": "Oki Electric",
+  "country": "Japan",
+  "event": "26 May 2003 Miyagi earthquake",
+  "start": "2003-05-26",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "沖電気工業(株)は、5月26日に発生した三陸南地震により操業が停止していた半導体生産子会社の宮城沖電気(株)の復旧を終え、全ての工程で全面的に操業を再開する。",
+      "url": "https://www.lnews.jp/backnumber/2003/06/9325.html",
+      "language": "ja",
+      "published": "2003-06-08"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 6,
+    "quotes": [
+      {
+        "text": "宮城沖電気では5月26日夕刻の三陸南地震発生直後に全生産ラインを停止した。同日夜から正常動作の確認を行い、順次稼動を再開。",
+        "url": "https://www.lnews.jp/backnumber/2003/06/9325.html",
+        "language": "ja",
+        "published": "2003-06-08"
+      },
+      {
+        "text": "6月1日から一部の工程を除きほぼ全面的に再稼動している",
+        "url": "https://www.lnews.jp/backnumber/2003/06/9325.html",
+        "language": "ja",
+        "published": "2003-06-08"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 15,
+      "high": 15,
+      "quotes": [
+        {
+          "text": "6月10日には全てのラインでフル稼働に戻る見込み",
+          "url": "https://www.lnews.jp/backnumber/2003/06/9325.html",
+          "language": "ja",
+          "published": "2003-06-08"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Every line stopped. Checks began that night and lines came back one after another, so the first restart was between that night and 1 June, when nearly everything was running. That is a restart, not full output, which Oki expected on 10 June. Oki put its loss at about 1.2 billion yen."
+}

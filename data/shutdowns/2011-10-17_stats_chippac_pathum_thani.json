@@ -1,0 +1,68 @@
+{
+  "id": "2011-10-17_stats_chippac_pathum_thani",
+  "plant": "STATS ChipPAC Pathum Thani",
+  "company": "STATS ChipPAC",
+  "country": "Thailand",
+  "event": "2011 Thailand floods",
+  "start": "2011-10-17",
+  "start_precision": "day",
+  "cause": "flood",
+  "evidence": [
+    {
+      "text": "Another firm affected by the Thailand flooding damage, STATS ChipPAC, says its operation in the Navanakorn Industrial Estate which has been offline since Oct. 17",
+      "url": "https://sst.semiconductor-digest.com/2011/12/stats-chippac-thai-plant-offline-until-1q12",
+      "language": "en",
+      "published": "2011-12-09"
+    }
+  ],
+  "days_stopped": {
+    "low": 53,
+    "high": null,
+    "quotes": [
+      {
+        "text": "Another firm affected by the Thailand flooding damage, STATS ChipPAC, says its operation in the Navanakorn Industrial Estate which has been offline since Oct. 17",
+        "url": "https://sst.semiconductor-digest.com/2011/12/stats-chippac-thai-plant-offline-until-1q12",
+        "language": "en",
+        "published": "2011-12-09"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 45,
+      "high": 54,
+      "quotes": [
+        {
+          "text": "Originally the company had projected the plant would be suspended only to the beginning of December.",
+          "url": "https://sst.semiconductor-digest.com/2011/12/stats-chippac-thai-plant-offline-until-1q12",
+          "language": "en",
+          "published": "2011-12-09"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    },
+    {
+      "low": 107,
+      "high": 166,
+      "quotes": [
+        {
+          "text": "will remain offline through January, and will resume \"partial\" operations sometime later in 1Q12.",
+          "url": "https://sst.semiconductor-digest.com/2011/12/stats-chippac-thai-plant-offline-until-1q12",
+          "language": "en",
+          "published": "2011-12-09"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "An assembly and test plant in the Nava Nakorn estate. It was still offline on 9 December (day 53), and no source found says when it restarted."
+}

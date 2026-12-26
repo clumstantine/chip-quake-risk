@@ -38,8 +38,28 @@
   },
   "days_to_50": "Not stated",
   "days_to_90": "Not stated",
-  "days_to_full": "Not stated",
+  "days_to_full": {
+    "low": 5,
+    "high": 17,
+    "quotes": [
+      {
+        "text": "3月16日から段階的に電源供給が開始されたことを受けて、順次生産を再開した。",
+        "url": "https://xtech.nikkei.com/dm/article/NEWS/20110317/190415",
+        "language": "ja",
+        "published": "2011-03-17"
+      },
+      {
+        "text": "Elipda reported on March 28 that its Hiroshima plant, its Rexchip Electronics Corp. subsidiary in Taiwan and its assembly and test subsidiary Akita Elpida were operating at near normal levels.",
+        "url": "https://www.eetimes.com/japan-quake-tracking-the-status-of-fabs-in-wake-of-disaster/",
+        "language": "en",
+        "published": "2011-04-22"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
   "forecasts": [],
   "checks": [],
-  "notes": "This plant packages and tests chips. The quake cut its power, but its equipment wasn't damaged."
+  "notes": "This plant packages and tests chips. The quake cut its power, but its equipment wasn't damaged. Elpida said on 28 March (day 17) that it was running at near normal levels, so it got there at some point between the restart and then. Nikkei wrote on 25 April that the plant stopped for a day and a half, which doesn't fit the company's notices, so it isn't used here. The quake of 7 April stopped the plant again, and that stop has its own record."
 }

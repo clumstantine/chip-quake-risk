@@ -1,0 +1,51 @@
+{
+  "id": "2010-03-04_ase_kaohsiung",
+  "plant": "ASE Kaohsiung",
+  "company": "ASE",
+  "country": "Taiwan",
+  "event": "2010 Jiasian earthquake",
+  "start": "2010-03-04",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "台湾南部地区昨日发生6.4级地震。",
+      "url": "https://www.eepw.com.cn/article/106566.htm",
+      "language": "zh",
+      "published": "2010-03-05"
+    },
+    {
+      "text": "日月光半导体则称，公司高雄19间工厂因地震停工，现已恢复运转。",
+      "url": "https://www.eepw.com.cn/article/106566.htm",
+      "language": "zh",
+      "published": "2010-03-05"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0.04,
+    "quotes": [
+      {
+        "text": "公司高雄19间工厂因地震停工，现已恢复运转。工厂停工时间不到1小时。",
+        "url": "https://www.eepw.com.cn/article/106566.htm",
+        "language": "zh",
+        "published": "2010-03-05"
+      },
+      {
+        "text": "ASE said it resumed work at 19 facilities after shutting them down \"for less than an hour,\"",
+        "url": "https://sst.semiconductor-digest.com/2010/03/reports_-lcd_sector/",
+        "language": "en",
+        "published": "2010-03-08"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2010-03-04"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "Assembly and test, not a wafer fab. ASE said its 19 buildings in Kaohsiung stopped for less than an hour. A trade magazine wrote four days later that ASE was still checking its packaging machines, and EE Times that ASE saw no significant impact."
+}

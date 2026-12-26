@@ -1,0 +1,59 @@
+{
+  "id": "2016-02-06_ase_kaohsiung",
+  "plant": "ASE Kaohsiung",
+  "company": "ASE",
+  "country": "Taiwan",
+  "event": "2016 Meinong earthquake",
+  "start": "2016-02-06",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "南台灣6日清晨發生規模6.4地震",
+      "url": "https://n.yam.com/Article/20160206547159",
+      "language": "zh",
+      "published": "2016-02-06"
+    },
+    {
+      "text": "目前日月光高雄工廠，經調查，無人員受傷，無機器設備受損。",
+      "url": "https://n.yam.com/Article/20160206547159",
+      "language": "zh",
+      "published": "2016-02-06"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "只有少部份精密機器遇地震會自動停機，上午8點已大多復歸完成，生產線持續運作中。",
+        "url": "https://n.yam.com/Article/20160206547159",
+        "language": "zh",
+        "published": "2016-02-06"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0,
+    "high": 0.17,
+    "quotes": [
+      {
+        "text": "只有少部份精密機器遇地震會自動停機，上午8點已大多復歸完成，生產線持續運作中。",
+        "url": "https://n.yam.com/Article/20160206547159",
+        "language": "zh",
+        "published": "2016-02-06"
+      }
+    ],
+    "about": true,
+    "measures": "tools running",
+    "reached": "2016-02-06"
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "Assembly and test, not a wafer fab. Only a few precision machines stopped themselves, and the lines kept running. ASE said those machines were mostly back by 8 in the morning. The quake hit at 3:57, so 0.17 of a day is worked out rather than read."
+}

@@ -1,0 +1,51 @@
+{
+  "id": "2021-01-09_umc_hsinchu",
+  "plant": "UMC Hsinchu",
+  "company": "UMC",
+  "country": "Taiwan",
+  "event": "2021 Hsinchu power cut",
+  "start": "2021-01-09",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "晶圓代工廠聯電力行廠區8吋廠上週六突發跳電引發停電",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/3407520",
+      "language": "zh",
+      "published": "2021-01-11"
+    },
+    {
+      "text": "聯電在官網說明，9日下午發生GIS異常停電事故，造成廠內短時間電力中斷",
+      "url": "https://www.cna.com.tw/news/afe/202101110023.aspx",
+      "language": "zh",
+      "published": "2021-01-11"
+    }
+  ],
+  "days_stopped": {
+    "low": 0.17,
+    "high": 2,
+    "quotes": [
+      {
+        "text": "聯電在官網說明，9日下午發生GIS異常停電事故，造成廠內短時間電力中斷，事件發生後，公司立即啟動緊急應變程序，已陸續回復生產中。",
+        "url": "https://www.cna.com.tw/news/afe/202101110023.aspx",
+        "language": "zh",
+        "published": "2021-01-11"
+      },
+      {
+        "text": "UMC’s Lixing fab has currently resumed operations after about four hours of power outage, and TrendForce expects the impact from this incident to be minimal.",
+        "url": "https://www.trendforce.com/news/2021/01/11/power-outage-at-umcs-lixing-fabs-results-in-large-scale-voltage-drops-in-vicinity-forecasted-to-cause-minor-impact-says-trendforce/",
+        "language": "en",
+        "published": "2021-01-11"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "Switchgear failed and cut the power at UMC's Lixing Road site, which makes chips on 8-inch wafers. The power was off for about four hours, so the stop was at least that long, and both reports that production was running again came out on 11 January (day 2). UMC wrote that it was coming back in stages, and no page found says when it was all back. TrendForce says the cut was mainly at Fabs 8A and 8B, and that Fabs 8C and 8D had only a voltage dip."
+}

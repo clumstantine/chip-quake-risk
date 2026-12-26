@@ -1,0 +1,45 @@
+{
+  "id": "2024-08-08_lapis_miyazaki",
+  "plant": "Lapis Miyazaki",
+  "company": "Rohm",
+  "country": "Japan",
+  "event": "2024 Hyuga-nada earthquake",
+  "start": "2024-08-08",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "2024年8月8日に発生した宮崎県日向灘を震源とする地震で被災した、九州に生産拠点を持つ半導体／電子部品各社の被害状況および復旧状況をまとめる。",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2408/09/news164.html",
+      "language": "ja",
+      "published": "2024-08-22"
+    },
+    {
+      "text": "ロームは2024年8月9日、グループ企業であるラピスセミコンダクタ宮崎工場（宮崎県宮崎市）において、生産設備の状況確認と安全確保のため、一時的に稼働を停止したと発表した。",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2408/09/news164.html",
+      "language": "ja",
+      "published": "2024-08-22"
+    }
+  ],
+  "days_stopped": {
+    "low": 1,
+    "high": 11,
+    "quotes": [
+      {
+        "text": "ロームは2024年8月19日、宮崎県日向灘を震源とする地震の影響に関する最終報を発表した。ラピスセミコンダクタ宮崎工場については、順次、生産装置を立ち上げ、稼働を再開している。",
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/2408/09/news164.html",
+        "language": "ja",
+        "published": "2024-08-22"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "The fab in Miyazaki city. It was stopped on 9 August and restarting by 19 August. The source gives no day for the restart, so the range is worked out from those two notices."
+}

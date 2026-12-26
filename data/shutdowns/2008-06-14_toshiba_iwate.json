@@ -1,0 +1,59 @@
+{
+  "id": "2008-06-14_toshiba_iwate",
+  "plant": "Toshiba Iwate",
+  "company": "Toshiba",
+  "country": "Japan",
+  "event": "2008 Iwate-Miyagi Nairiku earthquake",
+  "start": "2008-06-14",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "14일 오전 일본 동북부 이와테 미야기현에서 발생한 강력한 지진의 여파로 조업을 중단했던 전기·전자 제조업체들이 조업 재개에 들어갔다고 16일 일본 언론이 전했다.",
+      "url": "https://www.etnews.com/200806160133",
+      "language": "ko",
+      "published": "2008-06-17"
+    },
+    {
+      "text": "도시바의 자회사 이와테도시바일렉트로닉스는 15일 오후부터 라인을 정상가동했고",
+      "url": "https://www.etnews.com/200806160133",
+      "language": "ko",
+      "published": "2008-06-17"
+    }
+  ],
+  "days_stopped": {
+    "low": 1,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "도시바의 자회사 이와테도시바일렉트로닉스는 15일 오후부터 라인을 정상가동했고",
+        "url": "https://www.etnews.com/200806160133",
+        "language": "ko",
+        "published": "2008-06-17"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2008-06-15"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 1,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "도시바의 자회사 이와테도시바일렉트로닉스는 15일 오후부터 라인을 정상가동했고",
+        "url": "https://www.etnews.com/200806160133",
+        "language": "ko",
+        "published": "2008-06-17"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2008-06-15"
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "A Korean paper passing on Japanese news. It says the lines ran normally from the afternoon of 15 June, which is taken as both the restart and full output."
+}

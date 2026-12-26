@@ -1,0 +1,65 @@
+{
+  "id": "2011-03-11_fujitsu_fset_aizu_wakamatsu",
+  "plant": "Fujitsu FSET Aizu-Wakamatsu",
+  "company": "Fujitsu",
+  "country": "Japan",
+  "event": "2011 Tohoku earthquake",
+  "start": "2011-03-11",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "これら5工場は、3月11日の東日本大震災の影響で、電力などのライフライン供給が絶たれ一時操業を停止したが、3月28日から順次操業を開始。",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/1106/09/news062.html",
+      "language": "ja",
+      "published": "2011-06-09"
+    },
+    {
+      "text": "富士通セミコンダクターテクノロジの本社工場（福島県会津若松市、前工程を担当）",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/1106/09/news062.html",
+      "language": "ja",
+      "published": "2011-06-09"
+    }
+  ],
+  "days_stopped": {
+    "low": 17,
+    "high": 17,
+    "quotes": [
+      {
+        "text": "3月28日から一部で操業再開。",
+        "url": "https://info.archives.global.fujitsu/jp/news/2011/03/28.html",
+        "language": "ja",
+        "published": "2011-03-28"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2011-03-28"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 40,
+    "high": 90,
+    "quotes": [
+      {
+        "text": "富士通セミコンダクターの主力3工場の1つである岩手工場（岩手県胆沢郡金ケ崎町）（図1）が2011年4月18日に通常操業（100％ウエハー投入の状態）を再開したのに続き、グループ会社でロジックLSIとフラッシュメモリの半導体前工程を担当する富士通セミコンダクターテクノロジ本社工場（福島県会津若松市）も20日に通常操業を再開した。",
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/1104/20/news106.html",
+        "language": "ja",
+        "published": "2011-04-20"
+      },
+      {
+        "text": "富士通セミコンダクターは2011年6月9日、東日本大震災で被災した同社グループの東北地方にある5つの工場全てが、出荷ベースで被災前のフル生産レベルに復旧したと発表した。",
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/1106/09/news062.html",
+        "language": "ja",
+        "published": "2011-06-09"
+      }
+    ],
+    "about": false,
+    "measures": "output",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "Fujitsu Semiconductor Technology's wafer plant for logic and flash memory. Part of it restarted on 28 March, and the quake of 11 April stopped it again, which has its own record. So the days to full run through that second stop: wafers going in were back to 100% on 20 April (day 40), and the company said on 9 June (day 90) that shipments were too. The Mie plant was to make 20% to 30% of its output meanwhile."
+}

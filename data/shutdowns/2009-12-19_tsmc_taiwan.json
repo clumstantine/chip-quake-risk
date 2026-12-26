@@ -1,0 +1,71 @@
+{
+  "id": "2009-12-19_tsmc_taiwan",
+  "plant": "TSMC Taiwan",
+  "company": "TSMC",
+  "country": "Taiwan",
+  "event": "2009 Hualien earthquake",
+  "start": "2009-12-19",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "A magnitude 6.4 earthquake that struck Taiwan over the weekend resulted in the loss of more than half a day's wafer production at Taiwan Semiconductor Manufacturing Co. Ltd., the company said Monday (Dec. 21).",
+      "url": "https://www.eetimes.com/quake-costs-tsmc-half-day-of-production/",
+      "language": "en",
+      "published": "2009-12-21"
+    },
+    {
+      "text": "the 6.4 magnitude quake struck the east coast of Taiwan at 9:02 p.m. local time Saturday night.",
+      "url": "https://www.eetimes.com/quake-costs-tsmc-half-day-of-production/",
+      "language": "en",
+      "published": "2009-12-21"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 2,
+    "quotes": [
+      {
+        "text": "the earthquake caused approximately 0.59 days of wafer movement loss. Production lines have resumed normal operation",
+        "url": "https://www.eetimes.com/quake-costs-tsmc-half-day-of-production/",
+        "language": "en",
+        "published": "2009-12-21"
+      },
+      {
+        "text": "A magnitude 6.4 earthquake that struck Taiwan over the weekend resulted in the loss of more than half a day's wafer production at Taiwan Semiconductor Manufacturing Co. Ltd., the company said Monday (Dec. 21).",
+        "url": "https://www.eetimes.com/quake-costs-tsmc-half-day-of-production/",
+        "language": "en",
+        "published": "2009-12-21"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0,
+    "high": 2,
+    "quotes": [
+      {
+        "text": "the earthquake caused approximately 0.59 days of wafer movement loss. Production lines have resumed normal operation",
+        "url": "https://www.eetimes.com/quake-costs-tsmc-half-day-of-production/",
+        "language": "en",
+        "published": "2009-12-21"
+      },
+      {
+        "text": "A magnitude 6.4 earthquake that struck Taiwan over the weekend resulted in the loss of more than half a day's wafer production at Taiwan Semiconductor Manufacturing Co. Ltd., the company said Monday (Dec. 21).",
+        "url": "https://www.eetimes.com/quake-costs-tsmc-half-day-of-production/",
+        "language": "en",
+        "published": "2009-12-21"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "TSMC spoke for the whole company and didn't say which fabs stopped or for how long. Two days is when it told the stock exchange that its lines were back to normal, so the real time may be shorter. It lost 0.59 days of wafer movement, which is lost output and not a recovery time."
+}

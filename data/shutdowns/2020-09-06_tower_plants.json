@@ -1,0 +1,80 @@
+{
+  "id": "2020-09-06_tower_plants",
+  "plant": "Tower plants",
+  "company": "Tower Semiconductor",
+  "country": "Several countries",
+  "event": "2020 Tower ransomware",
+  "start": "2020-09-06",
+  "start_precision": "day",
+  "cause": "malware",
+  "evidence": [
+    {
+      "text": "the Company halted certain of its servers and proactively held operations in some of its manufacturing facilities",
+      "url": "https://towersemi.com/2020/09/06/09062020/",
+      "language": "en",
+      "published": "2020-09-06"
+    },
+    {
+      "text": "Tower said it took immediate action after a security incident in September and shut down all of its Israeli and US IT systems.",
+      "url": "https://www.eenewseurope.com/en/cyberattack-cost-foundry-days-of-wafer-starts/",
+      "language": "en",
+      "published": "2020-11-13"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 4,
+    "quotes": [
+      {
+        "text": "today announced that all of its manufacturing sites are operational, targeting full capability within the next few days, an effective recovery from the cyber event announced on September 6, 2020.",
+        "url": "https://towersemi.com/2020/09/10/09102020/",
+        "language": "en",
+        "published": "2020-09-10"
+      },
+      {
+        "text": "These meant an immediate cessation of activities but in less than a week all facilities were operational again.",
+        "url": "https://www.eenewseurope.com/en/cyberattack-cost-foundry-days-of-wafer-starts/",
+        "language": "en",
+        "published": "2020-11-13"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 14,
+    "high": null,
+    "quotes": [
+      {
+        "text": "The impact of the event was between 8 and 12 days of missed wafer starts and multiple weeks of full fab activity levels, the company said.",
+        "url": "https://www.eenewseurope.com/en/cyberattack-cost-foundry-days-of-wafer-starts/",
+        "language": "en",
+        "published": "2020-11-13"
+      }
+    ],
+    "about": true,
+    "measures": "output",
+    "reached": null
+  },
+  "forecasts": [
+    {
+      "low": 4,
+      "high": 11,
+      "quotes": [
+        {
+          "text": "today announced that all of its manufacturing sites are operational, targeting full capability within the next few days, an effective recovery from the cyber event announced on September 6, 2020.",
+          "url": "https://towersemi.com/2020/09/10/09102020/",
+          "language": "en",
+          "published": "2020-09-10"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Tower held operations at some of its plants and shut down all its Israeli and US IT systems, but these pages don't name the plants that stopped. The start is the day Tower announced it, so the plants may have stopped a little earlier. All of them were running again by 10 September (day 4), and no page says when the first one was. The forecast reads \"within the next few days\", said on 10 September, as up to a week. Tower said it lost 8 to 12 days of wafer starts and multiple weeks of full activity, which is read here as at least two weeks until full output."
+}

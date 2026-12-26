@@ -1,0 +1,45 @@
+{
+  "id": "2000-11-02_umc_hsinchu",
+  "plant": "UMC Hsinchu",
+  "company": "UMC",
+  "country": "Taiwan",
+  "event": "2 November 2000 Hsinchu power cut",
+  "start": "2000-11-02",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "United Microelectronics shut some of its wafer-fabrication equipment.",
+      "url": "https://www.theregister.co.uk/2000/11/02/chip_plants_shut_in_taiwan/",
+      "language": "en",
+      "published": "2000-11-02"
+    },
+    {
+      "text": "Other semiconductor companies also shut their fabs after the 2.40am blow up at a distribution station run by the state owned Taiwan Power co.",
+      "url": "https://www.theregister.co.uk/2000/11/02/chip_plants_shut_in_taiwan/",
+      "language": "en",
+      "published": "2000-11-02"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "United Microelectronics shut some of its wafer-fabrication equipment.",
+        "url": "https://www.theregister.co.uk/2000/11/02/chip_plants_shut_in_taiwan/",
+        "language": "en",
+        "published": "2000-11-02"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "The same substation explosion. The article says only that UMC shut some of its machines, so no whole line is known to have stopped. It doesn't say how long they were off."
+}

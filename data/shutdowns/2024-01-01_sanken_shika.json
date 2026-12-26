@@ -1,0 +1,84 @@
+{
+  "id": "2024-01-01_sanken_shika",
+  "plant": "Sanken Shika",
+  "company": "Sanken Electric",
+  "country": "Japan",
+  "event": "2024 Noto earthquake",
+  "start": "2024-01-01",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "震源に近い石川サンケンの堀松工場と志賀工場（いずれも石川県志賀町）、能登工場（石川県能登町）では、現在も生産再開に向けた復旧活動を継続している。",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2401/12/news181.html",
+      "language": "ja",
+      "published": "2024-01-12"
+    },
+    {
+      "text": "石川サンケン株式会社（以下「石川サンケン」）の各工場は、2024 年１月１日に発生した令 和６年能登半島地震において被災し",
+      "url": "https://www2.jpx.co.jp/disc/67070/140120241017599460.pdf",
+      "language": "ja",
+      "published": "2024-10-18"
+    },
+    {
+      "text": "年末年始休暇中の発災だった為、1 月 5 日か らは出勤日となるカレンダーだったが、被害の 大きさから、経営陣は 1 月 12 日まで休業とす ることを決断。",
+      "url": "https://www.meti.go.jp/meti_lib/report/2024FY/000306.pdf",
+      "language": "ja",
+      "published": "2025-03-01"
+    },
+    {
+      "text": "全面的な生産再開 堀松/能登：3月中旬、 志賀：3月下旬",
+      "url": "https://www2.jpx.co.jp/disc/67070/140120240513592490.pdf",
+      "language": "ja",
+      "published": "2024-05-13"
+    },
+    {
+      "text": "残る志賀工場は震災後に停電が続いたため復旧が遅れていたが、1月22日、電力が復旧したことを発表。",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2402/05/news156.html",
+      "language": "ja",
+      "published": "2024-02-05"
+    }
+  ],
+  "days_stopped": {
+    "low": 45,
+    "high": 45,
+    "quotes": [
+      {
+        "text": "Shika plant has partially resumed production as of today.",
+        "url": "https://www.sanken-ele.co.jp/corp/en/news/contents/20240215newsen.pdf",
+        "language": "en",
+        "published": "2024-02-15"
+      },
+      {
+        "text": "2月15日に一部生産を再開していた志賀工場では、3月下旬にも全面的に生産が再開される（堀松工場での代替生産を含む）予定だ。",
+        "url": "https://eetimes.itmedia.co.jp/ee/spv/2402/26/news104.html",
+        "language": "ja",
+        "published": "2024-02-26"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2024-02-15"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 41,
+      "high": 50,
+      "quotes": [
+        {
+          "text": "一部の生産工程 について２月中旬の生産再開を目指してまいります。",
+          "url": "https://www.sanken-ele.co.jp/corp/news/contents/20240205newsjp.pdf",
+          "language": "ja",
+          "published": "2024-02-05"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "This plant packages and tests power chips. It was closed for the New Year holiday when the quake struck and was due to reopen on 5 January, so the quake itself cost four days fewer than the count from 1 January. It lost power until 22 January. Only some steps restarted on 15 February. In May 2024 Sanken said production had resumed in full in late March, 80 to 90 days after the quake, but that counts work moved to its Horimatsu plant and doesn't say output was back to its old level, so days_to_full isn't filled in. In October 2024 Sanken decided to close the plant for good by the end of April 2026, because of the quake damage."
+}

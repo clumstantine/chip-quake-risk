@@ -1,0 +1,83 @@
+{
+  "id": "2011-03-11_renesas_tsuruoka",
+  "plant": "Renesas Tsuruoka",
+  "company": "Renesas",
+  "country": "Japan",
+  "event": "2011 Tohoku earthquake",
+  "start": "2011-03-11",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "the impact of the earthquake in northern Japan on March 11",
+      "url": "https://www.renesas.com/en/about/newsroom/regarding-impact-march-11-earthquake-renesas-electronics-operations-and-its-response-blackouts",
+      "language": "en",
+      "published": "2011-03-14"
+    },
+    {
+      "text": "The Group has confirmed that seven out of 22 of its factories in Japan have temporarily shut down production.",
+      "url": "https://www.renesas.com/en/about/newsroom/regarding-impact-march-11-earthquake-renesas-electronics-operations-and-its-response-blackouts",
+      "language": "en",
+      "published": "2011-03-14"
+    },
+    {
+      "text": "Renesas Yamagata Semiconductor Co., Ltd., Tsuruoka Factory (Front-end line)",
+      "url": "https://www.renesas.com/en/about/newsroom/regarding-impact-march-11-earthquake-renesas-electronics-operations-and-its-response-blackouts",
+      "language": "en",
+      "published": "2011-03-14"
+    }
+  ],
+  "days_stopped": {
+    "low": 9,
+    "high": 11,
+    "quotes": [
+      {
+        "text": "Restarted part of its manufacturing from March 22 with limited production capacity",
+        "url": "https://www.renesas.com/en/about/newsroom/update-5-regarding-impact-earthquake-renesas-electronics-operations-and-its-response-blackouts-march",
+        "language": "en",
+        "published": "2011-03-22"
+      },
+      {
+        "text": "ルネサス北日本セミコンダクタ 津軽工場（青森県五所川原市）と、ルネサス山形セミコンダクタ 鶴岡工場（山形県鶴岡市）でも、生産能力の一部を使った生産をそれぞれ3月20日に再開した。",
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/1103/23/news098.html",
+        "language": "ja",
+        "published": "2011-03-23"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2011-03-22"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 26,
+    "high": 68,
+    "quotes": [
+      {
+        "text": "Full operation started on April 6. (April 7)",
+        "url": "https://www.semiconportal.com/en/quake/",
+        "language": "en",
+        "published": "2011-04-26"
+      },
+      {
+        "text": "2011年5月18日に2011会計年度の決算を発表し、同日に東京都内で開催した報道機関向けの決算説明会で、同社代表取締役社長の赤尾泰氏が説明した。",
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/1105/19/news015.html",
+        "language": "ja",
+        "published": "2011-05-19"
+      },
+      {
+        "text": "ただし現在は、那珂工場を除く全ての拠点で生産を再開し、震災前の供給レベルに復旧している。",
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/1105/19/news015.html",
+        "language": "ja",
+        "published": "2011-05-19"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "A wafer plant in Yamagata. The quake didn't damage it, but it broke off its restart in mid-March because of the rolling blackouts, and then ran at about 20% of capacity for lack of power. The company dates the restart to 22 March and EE Times Japan to 20 March, so the range covers both. Semiconductor Portal says full operation started on 6 April (day 26). The company's own notice of that day says only that it was running as far as the power supply allowed, and its president said on 18 May that every site but Naka was back at its supply level from before the quake. The range covers all of these. Two more stops in April have their own records."
+}

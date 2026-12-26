@@ -1,0 +1,45 @@
+{
+  "id": "1999-09-21_spil_taiwan",
+  "plant": "SPIL Taiwan",
+  "company": "SPIL",
+  "country": "Taiwan",
+  "event": "1999 Chi-Chi earthquake",
+  "start": "1999-09-21",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "For instance, our operations were interrupted for approximately ten days in September 1999 because of an earthquake.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1111759/000114554903000771/u98562e20vf.htm",
+      "language": "en",
+      "published": "2003-06-27"
+    },
+    {
+      "text": "We provide packaging services through our three facilities in Taichung, Taiwan.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1111759/000114554903000771/u98562e20vf.htm",
+      "language": "en",
+      "published": "2003-06-27"
+    }
+  ],
+  "days_stopped": {
+    "low": 10,
+    "high": 10,
+    "quotes": [
+      {
+        "text": "For instance, our operations were interrupted for approximately ten days in September 1999 because of an earthquake.",
+        "url": "https://www.sec.gov/Archives/edgar/data/1111759/000114554903000771/u98562e20vf.htm",
+        "language": "en",
+        "published": "2003-06-27"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "A chip packaging and test company (Siliconware), not a wafer fab. The filing speaks of all its operations together, and it's from 2003. Its packaging plants are in Taichung, much closer to the quake than Hsinchu, and it also tests chips in Hsinchu. \"Interrupted\" is read as stopped. It could also mean the time until operations were normal."
+}

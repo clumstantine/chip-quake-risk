@@ -1,0 +1,65 @@
+{
+  "id": "2006-12-26_umc_tainan",
+  "plant": "UMC Tainan",
+  "company": "UMC",
+  "country": "Taiwan",
+  "event": "2006 Pingtung earthquake",
+  "start": "2006-12-26",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "週二晚間連續兩波地震及餘震，位於南科的台積電及聯電、奇美電等晶圓及光電廠商緊急疏散員工，機器也瞬時跳機，兩波地震過後，人員陸續復位，並無任何災情傳出",
+      "url": "https://www.epochtimes.com/b5/6/12/26/n1570268.htm",
+      "language": "zh",
+      "published": "2006-12-27"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0.3,
+    "quotes": [
+      {
+        "text": "聯電說沒停電，當機是正常程序，一下下就回復正常",
+        "url": "https://www.epochtimes.com/b5/6/12/26/n1570268.htm",
+        "language": "zh",
+        "published": "2006-12-27"
+      },
+      {
+        "text": "2006-12-27 12:31 AM",
+        "url": "https://www.epochtimes.com/b5/6/12/26/n1570268.htm",
+        "language": "zh",
+        "published": "2006-12-27"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0,
+    "high": 0.3,
+    "quotes": [
+      {
+        "text": "聯電說沒停電，當機是正常程序，一下下就回復正常",
+        "url": "https://www.epochtimes.com/b5/6/12/26/n1570268.htm",
+        "language": "zh",
+        "published": "2006-12-27"
+      },
+      {
+        "text": "2006-12-27 12:31 AM",
+        "url": "https://www.epochtimes.com/b5/6/12/26/n1570268.htm",
+        "language": "zh",
+        "published": "2006-12-27"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "The machines tripped, the staff left, and the power stayed on. UMC said things were back to normal \"in a moment\", without a number. The high end is worked out: the page was last updated at 12.31 am, about six hours after the evening began."
+}

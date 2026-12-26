@@ -1,0 +1,46 @@
+{
+  "id": "2025-01-21_tsmc_fab_18",
+  "plant": "TSMC Fab 18",
+  "company": "TSMC",
+  "country": "Taiwan",
+  "event": "2025 Chiayi earthquake",
+  "part_of": "2025-01-21_tsmc_tainan",
+  "start": "2025-01-21",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "After the 6.4 earthquake on January 21, Taiwanese foundry giant TSMC reportedly managed to restore operations and largely resume normal production by January 23, according to the Commercial Times.",
+      "url": "https://www.trendforce.com/news/2025/01/24/news-tsmc-reportedly-expects-fab-18-recovery-by-jan-23-fab-14-timeline-uncertain-after-6-4-magnitude-earthquake/",
+      "language": "en",
+      "published": "2025-01-24"
+    },
+    {
+      "text": "However, the earthquake might still cause an estimated 30-40% impact on equipment, with over 25,000 to 30,000 wafers reportedly damaged.",
+      "url": "https://www.trendforce.com/news/2025/01/24/news-tsmc-reportedly-expects-fab-18-recovery-by-jan-23-fab-14-timeline-uncertain-after-6-4-magnitude-earthquake/",
+      "language": "en",
+      "published": "2025-01-24"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0,
+    "high": 2,
+    "quotes": [
+      {
+        "text": "while TSMC’s Fab 18, specializing in advanced 3nm and 5nm nodes, was fully operational by January 23, the recovery timeline for Fab 14, which focuses on legacy nodes, remains uncertain.",
+        "url": "https://www.trendforce.com/news/2025/01/24/news-tsmc-reportedly-expects-fab-18-recovery-by-jan-23-fab-14-timeline-uncertain-after-6-4-magnitude-earthquake/",
+        "language": "en",
+        "published": "2025-01-24"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2025-01-23"
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "The plant in Tainan that makes 5 and 3 nm chips. It's also part of the record for TSMC Tainan, so don't count both. The date is Liberty Times's, from suppliers, as retold by TrendForce, whose headline says TSMC expected it and whose text says it happened. The science park also said TSMC was largely back on the 23rd."
+}

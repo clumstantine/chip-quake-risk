@@ -1,0 +1,60 @@
+{
+  "id": "2024-04-03_umc_hsinchu",
+  "plant": "UMC Hsinchu",
+  "company": "UMC",
+  "country": "Taiwan",
+  "event": "2024 Hualien earthquake",
+  "start": "2024-04-03",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "Automatic safety measures at the company's fabs in Hsinchu and Fab 12A in Tainan were triggered and some wafers in the production line were affected.",
+      "url": "https://www.umc.com/en/News/press_release/Content/corporate/20240403",
+      "language": "en",
+      "published": "2024-04-03"
+    },
+    {
+      "text": "晶圓代工廠聯電表示，竹科、南科廠人員依作業標準進行疏散，人員均安、廠務設施正常，機台部分停機、工程人員正努力盤點與復機中。",
+      "url": "https://www.cna.com.tw/news/afe/202404030377.aspx",
+      "language": "zh",
+      "published": "2024-04-03"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "機台部分停機、工程人員正努力盤點與復機中",
+        "url": "https://www.cna.com.tw/news/afe/202404030377.aspx",
+        "language": "zh",
+        "published": "2024-04-03"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 2,
+      "high": 7,
+      "quotes": [
+        {
+          "text": "UMC is actively reallocating manpower to reposition machinery in 8-inch Fab, cleaning damaged wafers, and replacing quartz tubes, expecting a recovery time of two to three days, or even a week.",
+          "url": "https://www.trendforce.com/news/2024/04/05/news-after-taiwans-strong-earthquake-latest-recovery-progress-of-major-foundries/",
+          "language": "en",
+          "published": "2024-04-05"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "press"
+    }
+  ],
+  "checks": [],
+  "notes": "UMC's plants in Hsinchu together, mostly 200 mm. The company said some of the machines stopped, so the days stopped are 0. The science park spoke of some lines. UMC gave no date for full output, and its spokesperson said Hsinchu was hit harder than Tainan. The forecast is for the 200 mm plant, from unnamed market sources, and is counted from the day of the quake."
+}

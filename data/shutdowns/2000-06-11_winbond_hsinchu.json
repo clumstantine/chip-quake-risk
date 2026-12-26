@@ -1,0 +1,45 @@
+{
+  "id": "2000-06-11_winbond_hsinchu",
+  "plant": "Winbond Hsinchu",
+  "company": "Winbond",
+  "country": "Taiwan",
+  "event": "2000 Nantou earthquake",
+  "start": "2000-06-11",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "Subsequent to an earthquake of 6.7 magnitude that struck Taiwan at 2:23 a.m. on June 11 2000, Winbond Electronics Corporation today issued the following report on the status of Company facilities.",
+      "url": "https://www.winbond.com/hq/about-winbond/news-and-events/news/news00007.html",
+      "language": "en",
+      "published": "2000-06-11"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0.82,
+    "quotes": [
+      {
+        "text": "After 20 hours of thorough facilities inspection and exhaustive safety reviews, the Company reported the following information, as of 10:00 p.m., on June 11:",
+        "url": "https://www.winbond.com/hq/about-winbond/news-and-events/news/news00007.html",
+        "language": "en",
+        "published": "2000-06-11"
+      },
+      {
+        "text": "Production operation in all production sites has resumed.",
+        "url": "https://www.winbond.com/hq/about-winbond/news-and-events/news/news00007.html",
+        "language": "en",
+        "published": "2000-06-11"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2000-06-11"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "Winbond's Fabs 1, 2, 4 and 5. It reported at 10 pm that production had resumed everywhere, 19.6 hours (0.82 days) after the quake, without saying when. It doesn't claim full output: about 12% of the quartz tubes at Fabs 4 and 5 had broken and were to be replaced within a few days. About 2% of the wafers in process were scrapped."
+}

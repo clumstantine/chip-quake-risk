@@ -1,0 +1,45 @@
+{
+  "id": "2013-06-02_rexchip_taichung",
+  "plant": "Rexchip Taichung",
+  "company": "Rexchip",
+  "country": "Taiwan",
+  "event": "2 June 2013 Nantou earthquake",
+  "start": "2013-06-02",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "昨日下午13時43分發生芮氏規模6.3級地震，震央在南投縣政府東方32公里",
+      "url": "https://www.ctee.com.tw/news/20130603700145-439901",
+      "language": "zh",
+      "published": "2013-06-03"
+    },
+    {
+      "text": "因此在兩地設廠的台積電、聯電、友達、群創、瑞晶、華邦電等業者均受波及，而竹科同樣受到地震影響，晶圓雙雄及面板雙虎在竹科廠房也受影響。不過，業者均表示，生產線只有部份機台當機或少量破片，影響十分有限",
+      "url": "https://www.ctee.com.tw/news/20130603700145-439901",
+      "language": "zh",
+      "published": "2013-06-03"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "因此在兩地設廠的台積電、聯電、友達、群創、瑞晶、華邦電等業者均受波及，而竹科同樣受到地震影響，晶圓雙雄及面板雙虎在竹科廠房也受影響。不過，業者均表示，生產線只有部份機台當機或少量破片，影響十分有限",
+        "url": "https://www.ctee.com.tw/news/20130603700145-439901",
+        "language": "zh",
+        "published": "2013-06-03"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "The sentence is about six firms at once: some machines went down or a few wafers broke, with very limited effect. The article doesn't say when they were back."
+}

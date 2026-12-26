@@ -38,7 +38,27 @@
   },
   "days_to_50": "Not stated",
   "days_to_90": "Not stated",
-  "days_to_full": "Not stated",
+  "days_to_full": {
+    "low": 2,
+    "high": 3,
+    "quotes": [
+      {
+        "text": "台積電表示，晶圓6廠與晶圓14B廠如預期於地震後2至3天順利恢復正常運作",
+        "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8D%97%E7%A7%91%E5%BB%A013%E6%97%A5%E5%B0%87%E5%85%A8%E9%9D%A2%E5%BE%A9%E5%B7%A5-110523036.html",
+        "language": "zh",
+        "published": "2016-02-12"
+      },
+      {
+        "text": "現在台南的6廠跟14B已經完全回復正常",
+        "url": "https://ntdtv.com.tw/b5/20160212/video/165761.html",
+        "language": "zh",
+        "published": "2016-02-12"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
   "forecasts": [
     {
       "low": 2,
@@ -56,5 +76,5 @@
     }
   ],
   "checks": [],
-  "notes": "The fab with TSMC's most advanced chips at the time. The company called its delivery delay negligible."
+  "notes": "The fab with TSMC's most advanced chips at the time. TSMC said on 12 February that it had been back to normal 2 to 3 days after the quake, which is also when one newspaper says it restarted. Another newspaper said it wasn't affected at all. The company called its delivery delay negligible."
 }

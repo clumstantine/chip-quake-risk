@@ -1,0 +1,114 @@
+{
+  "id": "2024-01-01_kaga_toshiba",
+  "plant": "Kaga Toshiba",
+  "company": "Toshiba",
+  "country": "Japan",
+  "event": "2024 Noto earthquake",
+  "start": "2024-01-01",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "石川県南西部に東芝傘下の加賀東芝エレクトロニクス(石川県能美市)がある。同工場は元旦も操業していたが、地震直後ただちに工場の稼働を停止した。",
+      "url": "https://news.mynavi.jp/techplus/article/20240105-2857562",
+      "language": "ja",
+      "published": "2024-01-05"
+    },
+    {
+      "text": "The Noto Peninsula Earthquake occurred on January 1, 2024, just two years after the Hyuganada Earthquake.",
+      "url": "https://toshiba.semicon-storage.com/content/dam/toshiba-ss-v3/master/en/company/technical-review/pdf/bcp_en_2025.pdf",
+      "language": "en",
+      "published": "2025-01-01"
+    }
+  ],
+  "days_stopped": {
+    "low": 8,
+    "high": 8,
+    "quotes": [
+      {
+        "text": "被害の小さかった一部生産工程については、2024年1月9日に操業再開したという。",
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/2401/09/news156.html",
+        "language": "ja",
+        "published": "2024-01-09"
+      },
+      {
+        "text": "we have resumed partial operation of some production processes that suffered little damage.",
+        "url": "https://toshiba.semicon-storage.com/ap-en/company/news/news-topics/2024/01/corporate-20240109-1.html",
+        "language": "en",
+        "published": "2024-01-09"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2024-01-09"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 35,
+    "high": 35,
+    "quotes": [
+      {
+        "text": "it took 35 days to recover pre-disaster operating rates.",
+        "url": "https://toshiba.semicon-storage.com/content/dam/toshiba-ss-v3/master/en/company/technical-review/pdf/bcp_en_2025.pdf",
+        "language": "en",
+        "published": "2025-01-01"
+      },
+      {
+        "text": "we have successfully restored production capacity to a level close to that those before the disaster, in both main and other lines, by early February.",
+        "url": "https://toshiba.semicon-storage.com/eu/company/news/2024/01/corporate-20240126-1.html",
+        "language": "en",
+        "published": "2024-03-04"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "forecasts": [
+    {
+      "low": 31,
+      "high": 40,
+      "quotes": [
+        {
+          "text": "We aim to restore production capacity to near the pre-disaster level by early February",
+          "url": "https://toshiba.semicon-storage.com/ap-en/company/news/news-topics/2024/01/corporate-20240112-1.html",
+          "language": "en",
+          "published": "2024-01-12"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    },
+    {
+      "low": 41,
+      "high": 50,
+      "quotes": [
+        {
+          "text": "We continue to aim to restore production capacity on the main lines to near the pre-disaster level by early February. For the other lines, we are aiming for the middle of February",
+          "url": "https://toshiba.semicon-storage.com/eu/company/news/2024/01/corporate-20240119-1.html",
+          "language": "en",
+          "published": "2024-01-19"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    },
+    {
+      "low": 31,
+      "high": 40,
+      "quotes": [
+        {
+          "text": "we aim to restore production capacity to a level close to that before the disaster by early February, not the middle of February as originally planned.",
+          "url": "https://toshiba.semicon-storage.com/eu/company/news/2024/01/corporate-20240126-1.html",
+          "language": "en",
+          "published": "2024-01-26"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "A power chip plant that was running on New Year's Day. Only some lightly damaged steps restarted on 9 January. Repairing the exhaust ducts took 21 days, and most machines had to wait for it. The 35 days are from a paper Toshiba wrote in 2025. Its notice at the time said \"close to\" the earlier capacity by early February. The plant had no power or water cut."
+}

@@ -1,0 +1,65 @@
+{
+  "id": "2023-06-01_umc_tainan",
+  "plant": "UMC Tainan",
+  "company": "UMC",
+  "country": "Taiwan",
+  "event": "2023 Tainan power cut",
+  "start": "2023-06-01",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "The bureau said it was informed by the state-owned utility firm that a 161 kilovolt gas-insulated switchgear failed at its Fonghua Substation in Tainan, causing a sudden drop in voltage at about 2:59pm on Thursday.",
+      "url": "https://taipeitimes.com/News/biz/archives/2023/06/03/2003800882",
+      "language": "en",
+      "published": "2023-06-03"
+    },
+    {
+      "text": "The drop in voltage resulted in some silicon wafers being ruined while some production equipment had to be rebooted, UMC said by telephone.",
+      "url": "https://taipeitimes.com/News/biz/archives/2023/06/03/2003800882",
+      "language": "en",
+      "published": "2023-06-03"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "The drop in voltage resulted in some silicon wafers being ruined while some production equipment had to be rebooted, UMC said by telephone.",
+        "url": "https://taipeitimes.com/News/biz/archives/2023/06/03/2003800882",
+        "language": "en",
+        "published": "2023-06-03"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0,
+    "high": 2,
+    "quotes": [
+      {
+        "text": "Production has fully resumed, but damage caused by the incident has yet to be determined",
+        "url": "https://taipeitimes.com/News/biz/archives/2023/06/03/2003800882",
+        "language": "en",
+        "published": "2023-06-03"
+      },
+      {
+        "text": "The bureau said it was informed by the state-owned utility firm that a 161 kilovolt gas-insulated switchgear failed at its Fonghua Substation in Tainan, causing a sudden drop in voltage at about 2:59pm on Thursday.",
+        "url": "https://taipeitimes.com/News/biz/archives/2023/06/03/2003800882",
+        "language": "en",
+        "published": "2023-06-03"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "Switchgear failed at a Taipower substation and the voltage dipped for a moment on Thursday 1 June. Some machines had to be restarted and some wafers were ruined. The paper of 3 June (day 2) says production had fully resumed, without saying when, so 2 days is the most it can be."
+}

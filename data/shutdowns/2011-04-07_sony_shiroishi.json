@@ -1,0 +1,45 @@
+{
+  "id": "2011-04-07_sony_shiroishi",
+  "plant": "Sony Shiroishi",
+  "company": "Sony",
+  "country": "Japan",
+  "event": "7 April 2011 Miyagi earthquake",
+  "start": "2011-04-07",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "following a powerful 7.1-magnitude earthquake that struck 205 miles north-northeast of Tokyo late Thursday (April 7) local time.",
+      "url": "https://www.eetimes.com/several-japan-fabs-halted-by-aftershock/",
+      "language": "en",
+      "published": "2011-04-08"
+    },
+    {
+      "text": "manufacturing was briefly halted at the Sony Shiroishi Semiconductor Inc. laser diode manufacturing facility in Miyagi prefecture",
+      "url": "https://www.eetimes.com/several-japan-fabs-halted-by-aftershock/",
+      "language": "en",
+      "published": "2011-04-08"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 2,
+    "quotes": [
+      {
+        "text": "which had just partially restarted operations Wednesday for the first time since the March 11 quake, but that production there had resumed following inspections.",
+        "url": "https://www.eetimes.com/several-japan-fabs-halted-by-aftershock/",
+        "language": "en",
+        "published": "2011-04-08"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "It makes laser diodes. The quake came late in the evening of 7 April, one day after part of the plant had restarted. It stopped for inspections and was running again in a US report dated 8 April, which runs into the 9th in Japan, so the stop lasted two days at most. EE Times took this from Reuters."
+}

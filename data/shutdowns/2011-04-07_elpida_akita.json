@@ -1,0 +1,51 @@
+{
+  "id": "2011-04-07_elpida_akita",
+  "plant": "Elpida Akita",
+  "company": "Elpida",
+  "country": "Japan",
+  "event": "7 April 2011 Miyagi earthquake",
+  "start": "2011-04-07",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "エルピーダメモリ株式会社は8日、7日夜に発生した東北地方を中心とした地震の影響で、秋田エルピーダの操業を一時停止していることを発表した。",
+      "url": "https://pc.watch.impress.co.jp/docs/news/438357.html",
+      "language": "ja",
+      "published": "2011-04-08"
+    },
+    {
+      "text": "Akita Elpida had not been in operation due to a power outage caused by the earthquake, according to the Japanese DRAM house.",
+      "url": "https://www.eetimes.com/elpida-plant-resumes-operation/",
+      "language": "en",
+      "published": "2011-04-08"
+    }
+  ],
+  "days_stopped": {
+    "low": 1,
+    "high": 2,
+    "quotes": [
+      {
+        "text": "8日内に電力復旧、操業再開",
+        "url": "https://pc.watch.impress.co.jp/docs/news/438357.html",
+        "language": "ja",
+        "published": "2011-04-08"
+      },
+      {
+        "text": "is resuming operations following the restoration of the electrical power supply.",
+        "url": "https://www.eetimes.com/elpida-plant-resumes-operation/",
+        "language": "en",
+        "published": "2011-04-08"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "This plant packages and tests chips. The quake came late on 7 April and cut its power, but didn't damage its equipment. Power came back during 8 April and the plant then started up step by step, so the range allows for a restart on the 8th or the 9th."
+}

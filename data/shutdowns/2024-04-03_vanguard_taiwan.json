@@ -1,0 +1,79 @@
+{
+  "id": "2024-04-03_vanguard_taiwan",
+  "plant": "Vanguard Taiwan",
+  "company": "Vanguard",
+  "country": "Taiwan",
+  "event": "2024 Hualien earthquake",
+  "start": "2024-04-03",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "晶圓代工廠世界先進(5347)今日召開線上法說，表示0403花蓮強震估影響第二季毛利率約1.5個百分點",
+      "url": "https://wantrich.chinatimes.com/news/20240430900484-420101",
+      "language": "zh",
+      "published": "2024-04-30"
+    },
+    {
+      "text": "Vanguard operates three eight-inch plants in Hsinchu and one in Taoyuan, all of which have resumed operations after brief shutdowns for inspection and staff evacuations.",
+      "url": "https://www.trendforce.com/presscenter/news/20240404-12108.html",
+      "language": "en",
+      "published": "2024-04-04"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "Vanguard operates three eight-inch plants in Hsinchu and one in Taoyuan, all of which have resumed operations after brief shutdowns for inspection and staff evacuations.",
+        "url": "https://www.trendforce.com/presscenter/news/20240404-12108.html",
+        "language": "en",
+        "published": "2024-04-04"
+      },
+      {
+        "text": "晶圓代工廠世界先進(5347)今日召開線上法說，表示0403花蓮強震估影響第二季毛利率約1.5個百分點",
+        "url": "https://wantrich.chinatimes.com/news/20240430900484-420101",
+        "language": "zh",
+        "published": "2024-04-30"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": {
+    "low": 0,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "世界先進總經理尉濟時表示，各晶圓廠逾8成生產在震後1天內便恢復正常",
+        "url": "https://wantrich.chinatimes.com/news/20240430900484-420101",
+        "language": "zh",
+        "published": "2024-04-30"
+      }
+    ],
+    "about": false,
+    "measures": "output",
+    "reached": null
+  },
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 7,
+    "high": 7,
+    "quotes": [
+      {
+        "text": "多數廠區在4天後恢復正常，僅晶圓二廠受損較大，於1周後恢復生產。",
+        "url": "https://wantrich.chinatimes.com/news/20240430900484-420101",
+        "language": "zh",
+        "published": "2024-04-30"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "All of Vanguard's plants in Taiwan together. Its president said over 80% of output at each was back within a day, most plants were back to normal after 4 days, and Fab 2, the worst hit, resumed production after a week. Full counts the last one. TrendForce wrote on 4 April that all four plants had resumed after brief shutdowns. On 4 April the company had put the share of machines back at about 80% by noon that day."
+}

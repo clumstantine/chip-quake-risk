@@ -1,0 +1,51 @@
+{
+  "id": "2025-12-08_rapidus_chitose",
+  "plant": "Rapidus Chitose",
+  "company": "Rapidus",
+  "country": "Japan",
+  "event": "2025 Aomori earthquake",
+  "start": "2025-12-08",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "8日夜に青森県東方沖で発生した地震を受け",
+      "url": "https://www.sankei.com/article/20251209-BAAADELMEJI4RJHJ65BB2K7ZXE/",
+      "language": "ja",
+      "published": "2025-12-09"
+    },
+    {
+      "text": "次世代半導体の国産化を目指すラピダスは、震度5弱を観測した北海道千歳市の新工場で稼働する試作ラインについて「人的にも機器にも被害はなかった」と説明。",
+      "url": "https://www.sankei.com/article/20251209-BAAADELMEJI4RJHJ65BB2K7ZXE/",
+      "language": "ja",
+      "published": "2025-12-09"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "2025/12/9 20:40",
+        "url": "https://www.sankei.com/article/20251209-BAAADELMEJI4RJHJ65BB2K7ZXE/",
+        "language": "ja",
+        "published": "2025-12-09"
+      },
+      {
+        "text": "24時間態勢のラインは自動停止したものの、安全点検を経てすぐに復旧したという。",
+        "url": "https://www.sankei.com/article/20251209-BAAADELMEJI4RJHJ65BB2K7ZXE/",
+        "language": "ja",
+        "published": "2025-12-09"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "A pilot line that makes trial chips around the clock, not yet for sale. It shut itself down and was soon running again after a safety check. The quake struck late on 8 December and the article came out at 20:40 the next day, so it took about a day at most."
+}

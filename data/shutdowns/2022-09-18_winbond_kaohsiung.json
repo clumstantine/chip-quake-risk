@@ -1,0 +1,45 @@
+{
+  "id": "2022-09-18_winbond_kaohsiung",
+  "plant": "Winbond Kaohsiung",
+  "company": "Winbond",
+  "country": "Taiwan",
+  "event": "2022 Taitung earthquake",
+  "start": "2022-09-18",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "華邦電：地震啟動自我保護機制 部分機台重開機 2022/9/19 15:24",
+      "url": "https://www.cna.com.tw/news/afe/202209190174.aspx",
+      "language": "zh",
+      "published": "2022-09-19"
+    },
+    {
+      "text": "中科廠及高雄廠部分機台因地震啟動自我保護機制重開機，對於生產並無重大影響。",
+      "url": "https://www.cna.com.tw/news/afe/202209190174.aspx",
+      "language": "zh",
+      "published": "2022-09-19"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "中科廠及高雄廠部分機台因地震啟動自我保護機制重開機，對於生產並無重大影響。",
+        "url": "https://www.cna.com.tw/news/afe/202209190174.aspx",
+        "language": "zh",
+        "published": "2022-09-19"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "Several quakes struck in a row, and the largest was on 18 September. Some machines shut themselves down and were started again, with no major effect on production."
+}

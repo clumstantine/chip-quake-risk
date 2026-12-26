@@ -1,0 +1,86 @@
+{
+  "id": "2022-03-16_renesas_takasaki",
+  "plant": "Renesas Takasaki",
+  "company": "Renesas",
+  "country": "Japan",
+  "event": "2022 Fukushima earthquake",
+  "start": "2022-03-16",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "A seismic intensity 6 upper earthquake struck the coast of Fukushima Prefecture and the surrounding areas on March 16 at 11:36 p.m. JST.",
+      "url": "https://www.renesas.com/eu/en/about/press-room/impact-march-16-earthquake-coast-fukushima-prefecture-renesas-operation-0",
+      "language": "en",
+      "published": "2022-03-17"
+    },
+    {
+      "text": "同社によると、地震発生後から同社の那珂工場（茨城県ひたちなか市）、高崎工場（群馬県高崎市）が操業を停止している。",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2203/17/news169.html",
+      "language": "ja",
+      "published": "2022-03-17"
+    }
+  ],
+  "days_stopped": {
+    "low": 1,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "同社によると、両工場では同月17日に製造設備の立ち上げを開始しており、同日中に一部工程（テスト工程）で生産を再開",
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/2203/18/news170.html",
+        "language": "ja",
+        "published": "2022-03-18"
+      },
+      {
+        "text": "The start-up of the manufacturing equipment began on March 17 JST, and production has resumed partially (for test lines) within the same day.",
+        "url": "https://renesas.com/us/en/about/press-room/update-2-impact-march-16-earthquake-coast-fukushima-prefecture-renesas-operation",
+        "language": "en",
+        "published": "2022-03-18"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2022-03-17"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 7,
+    "high": 7,
+    "quotes": [
+      {
+        "text": "3月22日に全製造設備の立ち上げが完了し、3月23日に地震発生前の生産能力（生産着工ベース）に復帰しました。",
+        "url": "https://www.renesas.com/ja/about/newsroom/update-3-impact-march-16-earthquake-coast-fukushima-prefecture-renesas-operation",
+        "language": "ja",
+        "published": "2022-03-23"
+      },
+      {
+        "text": "production has recovered to full pre-earthquake production capacity (wafer input base) on March 23 JST, as initially scheduled.",
+        "url": "https://www.renesas.com/us/en/about/press-room/update-3-impact-march-16-earthquake-coast-fukushima-prefecture-renesas-operation",
+        "language": "en",
+        "published": "2022-03-23"
+      }
+    ],
+    "about": false,
+    "measures": "wafer starts",
+    "reached": "2022-03-23"
+  },
+  "forecasts": [
+    {
+      "low": 7,
+      "high": 7,
+      "quotes": [
+        {
+          "text": "We expect to reach full pre-earthquake production capacity (wafer input base) on March 23 JST.",
+          "url": "https://renesas.com/us/en/about/press-room/update-2-impact-march-16-earthquake-coast-fukushima-prefecture-renesas-operation",
+          "language": "en",
+          "published": "2022-03-18"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "The whole plant stopped, and its power was out for a while. What restarted on 17 March was the testing step (テスト工程). Every tool was running by 22 March. The quake cost about 10 days' production."
+}

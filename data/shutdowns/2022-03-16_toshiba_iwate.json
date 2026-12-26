@@ -1,0 +1,86 @@
+{
+  "id": "2022-03-16_toshiba_iwate",
+  "plant": "Toshiba Iwate",
+  "company": "Toshiba",
+  "country": "Japan",
+  "event": "2022 Fukushima earthquake",
+  "start": "2022-03-16",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "３月１６日２３時３６分頃に福島県沖で発生した地震による当社グループの事業活動への影響についてご報告いたします。",
+      "url": "https://toshiba.semicon-storage.com/jp/company/news/news-topics/2022/03/corporate-20220318-2.html",
+      "language": "ja",
+      "published": "2022-03-18"
+    },
+    {
+      "text": "（株）ジャパンセミコンダクター 本社・岩手事業所（岩手県北上市、半導体生産・開発拠点）",
+      "url": "https://toshiba.semicon-storage.com/jp/company/news/news-topics/2022/03/corporate-20220317-1.html",
+      "language": "ja",
+      "published": "2022-03-17"
+    },
+    {
+      "text": "安全確認のため、地震発生直後より操業を停止し、生産工程・装置の状況について確認中ですが、現時点では、石英等に大きな被害は確認されていません。",
+      "url": "https://toshiba.semicon-storage.com/jp/company/news/news-topics/2022/03/corporate-20220317-1.html",
+      "language": "ja",
+      "published": "2022-03-17"
+    }
+  ],
+  "days_stopped": {
+    "low": 1,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "We resumed partial production on the night of March 17, as reported in Update 1, and are expanding production.",
+        "url": "https://toshiba.semicon-storage.com/ap-en/company/news/news-topics/2022/03/corporate-20220318-2.html",
+        "language": "en",
+        "published": "2022-03-18"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2022-03-17"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 6,
+    "high": 6,
+    "quotes": [
+      {
+        "text": "We resumed partial production on the night of March 17, and returned to full-scale production today, as expected and reported in Update 2.",
+        "url": "https://toshiba.semicon-storage.com/ap-en/company/news/news-topics/2022/03/corporate-20220322-1.html",
+        "language": "en",
+        "published": "2022-03-22"
+      },
+      {
+        "text": "生産再開については、第２報のとおり、３月１７日夜より一部再開していますが、本日より予定通り全面再開となりました。",
+        "url": "https://toshiba.semicon-storage.com/jp/company/news/news-topics/2022/03/corporate-20220322-1.html",
+        "language": "ja",
+        "published": "2022-03-22"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2022-03-22"
+  },
+  "forecasts": [
+    {
+      "low": 6,
+      "high": 6,
+      "quotes": [
+        {
+          "text": "We expect to return to full-scale production on March 22.",
+          "url": "https://toshiba.semicon-storage.com/ap-en/company/news/news-topics/2022/03/corporate-20220318-2.html",
+          "language": "en",
+          "published": "2022-03-18"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Japan Semiconductor's Iwate plant in Kitakami, a Toshiba company. It stopped for safety checks and found no serious damage. Full rests on the English notice, \"returned to full-scale production\". The Japanese one says 全面再開, a full restart, which could mean only that every line was running again."
+}

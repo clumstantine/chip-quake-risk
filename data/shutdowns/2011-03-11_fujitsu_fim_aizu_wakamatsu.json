@@ -1,0 +1,71 @@
+{
+  "id": "2011-03-11_fujitsu_fim_aizu_wakamatsu",
+  "plant": "Fujitsu FIM Aizu-Wakamatsu",
+  "company": "Fujitsu",
+  "country": "Japan",
+  "event": "2011 Tohoku earthquake",
+  "start": "2011-03-11",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "これら5工場は、3月11日の東日本大震災の影響で、電力などのライフライン供給が絶たれ一時操業を停止したが、3月28日から順次操業を開始。",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/1106/09/news062.html",
+      "language": "ja",
+      "published": "2011-06-09"
+    },
+    {
+      "text": "富士通インテグレーテッドマイクロテクノロジの本社・会津工場（福島県会津若松市、半導体のテストを担当）",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/1106/09/news062.html",
+      "language": "ja",
+      "published": "2011-06-09"
+    }
+  ],
+  "days_stopped": {
+    "low": 7,
+    "high": 7,
+    "quotes": [
+      {
+        "text": "3月18日から試験工程の一部で操業再開。",
+        "url": "https://info.archives.global.fujitsu/jp/news/2011/03/28.html",
+        "language": "ja",
+        "published": "2011-03-28"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2011-03-18"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 17,
+    "high": 90,
+    "quotes": [
+      {
+        "text": "3月18日から試験工程の一部で操業再開。",
+        "url": "https://info.archives.global.fujitsu/jp/news/2011/03/28.html",
+        "language": "ja",
+        "published": "2011-03-28"
+      },
+      {
+        "text": "3月18日から試験工程の一部で操業再開し、現在通常操業中。",
+        "url": "https://info.archives.global.fujitsu/jp/news/2011/04/14.html",
+        "language": "ja",
+        "published": "2011-04-14"
+      },
+      {
+        "text": "富士通セミコンダクターは2011年6月9日、東日本大震災で被災した同社グループの東北地方にある5つの工場全てが、出荷ベースで被災前のフル生産レベルに復旧したと発表した。",
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/1106/09/news062.html",
+        "language": "ja",
+        "published": "2011-06-09"
+      }
+    ],
+    "about": false,
+    "measures": "output",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "Fujitsu Integrated Microtechnology's test centre, which tests chips and doesn't make them. Part of the testing restarted on 18 March, and it was back to normal by the company's notice of 14 April (day 34). The company said on 9 June (day 90) that shipments were back to full too, so the range covers both. Plants in Kagoshima and in Nantong, China, were to take over some of the work."
+}

@@ -1,0 +1,59 @@
+{
+  "id": "2017-08-15_ase_kaohsiung",
+  "plant": "ASE Kaohsiung",
+  "company": "ASE",
+  "country": "Taiwan",
+  "event": "2017 Taiwan blackout",
+  "start": "2017-08-15",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "日月光高雄 K21 廠、K22 廠一度停電 60 分鐘，隨後設備皆已恢復，損失尚在估計中。",
+      "url": "https://www.nownews.com/news/2599505",
+      "language": "zh",
+      "published": "2017-08-16"
+    },
+    {
+      "text": "15 日下午 4 時多，全台各地陸續傳出停電消息",
+      "url": "https://www.nownews.com/news/2599505",
+      "language": "zh",
+      "published": "2017-08-16"
+    }
+  ],
+  "days_stopped": {
+    "low": 0.04,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "日月光高雄 K21 廠、K22 廠一度停電 60 分鐘，隨後設備皆已恢復，損失尚在估計中。",
+        "url": "https://www.nownews.com/news/2599505",
+        "language": "zh",
+        "published": "2017-08-16"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0.04,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "日月光高雄 K21 廠、K22 廠一度停電 60 分鐘，隨後設備皆已恢復，損失尚在估計中。",
+        "url": "https://www.nownews.com/news/2599505",
+        "language": "zh",
+        "published": "2017-08-16"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "A chip assembly and test site. Two of its plants, K21 and K22, lost power for 60 minutes in the island-wide blackout. The report came out at 10:04 the next morning and says all the equipment was back, so the range is one hour to one day."
+}

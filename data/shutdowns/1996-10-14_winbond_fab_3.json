@@ -1,0 +1,51 @@
+{
+  "id": "1996-10-14_winbond_fab_3",
+  "plant": "Winbond Fab 3",
+  "company": "Winbond",
+  "country": "Taiwan",
+  "event": "1996 Winbond plant fire",
+  "start": "1996-10-14",
+  "start_precision": "day",
+  "cause": "fire",
+  "evidence": [
+    {
+      "text": "Articles in the Taiwan Economic Journal said the fire started at about 12:50 pm on Oct. 14, and was brought under control by about 5 pm.",
+      "url": "https://sst.semiconductor-digest.com/issue/?id=18459",
+      "language": "en",
+      "published": "1998-05-01"
+    },
+    {
+      "text": "newly completed 200-mm fab in Taiwan caused extensive damage and closed the facility. Fab III was in its pilot run stages, and scheduled to go into production by the first quarter of 1997.",
+      "url": "https://sst.semiconductor-digest.com/issue/?id=18631",
+      "language": "en",
+      "published": "1998-02-01"
+    },
+    {
+      "text": "華邦電子則在一九九六年半導體景氣最谷底的時候，新建好的三廠突然遭遇莫名大火。",
+      "url": "https://www.gvm.com.tw/article/6433",
+      "language": "zh",
+      "published": "2000-09-01"
+    }
+  ],
+  "days_stopped": {
+    "low": 365,
+    "high": null,
+    "quotes": [
+      {
+        "text": "caused upwards of $700 million in damages and delayed production at the facilities by more than a year.",
+        "url": "https://sst.semiconductor-digest.com/issue/?id=18661",
+        "language": "en",
+        "published": "1998-02-01"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "The fab was new and only in pilot runs, due to start volume production in early 1997. The delay of more than a year is said of three burnt fabs together (Winbond, UICC and AMPI), in an article that looks back over the 13 months since this fire. It's a lower limit, not a restart. Winbond's Fabs 1 and 2 made all its customers' chips and weren't hit."
+}

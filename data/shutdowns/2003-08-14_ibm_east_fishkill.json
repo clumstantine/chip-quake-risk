@@ -1,0 +1,66 @@
+{
+  "id": "2003-08-14_ibm_east_fishkill",
+  "plant": "IBM East Fishkill",
+  "company": "IBM",
+  "country": "United States",
+  "event": "2003 Northeast blackout",
+  "start": "2003-08-14",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "The largest U.S. blackout ever struck New York on Thursday",
+      "url": "https://www.eweek.com/pc-hardware/ibm-fab-idled-by-blackout/",
+      "language": "en",
+      "published": "2003-08-15"
+    },
+    {
+      "text": "IBM officials said Friday that the plant had been shut down by the blackout, halting the production lines for about two days.",
+      "url": "https://www.eweek.com/pc-hardware/ibm-fab-idled-by-blackout/",
+      "language": "en",
+      "published": "2003-08-15"
+    }
+  ],
+  "days_stopped": {
+    "low": 1,
+    "high": 2,
+    "quotes": [
+      {
+        "text": "IBM Microelectronics was back into production at its 300mm East Fishkill fab at the weekend within 48 hours of being hit by the power outages that affected the US eastern seaboard.",
+        "url": "https://www.electronicsweekly.com/news/archived/resources-archived/ibm-back-in-production-48-hours-after-power-cut-2003-08/",
+        "language": "en",
+        "published": "2003-08-18"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 2,
+      "high": 2,
+      "quotes": [
+        {
+          "text": "Published: Aug 15, 2003",
+          "url": "https://www.eweek.com/pc-hardware/ibm-fab-idled-by-blackout/",
+          "language": "en",
+          "published": "2003-08-15"
+        },
+        {
+          "text": "“At a guess, Id have to say later Saturday,” OLeary said of the production timetable.",
+          "url": "https://www.eweek.com/pc-hardware/ibm-fab-idled-by-blackout/",
+          "language": "en",
+          "published": "2003-08-15"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "This is the 300 mm fab. Backup power kept the tools warm but couldn't run the line. IBM said it was back in production by the weekend and within 48 hours, so the restart was on Saturday 16 August at the latest. No source says when output was back to normal. A local paper reported that the site also stayed shut on the Friday to save power, at the grid's request."
+}

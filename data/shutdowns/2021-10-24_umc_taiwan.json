@@ -1,0 +1,65 @@
+{
+  "id": "2021-10-24_umc_taiwan",
+  "plant": "UMC Taiwan",
+  "company": "UMC",
+  "country": "Taiwan",
+  "event": "2021 Yilan earthquake",
+  "start": "2021-10-24",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "據氣象局資訊，24日下午1時11分、12分連兩起地震，規模達6.5及5.4，震央位於宜蘭南澳及大同鄉",
+      "url": "https://www.ctee.com.tw/news/20211025701071-439901",
+      "language": "zh",
+      "published": "2021-10-25"
+    },
+    {
+      "text": "聯電部份機台因地震立刻啟動保護裝置停機，隨後已復機對營運沒重大影響。",
+      "url": "https://www.ctee.com.tw/news/20211025701071-439901",
+      "language": "zh",
+      "published": "2021-10-25"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "聯電部份機台因地震立刻啟動保護裝置停機，隨後已復機對營運沒重大影響。",
+        "url": "https://www.ctee.com.tw/news/20211025701071-439901",
+        "language": "zh",
+        "published": "2021-10-25"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0,
+    "high": 0.6,
+    "quotes": [
+      {
+        "text": "聯電部份機台因地震立刻啟動保護裝置停機，隨後已復機對營運沒重大影響。",
+        "url": "https://www.ctee.com.tw/news/20211025701071-439901",
+        "language": "zh",
+        "published": "2021-10-25"
+      },
+      {
+        "text": "據氣象局資訊，24日下午1時11分、12分連兩起地震，規模達6.5及5.4，震央位於宜蘭南澳及大同鄉",
+        "url": "https://www.ctee.com.tw/news/20211025701071-439901",
+        "language": "zh",
+        "published": "2021-10-25"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "Only some machines stopped, to protect themselves. UMC didn't say which plants. The newspaper of 3 in the morning on 25 October says the machines were back, so 0.6 is the time from the quake at 13:11 to then, worked out rather than read."
+}

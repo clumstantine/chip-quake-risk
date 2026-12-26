@@ -1,0 +1,51 @@
+{
+  "id": "2002-03-31_tsmc_taiwan",
+  "plant": "TSMC Taiwan",
+  "company": "TSMC",
+  "country": "Taiwan",
+  "event": "2002 Hualien earthquake",
+  "start": "2002-03-31",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "At TSMC’s fabs, all buildings were evacuated and equipment was automatically shut down when the quake struck.",
+      "url": "https://www.edn.com/earthquake-has-little-effect-on-taiwanese-foundries/",
+      "language": "en",
+      "published": "2002-04-01"
+    },
+    {
+      "text": "A major earthquake that struck Taiwan Sunday had little effect on operations at UMC and TSMC, the foundry companies said today.",
+      "url": "https://www.edn.com/earthquake-has-little-effect-on-taiwanese-foundries/",
+      "language": "en",
+      "published": "2002-04-01"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "TSMC said it was recovering from a shutdown of less than a day.",
+        "url": "https://www.taipeitimes.com/News/biz/archives/2002/04/02/0000130244",
+        "language": "en",
+        "published": "2002-04-02"
+      },
+      {
+        "text": "All fabs resumed production after a thorough equipment check, a spokesman said. There was a half-day to a one-day loss in wafer movement.",
+        "url": "https://www.edn.com/earthquake-has-little-effect-on-taiwanese-foundries/",
+        "language": "en",
+        "published": "2002-04-01"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "TSMC's fabs in Hsinchu and Tainan. The machines shut themselves down and the buildings were cleared, but the power stayed on and no wafers were lost. It lost half a day to a day of wafer movement."
+}

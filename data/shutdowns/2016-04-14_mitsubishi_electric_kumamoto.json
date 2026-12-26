@@ -24,6 +24,12 @@
         "url": "https://irides.tohoku.ac.jp/media/files/earthquake/eq/20170224_kumamotoeq_bcp_maruya.pdf",
         "language": "ja",
         "published": "2017-02-24"
+      },
+      {
+        "text": "三菱電機も９日からパワー半導体工場（熊本県合志市）で、少量品について生産を再開。",
+        "url": "https://newswitch.jp/p/4641",
+        "language": "ja",
+        "published": "2016-05-12"
       }
     ],
     "about": false,
@@ -47,13 +53,54 @@
         "url": "https://www.sangyo-times.jp/article.aspx?ID=1885",
         "language": "ja",
         "published": "2016-06-10"
+      },
+      {
+        "text": "5月31日に震災前の生産能力への復旧を完了しました。",
+        "url": "https://www.mitsubishielectric.co.jp/notice/2016/corporate/kumamoto/index.html",
+        "language": "ja",
+        "published": "2016-06-27"
       }
     ],
     "about": false,
     "measures": "not stated",
     "reached": "2016-05-31"
   },
-  "forecasts": [],
+  "forecasts": [
+    {
+      "low": 25,
+      "high": 25,
+      "milestone": "days_stopped",
+      "made_by": "company",
+      "quotes": [
+        {
+          "text": "三菱電機は２１日、熊本県合志市のパワー半導体工場の一部生産を５月９日に再開する予定だと発表した。",
+          "url": "https://newswitch.jp/p/4422",
+          "language": "ja",
+          "published": "2016-04-22"
+        },
+        {
+          "text": "引き続き、5月9日に一部生産再開を目指して活動を展開しておりま す。",
+          "url": "https://irides.tohoku.ac.jp/media/files/earthquake/eq/20170224_kumamotoeq_bcp_maruya.pdf",
+          "language": "ja",
+          "published": "2017-02-24"
+        }
+      ]
+    },
+    {
+      "low": 47,
+      "high": 47,
+      "milestone": "days_to_full",
+      "made_by": "company",
+      "quotes": [
+        {
+          "text": "5月31日を目標に、震災前の生産 能力へ回復させるべく取り組んでまいります。",
+          "url": "https://irides.tohoku.ac.jp/media/files/earthquake/eq/20170224_kumamotoeq_bcp_maruya.pdf",
+          "language": "ja",
+          "published": "2017-02-24"
+        }
+      ]
+    }
+  ],
   "checks": [],
-  "notes": "The Power Device Works in Koshi. A university's slides quote the company's notices from the time."
+  "notes": "The Power Device Works in Koshi. Only small-volume products restarted on 9 May. The company said on 2 May that some steps would also be covered by substitute production. It gave the restart date on 21 April and again on 2 May, and the target for full capacity on 11 May 2016. The notices of 2 and 11 May are quoted from a university's slides, so those quotes carry the slides' date, 2017."
 }

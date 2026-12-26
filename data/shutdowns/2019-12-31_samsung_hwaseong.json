@@ -1,0 +1,126 @@
+{
+  "id": "2019-12-31_samsung_hwaseong",
+  "plant": "Samsung Hwaseong",
+  "company": "Samsung",
+  "country": "South Korea",
+  "event": "2019 Hwaseong power cut",
+  "start": "2019-12-31",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "삼성전자[005930] 경기 화성 사업장에 31일 정전이 발생해 일부 반도체 생산라인이 가동 중단됐다.",
+      "url": "https://www.yna.co.kr/view/AKR20191231136751003",
+      "language": "ko",
+      "published": "2019-12-31"
+    },
+    {
+      "text": "Several production lines in the factory shut down for one minute around Tuesday 1:30 p.m.",
+      "url": "https://www.koreajoongangdaily.com/business/power-fails-at-samsung-electronics-chip-factory/11831616",
+      "language": "en",
+      "published": "2020-01-01"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "피해 라인 일부 장비는 정전 사태 직후 재가동됐지만, 완전 복구까지는 2~3일가량 소요될 것으로 보인다.",
+        "url": "https://www.etnews.com/20200101000029",
+        "language": "ko",
+        "published": "2020-01-01"
+      }
+    ],
+    "about": true,
+    "measures": "tools running",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 2,
+    "high": 30,
+    "quotes": [
+      {
+        "text": "현재 공장 복구 작업을 진행 중이며 사고 원인 파악도 같이 하고 있다",
+        "url": "https://www.asiae.co.kr/article/2020010211221342643",
+        "language": "ko",
+        "published": "2020-01-02"
+      },
+      {
+        "text": "It took three days to get the DRAM plant back into production.",
+        "url": "https://www.tomshardware.com/news/dram-prices-not-affected-by-samsung-hwaseong-fab-outage-but-will-still-rise",
+        "language": "en",
+        "published": "2020-01-10"
+      },
+      {
+        "text": "삼성전자는 30일 열린 2019년 4분기 실적 컨퍼런스 콜에서 “지난해 말 발생한 정전 사고 복구를 완료했다”고 전했다.",
+        "url": "https://www.etnews.com/20200130000129",
+        "language": "ko",
+        "published": "2020-01-30"
+      },
+      {
+        "text": "당사 정전 경우 정상적으로 복구 완료돼 현재 차질없이 생산 진행 중",
+        "url": "https://www.fnnews.com/news/202001301122256993",
+        "language": "ko",
+        "published": "2020-01-30"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [
+    {
+      "low": 2,
+      "high": 3,
+      "quotes": [
+        {
+          "text": "삼성전자는 현재 해당 생산라인 복구 작업을 진행 중이며 완전 복구에는 2∼3일가량 소요될 것으로 예상하고 있다.",
+          "url": "https://www.yna.co.kr/view/AKR20191231136751003",
+          "language": "ko",
+          "published": "2019-12-31"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    },
+    {
+      "low": 2,
+      "high": 3,
+      "quotes": [
+        {
+          "text": "정전으로 생산 라인 일부가 멈춰 섰던 삼성전자 화성 사업장이 이르면 2일 복구될 전망이다.",
+          "url": "https://www.asiae.co.kr/article/2020010211221342643",
+          "language": "ko",
+          "published": "2020-01-02"
+        },
+        {
+          "text": "오늘 내일 중으로 생산 라인은 복구될 것으로 예상된다",
+          "url": "https://www.asiae.co.kr/article/2020010211221342643",
+          "language": "ko",
+          "published": "2020-01-02"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    },
+    {
+      "low": 2,
+      "high": 5,
+      "quotes": [
+        {
+          "text": "삼성전자는 2~3일가량 공장 설비 등을 점검·수리하고 늦어도 이번 주말부터 화성 공장을 정상 가동할 계획이다.",
+          "url": "https://biz.chosun.com/site/data/html_dir/2020/01/02/2020010200042.html",
+          "language": "ko",
+          "published": "2020-01-02"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "The power was off for about a minute, and only some lines stopped. A newspaper names lines 11, 12 and 13, which make memory. An analyst thought 12, 13 and S4, which makes logic chips and image sensors. Some tools restarted straight away. Repairs were still under way on 2 January, and the company first said they were complete on 30 January without saying since when, so full is 2 to 30 days. A trade site's \"three days\" of 10 January may only repeat the company's forecast."
+}

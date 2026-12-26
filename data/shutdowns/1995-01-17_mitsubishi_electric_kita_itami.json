@@ -1,0 +1,57 @@
+{
+  "id": "1995-01-17_mitsubishi_electric_kita_itami",
+  "plant": "Mitsubishi Electric Kita-Itami",
+  "company": "Mitsubishi Electric",
+  "country": "Japan",
+  "event": "1995 Kobe earthquake",
+  "start": "1995-01-17",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "1 9 9 5 年 1 月 1 7 日午前 5 時 4 6 分阪神大震災が 発生した。",
+      "url": "https://jaist.repo.nii.ac.jp/records/2013304",
+      "language": "ja",
+      "published": "1996-10-31"
+    },
+    {
+      "text": "三菱電機の北 ィ尹丹 事業所は兵庫県伊丹市の 北部に位置しており、",
+      "url": "https://jaist.repo.nii.ac.jp/records/2013304",
+      "language": "ja",
+      "published": "1996-10-31"
+    },
+    {
+      "text": "事業所構内は 午前 5 時 4 6 分地震発生と 同時に、 停電に な た 。",
+      "url": "https://jaist.repo.nii.ac.jp/records/2013304",
+      "language": "ja",
+      "published": "1996-10-31"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 53,
+    "high": 108,
+    "quotes": [
+      {
+        "text": "各開発ラインは 3 月半ばには 立ち上げ復旧することができた。",
+        "url": "https://jaist.repo.nii.ac.jp/records/2013304",
+        "language": "ja",
+        "published": "1996-10-31"
+      },
+      {
+        "text": "北 伊丹事業所構内の 整備も 5 月連休までに は 完了し、 平常業務を遂行することができる よ うになった。",
+        "url": "https://jaist.repo.nii.ac.jp/records/2013304",
+        "language": "ja",
+        "published": "1996-10-31"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "These were mostly development lines. All were running again by mid-March (days 53 to 62) and the site was back to normal work by the early-May holidays (up to day 108), so the range covers both. Some lines or machines restarted before the end of February, but the pages don't give the day. An interview of early 1995 with a chip maker it doesn't name, which fits this plant, expected full recovery by the end of February (day 42)."
+}

@@ -1,0 +1,94 @@
+{
+  "id": "2021-02-13_renesas_naka",
+  "plant": "Renesas Naka",
+  "company": "Renesas",
+  "country": "Japan",
+  "event": "2021 Fukushima earthquake",
+  "start": "2021-02-13",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "A seismic intensity 6 upper earthquake struck the coast of Fukushima Prefecture and the surrounding areas on February 13 at 11:08 p.m. JST.",
+      "url": "https://www.renesas.com/eu/en/node/1491366",
+      "language": "en",
+      "published": "2021-02-14"
+    },
+    {
+      "text": "The production line at Naka Factory has been temporarily suspend for safety purposes.",
+      "url": "https://www.renesas.com/eu/en/node/1491366",
+      "language": "en",
+      "published": "2021-02-14"
+    }
+  ],
+  "days_stopped": {
+    "low": 3,
+    "high": 3,
+    "quotes": [
+      {
+        "text": "ルネサス那珂工場、前工程の生産を再開：福島県沖地震で操業を一時停止",
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/2102/16/news057.html",
+        "language": "ja",
+        "published": "2021-02-16"
+      },
+      {
+        "text": "一時停止していた那珂工場（茨城県）において15日にウエハー出荷を再開し、クリーンルーム内での半導体前工程生産も、本日（2月16日）から再開する。",
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/2102/16/news057.html",
+        "language": "ja",
+        "published": "2021-02-16"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2021-02-16"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 8,
+    "high": 8,
+    "quotes": [
+      {
+        "text": "in around one week of the earthquake, and the Group today confirms that it has completed the restoration on February 21 JST as scheduled.",
+        "url": "https://renesas.com/en/node/1493066",
+        "language": "en",
+        "published": "2021-02-22"
+      }
+    ],
+    "about": false,
+    "measures": "wafer starts",
+    "reached": "2021-02-21"
+  },
+  "forecasts": [
+    {
+      "low": 3,
+      "high": 3,
+      "quotes": [
+        {
+          "text": "will resume front-end manufacturing processes within its clean room from tomorrow, February 16 JST.",
+          "url": "https://renesas.com/en/node/1491456",
+          "language": "en",
+          "published": "2021-02-15"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    },
+    {
+      "low": 7,
+      "high": 7,
+      "quotes": [
+        {
+          "text": "expects to reach full pre-earthquake production capacity of Naka Factory (wafer input base) in around one week of the earthquake.",
+          "url": "https://renesas.com/en/node/1491456",
+          "language": "en",
+          "published": "2021-02-15"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "The power was out for about three hours and nothing was damaged, so the stop was for safety checks. One report counts it from the next morning, 14 February. Shipping of wafers restarted on 15 February, which isn't counted as production. The restart on 16 February is from a report published that morning."
+}

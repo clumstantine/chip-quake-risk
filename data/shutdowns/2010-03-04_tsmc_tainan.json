@@ -1,0 +1,78 @@
+{
+  "id": "2010-03-04_tsmc_tainan",
+  "plant": "TSMC Tainan",
+  "company": "TSMC",
+  "country": "Taiwan",
+  "event": "2010 Jiasian earthquake",
+  "start": "2010-03-04",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "an earthquake of magnitude 6.4 on the Richter scale occurred in south Taiwan at 8:18 am Taiwan local time on March 4.",
+      "url": "https://pr.tsmc.com/english/news/1606",
+      "language": "en",
+      "published": "2010-03-04"
+    },
+    {
+      "text": "高雄地震，台積電在台南科學園區的廠房暫停運作，緊急疏散5千名員工",
+      "url": "https://news.tvbs.com.tw/life/84583",
+      "language": "zh",
+      "published": "2010-03-04"
+    },
+    {
+      "text": "台积电 Fab 6与Fab 14两家工厂在地震发生时对工人进行了疏散",
+      "url": "https://www.eepw.com.cn/article/106566.htm",
+      "language": "zh",
+      "published": "2010-03-05"
+    }
+  ],
+  "days_stopped": {
+    "low": 0.1,
+    "high": 0.7,
+    "quotes": [
+      {
+        "text": "March 4, 2010 – TSMC (TWSE: 2330, NYSE: TSM) today announced that an earthquake of magnitude 6.4 on the Richter scale occurred in south Taiwan at 8:18 am",
+        "url": "https://pr.tsmc.com/english/news/1606",
+        "language": "en",
+        "published": "2010-03-04"
+      },
+      {
+        "text": "While Tainan fabs suffered greater impact, they have gradually begun to resume production.",
+        "url": "https://pr.tsmc.com/english/news/1606",
+        "language": "en",
+        "published": "2010-03-04"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2010-03-04"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 3,
+      "high": 7,
+      "quotes": [
+        {
+          "text": "生產線要完全復工仍需3至5天時間",
+          "url": "https://www.ctee.com.tw/news/20100305700057-439901",
+          "language": "zh",
+          "published": "2010-03-05"
+        },
+        {
+          "text": "晶圓乘載座也需進行清理，完全復工需3至5個工作天。",
+          "url": "https://www.ctee.com.tw/news/20100305700057-439901",
+          "language": "zh",
+          "published": "2010-03-05"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "other"
+    }
+  ],
+  "checks": [],
+  "notes": "Fabs 6 and 14 together. The quake hit at 8:18 and TSMC said the same day that production had begun to come back, so the 0.7 is the time from the quake to midnight, worked out rather than read. TSMC put the loss at 1.5 days of wafer movement for the whole company, which is lost output and not a recovery time. The forecast is from unnamed equipment makers, and 3 to 5 working days from a Thursday is up to 7 calendar days."
+}

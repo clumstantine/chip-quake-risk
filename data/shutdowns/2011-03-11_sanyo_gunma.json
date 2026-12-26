@@ -1,0 +1,71 @@
+{
+  "id": "2011-03-11_sanyo_gunma",
+  "plant": "Sanyo Gunma",
+  "company": "ON Semiconductor",
+  "country": "Japan",
+  "event": "2011 Tohoku earthquake",
+  "start": "2011-03-11",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "Inspection of damage underway; operation halted after the earthquake; preparing for start-up when power supply resumes. (Mar. 17)",
+      "url": "https://www.semiconportal.com/en/quake/",
+      "language": "en",
+      "published": "2011-04-26"
+    },
+    {
+      "text": "March 16, 2011 – ON Semiconductor Corporation (Nasdaq: ONNN) today announced the impact to operations in Japan from last Friday’s 9.0 magnitude earthquake.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1097864/000119312511070143/dex991.htm",
+      "language": "en",
+      "published": "2011-03-16"
+    },
+    {
+      "text": "this infrastructure disruption is now expected to result in a temporary shutdown of operations at the company’s Aizu and Gunma facilities until services can be reliably restored.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1097864/000119312511070143/dex991.htm",
+      "language": "en",
+      "published": "2011-03-16"
+    }
+  ],
+  "days_stopped": {
+    "low": 13,
+    "high": 14,
+    "quotes": [
+      {
+        "text": "On Semiconductor Corp. said Thursday (March 24) that infrastructure services to two fabs it operates that had been rendered idle following the March 11 earthquake off the coast of Japan have now been restored and that both fabs are now ramping back up.",
+        "url": "https://www.eetimes.com/on-semi-fabs-ramping-back-up/",
+        "language": "en",
+        "published": "2011-03-25"
+      },
+      {
+        "text": "another fab operated by On Semi in Gunma prefecture remained idle because of disruptions in the supply lines of fuel, electricity, gases, water, chemicals, logistics and other services, On Semi said.",
+        "url": "https://www.eetimes.com/on-semi-fabs-ramping-back-up/",
+        "language": "en",
+        "published": "2011-03-25"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 13,
+    "high": 81,
+    "quotes": [
+      {
+        "text": "all of our factories in Japan were capable of full production during the second half of May.",
+        "url": "https://www.sec.gov/Archives/edgar/data/1097864/000119312511208176/dex992.htm",
+        "language": "en",
+        "published": "2011-08-03"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "A wafer plant in Ora district, Gunma, that lost its power but had little damage. It was still idle early on 24 March and starting up again later that day, US time, which runs into the 25th in Japan. Full means able to make as much as before. ON Semiconductor said on 3 August that all its factories in Japan had been capable of that in the second half of May, so this one may have got there sooner. ON Semiconductor, which had bought Sanyo Semiconductor in January 2011, ran the plant and leased it from Sanyo Electric."
+}

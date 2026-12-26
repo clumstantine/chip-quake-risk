@@ -1,0 +1,45 @@
+{
+  "id": "2025-12-27_nanya",
+  "plant": "Nanya",
+  "company": "Nanya",
+  "country": "Taiwan",
+  "event": "2025 Yilan earthquake",
+  "start": "2025-12-27",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "宜蘭27日晚間11時5分發生芮氏規模7.0地震，記憶體廠南亞科今天說明影響情況，表示除極少數機台正復原中，其餘生產設備皆已恢復正常運作",
+      "url": "https://www.cna.com.tw/news/afe/202512290084.aspx",
+      "language": "zh",
+      "published": "2025-12-29"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 1,
+    "high": 2,
+    "quotes": [
+      {
+        "text": "記憶體廠南亞科表示，內部仍在針對地震災損進行完整詳細的確認，還需要多一些時間，預計29日上班會統一說明。",
+        "url": "https://udn.com/news/story/7240/9230863",
+        "language": "zh",
+        "published": "2025-12-28"
+      },
+      {
+        "text": "宜蘭27日晚間11時5分發生芮氏規模7.0地震，記憶體廠南亞科今天說明影響情況，表示除極少數機台正復原中，其餘生產設備皆已恢復正常運作",
+        "url": "https://www.cna.com.tw/news/afe/202512290084.aspx",
+        "language": "zh",
+        "published": "2025-12-29"
+      }
+    ],
+    "about": true,
+    "measures": "tools running",
+    "reached": "2025-12-29"
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "The company spoke of itself as a whole. \"Full\" means all but a very few machines were running. The quake came at 23:05 on the 27th. On the evening of the 28th Nanya was still checking for damage, and by midday on the 29th it said this."
+}

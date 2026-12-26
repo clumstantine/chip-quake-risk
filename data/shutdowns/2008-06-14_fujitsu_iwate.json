@@ -15,7 +15,21 @@
       "published": "2016-04-18"
     }
   ],
-  "days_stopped": "Not stated",
+  "days_stopped": {
+    "low": 1,
+    "high": null,
+    "quotes": [
+      {
+        "text": "富士通子会社、岩手の半導体工場で生産ラインを一部再開 - 白井 良 日経コンピュータ 2008.06.16",
+        "url": "https://xtech.nikkei.com/it/article/NEWS/20080616/308345/",
+        "language": "ja",
+        "published": "2008-06-16"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
   "days_to_50": "Not stated",
   "days_to_90": "Not stated",
   "days_to_full": {
@@ -33,7 +47,22 @@
     "measures": "not stated",
     "reached": null
   },
-  "forecasts": [],
+  "forecasts": [
+    {
+      "low": 7,
+      "high": 16,
+      "quotes": [
+        {
+          "text": "富士通の岩手工場，6月末に製造を再開へ",
+          "url": "https://xtech.nikkei.com/dm/article/NEWS/20080619/153540/",
+          "language": "ja",
+          "published": "2008-06-19"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    }
+  ],
   "checks": [],
-  "notes": "From an article written eight years later. Fujitsu Microelectronics ran the plant."
+  "notes": "Two headlines from the same publisher disagree: on 16 June 2008 some lines had restarted, but three days later manufacturing was still to restart at the end of June. So the stop is given only as at least one day. Only the headlines could be read of those two articles. The time to full is from an article written eight years later. Fujitsu Microelectronics ran the plant."
 }

@@ -1,0 +1,46 @@
+{
+  "id": "2025-12-27_psmc_taiwan",
+  "plant": "PSMC Taiwan",
+  "company": "PSMC",
+  "country": "Taiwan",
+  "event": "2025 Yilan earthquake",
+  "start": "2025-12-27",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "宜蘭外海27日深夜發生規模7.0地震",
+      "url": "https://udn.com/news/story/7240/9230863",
+      "language": "zh",
+      "published": "2025-12-28"
+    },
+    {
+      "text": "竹科與竹南的8吋、12吋廠產線均受地震影響，主要為石英相關設備與材料，相關損害仍在評估與盤點，受損細節尚未完全明朗。",
+      "url": "https://udn.com/news/story/7240/9230863",
+      "language": "zh",
+      "published": "2025-12-28"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 2,
+      "high": null,
+      "quotes": [
+        {
+          "text": "從過往經驗看，規模較小的地震後約2至3天，產線可恢復正常運作，但此次需視石英爐管備料與實際損壞狀況而定。",
+          "url": "https://udn.com/news/story/7240/9230863",
+          "language": "zh",
+          "published": "2025-12-28"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Lines at the plants in Hsinchu and Zhunan were affected, mainly quartz parts. The forecast is indirect: PSMC said lines are back in 2 to 3 days after smaller quakes, but that this time it hung on spare quartz tubes. That's read as at least 2 days. No source found says when it was back."
+}

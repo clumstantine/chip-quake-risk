@@ -1,0 +1,45 @@
+{
+  "id": "2024-04-17_renesas_saijo",
+  "plant": "Renesas Saijo",
+  "company": "Renesas",
+  "country": "Japan",
+  "event": "2024 Bungo Channel earthquake",
+  "start": "2024-04-17",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "に豊後水道を震源地とする最大震度 6弱の地震が発生しました。",
+      "url": "https://www.renesas.com/ja/about/newsroom/impact-april-17-earthquake-west-coast-shikoku-island-japan-renesas-operation",
+      "language": "ja",
+      "published": "2024-04-18"
+    },
+    {
+      "text": "当社グループ拠点として、震源地付近には、西条工場（愛媛県西条市）、大分工場（大分県中津市）、川尻工場（熊本県熊本市）、錦工場（熊本県錦町）がありますが、建屋や用役および生産設備には被害は見られず、工場の操業を継続しております。",
+      "url": "https://www.renesas.com/ja/about/newsroom/impact-april-17-earthquake-west-coast-shikoku-island-japan-renesas-operation",
+      "language": "ja",
+      "published": "2024-04-18"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "西条工場と川尻工場で、一部生産設備が停止しましたが、生産への影響はありません。",
+        "url": "https://www.renesas.com/ja/about/newsroom/impact-april-17-earthquake-west-coast-shikoku-island-japan-renesas-operation",
+        "language": "ja",
+        "published": "2024-04-18"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "Only some machines stopped, so the days stopped are 0. Renesas said the plant kept running and production wasn't affected. It doesn't say when the last machines were back."
+}

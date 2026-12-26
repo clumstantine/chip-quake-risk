@@ -1,0 +1,83 @@
+{
+  "id": "2026-07-28_kyushu_denshi_uki",
+  "plant": "Kyushu Denshi Uki",
+  "company": "Kyushu Denshi",
+  "country": "Japan",
+  "event": "2026 Kumamoto earthquake",
+  "start": "2026-07-28",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "昨日発生いたしました地震により被災された皆様に、心よりお見舞い申し上げます。",
+      "url": "https://www.qdk.co.jp/information/%E5%9C%B0%E9%9C%87%E7%99%BA%E7%94%9F%E3%81%AB%E4%BC%B4%E3%81%86%E5%BD%93%E7%A4%BE%E3%81%AE%E7%8A%B6%E6%B3%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88%E7%AC%AC%E4%B8%80%E5%A0%B1%EF%BC%89/",
+      "language": "ja",
+      "published": "2026-07-29"
+    },
+    {
+      "text": "本地震の影響により、建屋および生産設備の一部に被害が発生しており、生産活動に大きな影響が生じることが見込まれております。",
+      "url": "https://www.qdk.co.jp/information/%E5%9C%B0%E9%9C%87%E7%99%BA%E7%94%9F%E3%81%AB%E4%BC%B4%E3%81%86%E5%BD%93%E7%A4%BE%E3%81%AE%E7%8A%B6%E6%B3%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88%E7%AC%AC%E4%B8%80%E5%A0%B1%EF%BC%89/",
+      "language": "ja",
+      "published": "2026-07-29"
+    },
+    {
+      "text": "応急復旧工事が完了し、クリーンルームを含む工場機能の一部が復旧いたしました。",
+      "url": "https://www.qdk.co.jp/information/%e4%bb%a4%e5%92%8c8%e5%b9%b4%e7%86%8a%e6%9c%ac%e5%9c%b0%e9%9c%87%e3%81%ab%e4%bc%b4%e3%81%86%e5%bd%93%e7%a4%be%e3%81%ae%e7%8a%b6%e6%b3%81%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%88%e7%ac%ac%e4%b8%89/",
+      "language": "ja",
+      "published": "2026-08-11"
+    }
+  ],
+  "days_stopped": {
+    "low": 14,
+    "high": 14,
+    "quotes": [
+      {
+        "text": "2026.08 . 11 TUE",
+        "url": "https://www.qdk.co.jp/information/%e4%bb%a4%e5%92%8c8%e5%b9%b4%e7%86%8a%e6%9c%ac%e5%9c%b0%e9%9c%87%e3%81%ab%e4%bc%b4%e3%81%86%e5%bd%93%e7%a4%be%e3%81%ae%e7%8a%b6%e6%b3%81%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%88%e7%ac%ac%e4%b8%89/",
+        "language": "ja",
+        "published": "2026-08-11"
+      },
+      {
+        "text": "これに伴い、本日より一部工程の稼働を再開しております。",
+        "url": "https://www.qdk.co.jp/information/%e4%bb%a4%e5%92%8c8%e5%b9%b4%e7%86%8a%e6%9c%ac%e5%9c%b0%e9%9c%87%e3%81%ab%e4%bc%b4%e3%81%86%e5%bd%93%e7%a4%be%e3%81%ae%e7%8a%b6%e6%b3%81%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%88%e7%ac%ac%e4%b8%89/",
+        "language": "ja",
+        "published": "2026-08-11"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2026-08-11"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 15,
+    "high": 77,
+    "quotes": [
+      {
+        "text": "今後、設備の立ち上げおよび必要な補修工事を実施しながら、順次生産体制の復旧を進めてまいります。",
+        "url": "https://www.qdk.co.jp/information/%e4%bb%a4%e5%92%8c8%e5%b9%b4%e7%86%8a%e6%9c%ac%e5%9c%b0%e9%9c%87%e3%81%ab%e4%bc%b4%e3%81%86%e5%bd%93%e7%a4%be%e3%81%ae%e7%8a%b6%e6%b3%81%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%88%e7%ac%ac%e4%b8%89/",
+        "language": "ja",
+        "published": "2026-08-11"
+      },
+      {
+        "text": "2026.10 . 13 TUE",
+        "url": "https://www.qdk.co.jp/information/%e4%bb%a4%e5%92%8c8%e5%b9%b4%e7%86%8a%e6%9c%ac%e5%9c%b0%e9%9c%87%e3%81%ab%e4%bc%b4%e3%81%86%e5%bd%93%e7%a4%be%e3%81%ae%e7%8a%b6%e6%b3%81%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%88%e6%9c%80%e7%b5%82/",
+        "language": "ja",
+        "published": "2026-10-13"
+      },
+      {
+        "text": "応急復旧工事後に進めておりました生産体制の復旧が完了し、全面復旧いたしました。",
+        "url": "https://www.qdk.co.jp/information/%e4%bb%a4%e5%92%8c8%e5%b9%b4%e7%86%8a%e6%9c%ac%e5%9c%b0%e9%9c%87%e3%81%ab%e4%bc%b4%e3%81%86%e5%bd%93%e7%a4%be%e3%81%ae%e7%8a%b6%e6%b3%81%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6%ef%bc%88%e6%9c%80%e7%b5%82/",
+        "language": "ja",
+        "published": "2026-10-13"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "A maker of light-based chips in Uki, Kumamoto. Only some steps restarted on 11 August. The company said on 13 October that it was fully restored, but not on which day, so the range runs from the day after the restart to that notice."
+}

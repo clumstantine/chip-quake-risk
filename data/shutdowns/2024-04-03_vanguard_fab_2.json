@@ -1,0 +1,60 @@
+{
+  "id": "2024-04-03_vanguard_fab_2",
+  "plant": "Vanguard Fab 2",
+  "company": "Vanguard",
+  "country": "Taiwan",
+  "event": "2024 Hualien earthquake",
+  "part_of": "2024-04-03_vanguard_taiwan",
+  "start": "2024-04-03",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "晶圓代工廠世界先進(5347)今日召開線上法說，表示0403花蓮強震估影響第二季毛利率約1.5個百分點",
+      "url": "https://wantrich.chinatimes.com/news/20240430900484-420101",
+      "language": "zh",
+      "published": "2024-04-30"
+    },
+    {
+      "text": "多數廠區在4天後恢復正常，僅晶圓二廠受損較大，於1周後恢復生產。",
+      "url": "https://wantrich.chinatimes.com/news/20240430900484-420101",
+      "language": "zh",
+      "published": "2024-04-30"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": {
+    "low": 0,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "世界先進總經理尉濟時表示，各晶圓廠逾8成生產在震後1天內便恢復正常",
+        "url": "https://wantrich.chinatimes.com/news/20240430900484-420101",
+        "language": "zh",
+        "published": "2024-04-30"
+      }
+    ],
+    "about": false,
+    "measures": "output",
+    "reached": null
+  },
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 7,
+    "high": 7,
+    "quotes": [
+      {
+        "text": "多數廠區在4天後恢復正常，僅晶圓二廠受損較大，於1周後恢復生產。",
+        "url": "https://wantrich.chinatimes.com/news/20240430900484-420101",
+        "language": "zh",
+        "published": "2024-04-30"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "Vanguard's worst-hit plant, also part of the record for Vanguard Taiwan, so don't count both. The words are \"resumed production after a week\". But the president also said over 80% of output at each plant was back within a day, so the week is read as the time to get back to normal, not as a full stop. A person should check that reading."
+}

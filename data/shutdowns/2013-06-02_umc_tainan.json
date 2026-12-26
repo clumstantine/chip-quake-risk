@@ -1,0 +1,60 @@
+{
+  "id": "2013-06-02_umc_tainan",
+  "plant": "UMC Tainan",
+  "company": "UMC",
+  "country": "Taiwan",
+  "event": "2 June 2013 Nantou earthquake",
+  "start": "2013-06-02",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "昨日下午13時43分發生芮氏規模6.3級地震，震央在南投縣政府東方32公里",
+      "url": "https://www.ctee.com.tw/news/20130603700145-439901",
+      "language": "zh",
+      "published": "2013-06-03"
+    },
+    {
+      "text": "聯電表示，南科廠區因地震影響，部份設備當機及停機，但已陸續回復中，影響有限。",
+      "url": "https://www.ctee.com.tw/news/20130603700145-439901",
+      "language": "zh",
+      "published": "2013-06-03"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "聯電表示，南科廠區因地震影響，部份設備當機及停機，但已陸續回復中，影響有限。",
+        "url": "https://www.ctee.com.tw/news/20130603700145-439901",
+        "language": "zh",
+        "published": "2013-06-03"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 7,
+      "high": null,
+      "quotes": [
+        {
+          "text": "部份機台停機、參數需重新調整、及少量晶圓破片等事情在所難免，至少需要一星期的時間才能回復正常。",
+          "url": "https://www.ctee.com.tw/news/20130603700145-439901",
+          "language": "zh",
+          "published": "2013-06-03"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "other"
+    }
+  ],
+  "checks": [],
+  "notes": "Only some machines stopped, and they were already coming back when the paper went to print. The forecast is from unnamed equipment makers and is about the chip plants hit that day in general, not UMC alone. UMC itself called the effect limited."
+}

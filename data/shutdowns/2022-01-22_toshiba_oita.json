@@ -1,0 +1,98 @@
+{
+  "id": "2022-01-22_toshiba_oita",
+  "plant": "Toshiba Oita",
+  "company": "Toshiba",
+  "country": "Japan",
+  "event": "2022 Hyuga-nada earthquake",
+  "start": "2022-01-22",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "東芝デバイス＆ストレージは2022年1月24日、大分県および福岡県の関連会社3社について、1月22日に大分県などで発生した地震による影響を発表した。",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2201/24/news124.html",
+      "language": "ja",
+      "published": "2022-01-24"
+    },
+    {
+      "text": "半導体の生産／開発拠点であるジャパンセミコンダクター大分事業所（大分県大分市）について、建屋やインフラに重大な破損はないものの、一部の装置が破損し、現在操業を停止しているという。",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2201/24/news124.html",
+      "language": "ja",
+      "published": "2022-01-24"
+    },
+    {
+      "text": "一部の装置で破損が見られ、現在操業を停止しています。",
+      "url": "https://toshiba.semicon-storage.com/jp/company/news/news-topics/2022/01/corporate-20220124-1.html",
+      "language": "ja",
+      "published": "2022-01-24"
+    }
+  ],
+  "days_stopped": {
+    "low": 4,
+    "high": 4,
+    "quotes": [
+      {
+        "text": "Production on the 150-milimeter wafer line resumed today.",
+        "url": "https://toshiba.semicon-storage.com/ap-en/company/news/news-topics/2022/01/corporate-20220126-1.html",
+        "language": "en",
+        "published": "2022-01-26"
+      },
+      {
+        "text": "同26日、150mmラインについては稼働に問題がないことを確認し順次稼働を再開。",
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/2202/04/news152.html",
+        "language": "ja",
+        "published": "2022-02-04"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2022-01-26"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 36,
+    "high": 37,
+    "quotes": [
+      {
+        "text": "Full pre-earthquake production levels were restored today, earlier than our previous estimate of the end of the second week of March.",
+        "url": "https://toshiba.semicon-storage.com/ap-en/company/news/news-topics/2022/02/corporate-20220228-1.html",
+        "language": "en",
+        "published": "2022-02-28"
+      },
+      {
+        "text": "it took 36 days to return to pre-disaster operating rates",
+        "url": "https://toshiba.semicon-storage.com/content/dam/toshiba-ss-v3/master/en/company/technical-review/pdf/bcp_en_2025.pdf",
+        "language": "en",
+        "published": "2025-01-01"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": "2022-02-28"
+  },
+  "forecasts": [
+    {
+      "low": 38,
+      "high": 50,
+      "quotes": [
+        {
+          "text": "We expect to restore full pre-earthquake production levels by the end of the second week of March.",
+          "url": "https://toshiba.semicon-storage.com/ap-en/company/news/news-topics/2022/02/corporate-20220204-2.html",
+          "language": "en",
+          "published": "2022-02-04"
+        },
+        {
+          "text": "同社は3月上旬には被災前の生産能力に復帰することを目標に、修理、交換などを進めていくとしている。",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2202/04/news152.html",
+          "language": "ja",
+          "published": "2022-02-04"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Japan Semiconductor's Oita plant, a Toshiba company. The 150 mm line restarted first. Some tools on the 200 mm line ran again from 28 January, but broken quartz parts kept new wafers out until 14 February (day 23). Full is day 37 by the company's notice of 28 February and 36 days by its paper of 2025, which is dated only by year."
+}

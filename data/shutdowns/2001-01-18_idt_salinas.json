@@ -1,0 +1,57 @@
+{
+  "id": "2001-01-18_idt_salinas",
+  "plant": "IDT Salinas",
+  "company": "IDT",
+  "country": "United States",
+  "event": "2001 California blackouts",
+  "start": "2001-01-18",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "was bit by one of the rolling blackouts on Jan. 18.",
+      "url": "https://www.eetimes.com/chipmakers-switched-off-by-power-problems/",
+      "language": "en",
+      "published": "2001-01-31"
+    },
+    {
+      "text": "On the following day, PG&E gave IDT a “one hour” warning that its Salinas fab would get hit with a blackout, but IDT did not have time to bring the factory down and suffered a 90-minute power outage.",
+      "url": "https://www.eetimes.com/chipmakers-switched-off-by-power-problems/",
+      "language": "en",
+      "published": "2001-01-31"
+    },
+    {
+      "text": "saw a production line in Salinas go down for four hours on Wednesday (Jan. 17). The power went out for an additional two hours on Thursday, causing IDT to lose everything on that production line, the Silicon Valley Manufacturing Group said.",
+      "url": "https://www.eetimes.com/rolling-blackouts-raise-concerns-for-silicon-valleys-future/",
+      "language": "en",
+      "published": "2001-01-19"
+    }
+  ],
+  "days_stopped": {
+    "low": 0.06,
+    "high": null,
+    "quotes": [
+      {
+        "text": "On the following day, PG&E gave IDT a “one hour” warning that its Salinas fab would get hit with a blackout, but IDT did not have time to bring the factory down and suffered a 90-minute power outage.",
+        "url": "https://www.eetimes.com/chipmakers-switched-off-by-power-problems/",
+        "language": "en",
+        "published": "2001-01-31"
+      },
+      {
+        "text": "saw a production line in Salinas go down for four hours on Wednesday (Jan. 17). The power went out for an additional two hours on Thursday, causing IDT to lose everything on that production line, the Silicon Valley Manufacturing Group said.",
+        "url": "https://www.eetimes.com/rolling-blackouts-raise-concerns-for-silicon-valleys-future/",
+        "language": "en",
+        "published": "2001-01-19"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "0.06 days is the 90 minutes without power, so it's only the least it can have been. The employers' group says two hours. When production restarted isn't given. The sources disagree on the damage: the group says everything on the line was lost, while IDT says it lost about $6,000 of wafers and no equipment. A third article says 1,000 workers were left idle, and that the warning was two minutes, not an hour."
+}

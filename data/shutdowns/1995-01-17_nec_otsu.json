@@ -1,0 +1,79 @@
+{
+  "id": "1995-01-17_nec_otsu",
+  "plant": "NEC Otsu",
+  "company": "NEC",
+  "country": "Japan",
+  "event": "1995 Kobe earthquake",
+  "start": "1995-01-17",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "1 9 9 5 年 1 月 1 7 日午前 5 時 4 6 分阪神大震災が 発生した。",
+      "url": "https://jaist.repo.nii.ac.jp/records/2013304",
+      "language": "ja",
+      "published": "1996-10-31"
+    },
+    {
+      "text": "NEC関西のある大津市の震度は5だった。",
+      "url": "https://xtech.nikkei.com/dm/article/FEATURE/20110316/190404/?P=6",
+      "language": "ja",
+      "published": "2011-03-22"
+    },
+    {
+      "text": "操業停止は正味で約1日である。",
+      "url": "https://xtech.nikkei.com/dm/article/FEATURE/20110316/190404/?P=6",
+      "language": "ja",
+      "published": "2011-03-22"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0.5,
+    "quotes": [
+      {
+        "text": "操業は1月17日の夕方に40～50％，18日の夕方に90～95％回復した。",
+        "url": "https://xtech.nikkei.com/dm/article/FEATURE/20110316/190404/?P=6",
+        "language": "ja",
+        "published": "2011-03-22"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": {
+    "low": 0.5,
+    "high": 1.5,
+    "quotes": [
+      {
+        "text": "操業は1月17日の夕方に40～50％，18日の夕方に90～95％回復した。",
+        "url": "https://xtech.nikkei.com/dm/article/FEATURE/20110316/190404/?P=6",
+        "language": "ja",
+        "published": "2011-03-22"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_90": {
+    "low": 1,
+    "high": 1.5,
+    "quotes": [
+      {
+        "text": "操業は1月17日の夕方に40～50％，18日の夕方に90～95％回復した。",
+        "url": "https://xtech.nikkei.com/dm/article/FEATURE/20110316/190404/?P=6",
+        "language": "ja",
+        "published": "2011-03-22"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "1995-01-18"
+  },
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "Run by the subsidiary NEC Kansai. The quake struck at 05:46, so the evening of the same day is about half a day later and the next evening about a day and a half. Its president's net stop of about one day counts lost output, not the time until the first machines ran again. The interview is from January or February 1995 and went online in 2011."
+}

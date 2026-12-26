@@ -1,0 +1,51 @@
+{
+  "id": "2011-03-11_epson_sakata",
+  "plant": "Epson Sakata",
+  "company": "Seiko Epson",
+  "country": "Japan",
+  "event": "2011 Tohoku earthquake",
+  "start": "2011-03-11",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "セイコーエプソンは、半導体工場である酒田事業所（山形県酒田市）と東北エプソン（山形県酒田市）の被害状況を発表した。いずれも、建物の被害はない。現在は、設備などの被害状況を確認しており、操業再開の時期は未定である。",
+      "url": "https://edn.itmedia.co.jp/edn/articles/1103/15/news085.html",
+      "language": "ja",
+      "published": "2011-03-15"
+    },
+    {
+      "text": "エプソンは31日、東北地方太平洋沖地震による影響についての最新状況を発表した。",
+      "url": "https://dc.watch.impress.co.jp/docs/news/436297.html",
+      "language": "ja",
+      "published": "2011-03-31"
+    }
+  ],
+  "days_stopped": {
+    "low": 17,
+    "high": 17,
+    "quotes": [
+      {
+        "text": "エプソン酒田事業所および東北エプソン株式会社（いずれも山形県酒田市）は、28日からインクジェットプリンター部品と半導体の一部について生産を再開した。",
+        "url": "https://dc.watch.impress.co.jp/docs/news/436297.html",
+        "language": "ja",
+        "published": "2011-03-31"
+      },
+      {
+        "text": "エプソンは31日、東北地方太平洋沖地震による影響についての最新状況を発表した。",
+        "url": "https://dc.watch.impress.co.jp/docs/news/436297.html",
+        "language": "ja",
+        "published": "2011-03-31"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2011-03-28"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "This covers Epson's Sakata Plant and its unit Tohoku Epson, which the sources always name together. They make chips and inkjet printer parts. Only some of the chips and printer parts were back on 28 March."
+}

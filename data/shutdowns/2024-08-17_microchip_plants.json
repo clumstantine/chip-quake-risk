@@ -1,0 +1,45 @@
+{
+  "id": "2024-08-17_microchip_plants",
+  "plant": "Microchip plants",
+  "company": "Microchip",
+  "country": "Several countries",
+  "event": "2024 Microchip cyberattack",
+  "start": "2024-08-17",
+  "start_precision": "day",
+  "cause": "malware",
+  "evidence": [
+    {
+      "text": "On August 17, 2024, Microchip Technology Incorporated (the \"Company\") detected potentially suspicious activity involving its information technology (\"IT\") systems.",
+      "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705424000153/mchp-20240820.htm",
+      "language": "en",
+      "published": "2024-08-20"
+    },
+    {
+      "text": "As a result of the incident, certain of the Company’s manufacturing facilities are operating at less than normal levels, and the Company’s ability to fulfill orders is currently impacted.",
+      "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705424000153/mchp-20240820.htm",
+      "language": "en",
+      "published": "2024-08-20"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 4,
+    "high": 18,
+    "quotes": [
+      {
+        "text": "The Company has been processing customer orders and shipping products for over a week and a half. Operationally critical IT systems are back online, and we have substantially restored our operations.",
+        "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705424000181/mchp-20240904.htm",
+        "language": "en",
+        "published": "2024-09-04"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "The start is the day the company noticed something suspicious, so the trouble may have begun earlier. The company didn't say which plants, or that any of them stopped completely, only that some ran at less than normal levels. \"Substantially restored\" counts as full here. The date it was reached isn't given: it's after 20 August (day 3), when output was still low, and by 4 September (day 18). The company called it an attack by an unauthorized party, and didn't name any malware in these filings."
+}

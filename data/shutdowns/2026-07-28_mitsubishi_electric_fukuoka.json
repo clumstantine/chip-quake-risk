@@ -1,0 +1,51 @@
+{
+  "id": "2026-07-28_mitsubishi_electric_fukuoka",
+  "plant": "Mitsubishi Electric Fukuoka",
+  "company": "Mitsubishi Electric",
+  "country": "Japan",
+  "event": "2026 Kumamoto earthquake",
+  "start": "2026-07-28",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "28日に熊本県で発生した震度7の地震で、同県内の半導体工場への影響が続いている。",
+      "url": "https://www.nikkei.com/article/DGXZQOUC292RF0Z20C26A7000000/",
+      "language": "ja",
+      "published": "2026-07-29"
+    },
+    {
+      "text": "同社の長崎県と福岡県にあるパワー半導体の組み立て工程の工場では安全が確認され、すでに生産を再開した。",
+      "url": "https://www.nikkei.com/article/DGXZQOUC292RF0Z20C26A7000000/",
+      "language": "ja",
+      "published": "2026-07-29"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "2026年7月29日 12:40(2026年7月29日 18:40更新)",
+        "url": "https://www.nikkei.com/article/DGXZQOUC292RF0Z20C26A7000000/",
+        "language": "ja",
+        "published": "2026-07-29"
+      },
+      {
+        "text": "同社の長崎県と福岡県にあるパワー半導体の組み立て工程の工場では安全が確認され、すでに生産を再開した。",
+        "url": "https://www.nikkei.com/article/DGXZQOUC292RF0Z20C26A7000000/",
+        "language": "ja",
+        "published": "2026-07-29"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "The company's power chip assembly plants in Fukuoka prefecture. The article was updated at 18:40 on 29 July, the day after the quake, and says they were already running again. It gives no hour, so the range covers both days."
+}

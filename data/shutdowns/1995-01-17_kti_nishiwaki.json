@@ -1,0 +1,57 @@
+{
+  "id": "1995-01-17_kti_nishiwaki",
+  "plant": "KTI Nishiwaki",
+  "company": "KTI Semiconductor",
+  "country": "Japan",
+  "event": "1995 Kobe earthquake",
+  "start": "1995-01-17",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "1 9 9 5 年 1 月 1 7 日午前 5 時 4 6 分阪神大震災が 発生した。",
+      "url": "https://jaist.repo.nii.ac.jp/records/2013304",
+      "language": "ja",
+      "published": "1996-10-31"
+    },
+    {
+      "text": "KTIセミコンダクターのある西脇市は，被害の大きかった神戸市内から約50km北に位置するため，建物の被害はまったくなかった。",
+      "url": "https://xtech.nikkei.com/dm/article/FEATURE/20110316/190404/?P=5",
+      "language": "ja",
+      "published": "2011-03-22"
+    },
+    {
+      "text": "付帯設備関係では，地震によって神戸市内にあるホスト・コンピュータがダウンした。",
+      "url": "https://xtech.nikkei.com/dm/article/FEATURE/20110316/190404/?P=5",
+      "language": "ja",
+      "published": "2011-03-22"
+    }
+  ],
+  "days_stopped": {
+    "low": 2,
+    "high": 7,
+    "quotes": [
+      {
+        "text": "この結果，約1週間で全面的に操業を再開できた。",
+        "url": "https://xtech.nikkei.com/dm/article/FEATURE/20110316/190404/?P=5",
+        "language": "ja",
+        "published": "2011-03-22"
+      },
+      {
+        "text": "数日間の操業停止を補う在庫も十分に確保してある。",
+        "url": "https://xtech.nikkei.com/dm/article/FEATURE/20110316/190404/?P=5",
+        "language": "ja",
+        "published": "2011-03-22"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "A DRAM plant owned by Kobe Steel and Texas Instruments. Its president speaks of 'several days' stopped and of a full restart after about a week, so the range covers both. It was then making about 10,000 wafers a month, but he doesn't say whether that was the normal rate. The interview is from January or February 1995 and went online in 2011."
+}

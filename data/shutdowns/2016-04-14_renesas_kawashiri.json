@@ -55,6 +55,20 @@
   },
   "forecasts": [
     {
+      "low": 8,
+      "high": 8,
+      "milestone": "days_stopped",
+      "made_by": "company",
+      "quotes": [
+        {
+          "text": "川尻工場（熊本市南区＝写真）の生産再開日程を２１日に公表するとしていたが、２０日に前倒しして、２２日に再開する方針を示した。",
+          "url": "https://newswitch.jp/p/4422",
+          "language": "ja",
+          "published": "2016-04-22"
+        }
+      ]
+    },
+    {
       "low": 38,
       "high": 38,
       "quotes": [
@@ -70,5 +84,5 @@
     }
   ],
   "checks": [],
-  "notes": ""
+  "notes": "The company gave the restart date on 20 April, two days ahead, and its target for full capacity on 10 May."
 }

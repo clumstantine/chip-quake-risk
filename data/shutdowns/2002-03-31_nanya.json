@@ -1,0 +1,94 @@
+{
+  "id": "2002-03-31_nanya",
+  "plant": "Nanya",
+  "company": "Nanya",
+  "country": "Taiwan",
+  "event": "2002 Hualien earthquake",
+  "start": "2002-03-31",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "said it's accelerating an annual overhaul of its equipment originally scheduled for next week to reduce lost production time and replace damaged parts",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2002/04/02/0000130244",
+      "language": "en",
+      "published": "2002-04-02"
+    },
+    {
+      "text": "\"All the plants are evaluating damage,\" Kau said. \"Even if there's no damage, it takes two or three days to cool down the equipment to inspect it, so we're saving time by pooling together annual maintenance with the repairs.\"",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2002/04/02/0000130244",
+      "language": "en",
+      "published": "2002-04-02"
+    },
+    {
+      "text": "특히 대만의 4대 D램업체인 난야테크놀로지와 윈본드일렉트로닉스, 파워칩 세미컨덕터, 프로모스테크놀로지 등은 지진에 따른 생산라인의 이상으로 최소 1주일 이상 가동차질을 겪은 것으로 드러났다.",
+      "url": "https://www.etnews.com/200204060011",
+      "language": "ko",
+      "published": "2002-04-06"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 5,
+    "high": null,
+    "quotes": [
+      {
+        "text": "한편 D램업체들은 이같은 피해를 만회하기 위해 잇따라 정비작업에 돌입했으며 앞으로 일주일내에 풀가동체제로 복귀할 수 있기 때문에 향후 출하차질은 없을 것이라고 밝혔다.",
+        "url": "https://www.etnews.com/200204060011",
+        "language": "ko",
+        "published": "2002-04-06"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [
+    {
+      "low": 2,
+      "high": null,
+      "quotes": [
+        {
+          "text": "\"All the plants are evaluating damage,\" Kau said. \"Even if there's no damage, it takes two or three days to cool down the equipment to inspect it, so we're saving time by pooling together annual maintenance with the repairs.\"",
+          "url": "https://www.taipeitimes.com/News/biz/archives/2002/04/02/0000130244",
+          "language": "en",
+          "published": "2002-04-02"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    },
+    {
+      "low": 5,
+      "high": 13,
+      "quotes": [
+        {
+          "text": "한편 D램업체들은 이같은 피해를 만회하기 위해 잇따라 정비작업에 돌입했으며 앞으로 일주일내에 풀가동체제로 복귀할 수 있기 때문에 향후 출하차질은 없을 것이라고 밝혔다.",
+          "url": "https://www.etnews.com/200204060011",
+          "language": "ko",
+          "published": "2002-04-06"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    },
+    {
+      "low": 7,
+      "high": null,
+      "quotes": [
+        {
+          "text": "특히 대만의 4대 D램업체인 난야테크놀로지와 윈본드일렉트로닉스, 파워칩 세미컨덕터, 프로모스테크놀로지 등은 지진에 따른 생산라인의 이상으로 최소 1주일 이상 가동차질을 겪은 것으로 드러났다.",
+          "url": "https://www.etnews.com/200204060011",
+          "language": "ko",
+          "published": "2002-04-06"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "press"
+    }
+  ],
+  "checks": [],
+  "notes": "Nanya did its yearly maintenance early, at the same time as the repairs, so part of the lost time was planned. No source says when it restarted. A Korean paper of 6 April (day 6) reported from Taiwan's press that the four big memory makers had been disrupted for at least a week, worse than they had first announced, so it's entered as the press's forecast. The makers themselves said, as a group, that they could be fully running within a week, so full came on day 5 at the earliest. Powerchip put Nanya's loss at as many as 10,000 wafers."
+}

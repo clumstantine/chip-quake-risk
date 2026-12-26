@@ -1,0 +1,39 @@
+{
+  "id": "2012-08-05_stmicroelectronics_malta",
+  "plant": "STMicroelectronics Malta",
+  "company": "STMicroelectronics",
+  "country": "Malta",
+  "event": "2012 Malta plant power cut",
+  "start": "2012-08-05",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "Power was back on at STMicroelectronics at 7.45 p.m. after the factory, which employs hundreds of people, had been without electricity since 5 a.m.",
+      "url": "https://timesofmalta.com/article/stmicroelectronics-without-power.431638",
+      "language": "en",
+      "published": "2012-08-05"
+    }
+  ],
+  "days_stopped": {
+    "low": 0.6,
+    "high": null,
+    "quotes": [
+      {
+        "text": "Power was back on at STMicroelectronics at 7.45 p.m. after the factory, which employs hundreds of people, had been without electricity since 5 a.m.",
+        "url": "https://timesofmalta.com/article/stmicroelectronics-without-power.431638",
+        "language": "en",
+        "published": "2012-08-05"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "The paper gives the hours without electricity (14 hours 45 minutes), not when production restarted, so the plant was down for at least that long. Road works nearby seem to have caused two faults. Sources told the paper that over $1 million in sales was lost."
+}

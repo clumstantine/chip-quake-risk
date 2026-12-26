@@ -1,0 +1,65 @@
+{
+  "id": "1999-09-21_macronix_hsinchu",
+  "plant": "Macronix Hsinchu",
+  "company": "Macronix",
+  "country": "Taiwan",
+  "event": "1999 Chi-Chi earthquake",
+  "start": "1999-09-21",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "Company executives said the Sept. 21 earthquake in Taiwan and the subsequent power supply blackout had forced a suspension of production operations for 10 days and caused a direct loss of about US$10 million.",
+      "url": "https://taipeitimes.com/News/biz/archives/1999/11/15/0000010849",
+      "language": "en",
+      "published": "1999-11-15"
+    },
+    {
+      "text": "But Macronix will not incur an actual loss since it will be compensated by insurance coverage.",
+      "url": "https://taipeitimes.com/News/biz/archives/1999/11/15/0000010849",
+      "language": "en",
+      "published": "1999-11-15"
+    },
+    {
+      "text": "The 28 semiconductor fabs located in the Hsinchu Science Park here remained closed Wednesday morning local time, following the major earthquake that jolted the island early Tuesday.",
+      "url": "https://www.eetimes.com/tour-of-hsinchu-shows-fabs-closed-but-probably-not-seriously-damaged-by-quake",
+      "language": "en",
+      "published": "1999-09-21"
+    }
+  ],
+  "days_stopped": {
+    "low": 10,
+    "high": 10,
+    "quotes": [
+      {
+        "text": "Company executives said the Sept. 21 earthquake in Taiwan and the subsequent power supply blackout had forced a suspension of production operations for 10 days and caused a direct loss of about US$10 million.",
+        "url": "https://taipeitimes.com/News/biz/archives/1999/11/15/0000010849",
+        "language": "en",
+        "published": "1999-11-15"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 10,
+    "high": 10,
+    "quotes": [
+      {
+        "text": "The company said full manufacturing operations had been resumed as of Oct. 1.",
+        "url": "https://taipeitimes.com/News/biz/archives/1999/11/15/0000010849",
+        "language": "en",
+        "published": "1999-11-15"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "1999-10-01"
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "The article gives the same ten days for the whole stop and for the return to full operations, so some lines may have restarted earlier. It covers all of Macronix's fabs in Hsinchu together. A magazine says water pipes broke at its Fab 2, whose cleanroom was back to normal within hours."
+}

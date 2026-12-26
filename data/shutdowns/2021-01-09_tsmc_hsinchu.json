@@ -1,0 +1,59 @@
+{
+  "id": "2021-01-09_tsmc_hsinchu",
+  "plant": "TSMC Hsinchu",
+  "company": "TSMC",
+  "country": "Taiwan",
+  "event": "2021 Hsinchu power cut",
+  "start": "2021-01-09",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "竹科於9日下午1點33分左右無預警爆發大規模電力壓降的跳電事故，半導體大廠紛受影響，台電與竹科管理局、廠商均直指來自聯電力行廠區8吋廠跳電引起",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/3407520",
+      "language": "zh",
+      "published": "2021-01-11"
+    },
+    {
+      "text": "竹科的台積電、世界先進、旺宏、力積電、茂矽、漢磊、環球晶、嘉晶等半導體廠，紛遭波及電力瞬間壓降，造成有些敏感機台當機，花約半天以上的時間調校與復機之外，才恢復正常生產",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/3407520",
+      "language": "zh",
+      "published": "2021-01-11"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "造成有些敏感機台當機",
+        "url": "https://ec.ltn.com.tw/article/breakingnews/3407520",
+        "language": "zh",
+        "published": "2021-01-11"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0.5,
+    "high": 2,
+    "quotes": [
+      {
+        "text": "竹科的台積電、世界先進、旺宏、力積電、茂矽、漢磊、環球晶、嘉晶等半導體廠，紛遭波及電力瞬間壓降，造成有些敏感機台當機，花約半天以上的時間調校與復機之外，才恢復正常生產",
+        "url": "https://ec.ltn.com.tw/article/breakingnews/3407520",
+        "language": "zh",
+        "published": "2021-01-11"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "A fault at UMC's plant nearby made the voltage dip for a moment, and some sensitive tools went down. The paper gives one time for eight companies together, \"about half a day or more\", and doesn't say which of their fabs were hit. All were back to normal when it came out on 11 January (day 2), so the top of the range is 2 days. The companies said production was only slightly affected."
+}

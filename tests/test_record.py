@@ -1,5 +1,7 @@
 """The rules every shutdown record has to follow."""
 
+import csv
+import io
 import json
 from pathlib import Path
 
@@ -184,6 +186,19 @@ def test_a_record_lists_every_quote_once():
     ]
 
 
+def test_a_record_can_be_part_of_a_wider_one_but_not_of_itself():
+    assert shutdown().part_of is None
+    assert shutdown(part_of="2020-01-10_example_chips_taiwan").part_of
+    with pytest.raises(ValidationError, match="part of itself"):
+        shutdown(part_of="2020-01-10_example_fab-1")
+
+
+def test_the_outcomes_table_says_which_rows_are_counted_twice():
+    wide = shutdown(id="2020-01-10_example_chips_taiwan", plant="Example Chips Taiwan")
+    rows = list(csv.DictReader(io.StringIO(outcomes_table([shutdown(part_of=wide.id), wide]))))
+    assert [row["part_of"] for row in rows] == [wide.id, ""]
+
+
 def test_a_misspelt_field_is_an_error_and_not_a_silent_gap():
     with pytest.raises(ValidationError):
         shutdown(days_to_ful=days(9, 9))
@@ -243,6 +258,7 @@ def test_the_outcomes_table_holds_outcomes_and_never_forecasts():
         "days_to_full_low": "30",
         "days_to_full_high": "",
         "days_to_full_measures": "tools running",
+        "part_of": "",
         "person_check": "differs",
         "links": "https://example.com/notice",
     }

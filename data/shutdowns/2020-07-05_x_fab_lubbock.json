@@ -1,0 +1,67 @@
+{
+  "id": "2020-07-05_x_fab_lubbock",
+  "plant": "X-FAB Lubbock",
+  "company": "X-FAB",
+  "country": "United States",
+  "event": "2020 X-FAB ransomware",
+  "part_of": "2020-07-05_x_fab_plants",
+  "start": "2020-07-05",
+  "start_precision": "day",
+  "cause": "malware",
+  "evidence": [
+    {
+      "text": "Production at the X-FAB plant in Lubbock was halted on July 5 due to a ransomware attack on their manufacturing and IT systems.",
+      "url": "https://www.kcbd.com/2020/07/15/ransomware-attack-halts-x-fab-production-lubbock-worldwide",
+      "language": "en",
+      "published": "2020-07-15"
+    },
+    {
+      "text": "KCBD NewsChannel 11 has confirmed that the Lubbock location has not re-opened.",
+      "url": "https://www.kcbd.com/2020/07/15/ransomware-attack-halts-x-fab-production-lubbock-worldwide",
+      "language": "en",
+      "published": "2020-07-15"
+    }
+  ],
+  "days_stopped": {
+    "low": 10,
+    "high": 21,
+    "quotes": [
+      {
+        "text": "KCBD NewsChannel 11 has confirmed that the Lubbock location has not re-opened.",
+        "url": "https://www.kcbd.com/2020/07/15/ransomware-attack-halts-x-fab-production-lubbock-worldwide",
+        "language": "en",
+        "published": "2020-07-15"
+      },
+      {
+        "text": "After two weeks X-FAB was able to resume production at one of its manufacturing sites, all other sites fol-lowed within a week’s time frame.",
+        "url": "https://www.xfab.com/fileadmin/X-FAB/Investor_Relations/Reports/X-FAB_Annual_Report_2020_ENG.pdf",
+        "language": "en",
+        "published": "2021-03-23"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "milestone": "days_stopped",
+      "low": 8,
+      "high": 15,
+      "quotes": [
+        {
+          "text": "All other sites will follow within a week's time frame from now.",
+          "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2020/07/FCBWR127140_20200713.pdf",
+          "language": "en",
+          "published": "2020-07-13"
+        }
+      ],
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Lubbock's own restart date isn't given. The low end is 15 July (day 10), when a local TV station confirmed it was still shut. The high end is from the annual report, which says the first of the six plants restarted after two weeks and all the others within a week of that. A company statement of 27 August 2020 confirms that all six were running by then. X-FAB used the time for a two-week stop it had planned for later that quarter, so the attack alone might have kept the plant shut for less. The page reader's copy of the annual report breaks a word at the end of a line (\"fol-lowed\")."
+}

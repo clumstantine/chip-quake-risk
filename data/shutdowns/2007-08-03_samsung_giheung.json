@@ -16,19 +16,19 @@
     }
   ],
   "days_stopped": {
-    "low": 0.9,
-    "high": 0.9,
+    "low": 0.58,
+    "high": 0.58,
     "quotes": [
       {
-        "text": "3일 오후 2시30분 기흥공장내 변전소 설비 고장으로 발생한 정전 사고로 K2 지역 6개 라인이 멈춘 지 21시간30분 만이다.",
-        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1000294050",
+        "text": "14라인과 S라인은 4일 새벽 4시30분부터, 9라인과 8라인은 오전 8시부터, 7라인과 6라인은 이날 정오부터 가동을 재개했다.",
+        "url": "https://www.etnews.com/200708050008",
         "language": "ko",
-        "published": "2007-08-05"
+        "published": "2007-08-06"
       },
       {
-        "text": "21시간30분. 삼성전자 기흥공장 6개 라인이 정전으로 멈춘 뒤 다시 가동되기까지 걸린 시간이다.",
-        "url": "https://www.joongang.co.kr/article/2816063",
-        "language": "ko",
+        "text": "We resumed operations at two most recent lines early Saturday and all six lines began working at full capacity 12 p.m. Saturday",
+        "url": "https://www.koreatimes.co.kr/business/companies/20070805/samsung-electronics-plant-returns-to-normal",
+        "language": "en",
         "published": "2007-08-05"
       }
     ],
@@ -53,6 +53,18 @@
         "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1000294050",
         "language": "ko",
         "published": "2007-08-05"
+      },
+      {
+        "text": "21시간30분. 삼성전자 기흥공장 6개 라인이 정전으로 멈춘 뒤 다시 가동되기까지 걸린 시간이다.",
+        "url": "https://www.joongang.co.kr/article/2816063",
+        "language": "ko",
+        "published": "2007-08-05"
+      },
+      {
+        "text": "all six lines began working at full capacity 12 p.m. Saturday",
+        "url": "https://www.koreatimes.co.kr/business/companies/20070805/samsung-electronics-plant-returns-to-normal",
+        "language": "en",
+        "published": "2007-08-05"
       }
     ],
     "about": true,
@@ -76,5 +88,5 @@
     }
   ],
   "checks": [],
-  "notes": "Six lines in the K2 area stopped for 21.5 hours. The rest of the site kept running. The company said production was back to normal at noon the next day, but workers told a reporter that it wasn't quite complete yet."
+  "notes": "Six lines in the K2 area stopped at 14:30. Lines 14 and S restarted after 14 hours, lines 8 and 9 after 17.5 hours, and lines 6 and 7 after 21.5 hours. The rest of the site kept running. The company said all six were at full capacity at noon the next day. Its forecast was for the two 300 mm lines only."
 }

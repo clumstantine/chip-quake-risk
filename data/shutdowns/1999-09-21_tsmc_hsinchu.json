@@ -19,15 +19,93 @@
       "url": "https://www.gvm.com.tw/article/6028",
       "language": "zh",
       "published": "1999-11-01"
+    },
+    {
+      "text": "The Sept. 21 quake forced TSMC and many other Taiwan chipmakers to halt production temporarily.",
+      "url": "https://www.taipeitimes.com/News/twbiz/archives/1999/10/23/0000007881",
+      "language": "en",
+      "published": "1999-10-23"
     }
   ],
-  "days_stopped": "Not stated",
-  "days_to_50": "Not stated",
-  "days_to_90": "Not stated",
+  "days_stopped": {
+    "low": 3,
+    "high": 4,
+    "quotes": [
+      {
+        "text": "To the press time, 20 percent of our wafer process equipment has already been released for production.",
+        "url": "https://pr.tsmc.com/english/news/2172",
+        "language": "en",
+        "published": "1999-09-25"
+      },
+      {
+        "text": "當年崇越緊急向海外母廠調貨，協助台積電在約86小時內恢復生產",
+        "url": "https://www.bnext.com.tw/article/89657/quartz-tube",
+        "language": "zh",
+        "published": "2025-12-31"
+      }
+    ],
+    "about": true,
+    "measures": "tools running",
+    "reached": null
+  },
+  "days_to_50": {
+    "low": 5,
+    "high": 6,
+    "quotes": [
+      {
+        "text": "today the Company's equipment recovery has substantially moved up to 70 from yesterday's 50 percent.",
+        "url": "https://pr.tsmc.com/english/news/2175",
+        "language": "en",
+        "published": "1999-09-27"
+      },
+      {
+        "text": "two of our three 8-inch fabs (Fab 3, Fab4) have already seen a 50 percent wafer moves",
+        "url": "https://pr.tsmc.com/english/news/2175",
+        "language": "en",
+        "published": "1999-09-27"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "days_to_90": {
+    "low": 7,
+    "high": 9,
+    "quotes": [
+      {
+        "text": "At press time, 90 percent of the Company's wafer process equipment has already been released for production.",
+        "url": "https://pr.tsmc.com/english/news/2176",
+        "language": "en",
+        "published": "1999-09-28"
+      },
+      {
+        "text": "Meanwhile, TSMC's wafer moves have reached more than 90 percent.",
+        "url": "https://pr.tsmc.com/english/news/2178",
+        "language": "en",
+        "published": "1999-09-30"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
   "days_to_full": {
-    "low": 18,
+    "low": 10,
     "high": 18,
     "quotes": [
+      {
+        "text": "TSMC said it managed to recover in just five days, less than half the 12 days it originally estimated. Full production resumed on Oct. 1.",
+        "url": "https://www.taipeitimes.com/News/twbiz/archives/1999/10/23/0000007881",
+        "language": "en",
+        "published": "1999-10-23"
+      },
+      {
+        "text": "We were fully operational in about 10 days. We originally planned it would take two weeks.",
+        "url": "https://www.taipeitimes.com/News/bizfocus/archives/1999/11/01/0000009018",
+        "language": "en",
+        "published": "1999-11-01"
+      },
       {
         "text": "像台積是在十月九日恢復百分之百的產出。",
         "url": "https://www.gvm.com.tw/article/6028",
@@ -37,9 +115,52 @@
     ],
     "about": false,
     "measures": "output",
-    "reached": "1999-10-09"
+    "reached": null
   },
-  "forecasts": [],
+  "forecasts": [
+    {
+      "low": 6,
+      "high": 12,
+      "quotes": [
+        {
+          "text": "With a stable power supply of 85 percent to be received tomorrow, it is expected that the Company's production lines will gradually resume next week.",
+          "url": "https://pr.tsmc.com/english/news/2171",
+          "language": "en",
+          "published": "1999-09-24"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    },
+    {
+      "low": 90,
+      "high": null,
+      "quotes": [
+        {
+          "text": "原來曾繁城預期台積電必須要花費至少三、四個月才能全部恢復全能生產，但停電後約一周的時間，台積電已有接近八成的機台開始投片",
+          "url": "https://www.businesstoday.com.tw/article/category/183015/post/199910210027/",
+          "language": "zh",
+          "published": "1999-10-21"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    },
+    {
+      "low": 14,
+      "high": 14,
+      "quotes": [
+        {
+          "text": "We were fully operational in about 10 days. We originally planned it would take two weeks.",
+          "url": "https://www.taipeitimes.com/News/bizfocus/archives/1999/11/01/0000009018",
+          "language": "en",
+          "published": "1999-11-01"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
   "checks": [],
-  "notes": "All of TSMC's fabs in Hsinchu. The quake also cut power across the island. The magazine is dated only by month."
+  "notes": "All five of TSMC's fabs in Hsinchu, stopped mainly because the quake cut the power. About 23,000 wafers were scrapped. At noon on 24 September TSMC still expected a restart the next week, by 17:00 on the 25th it had released 20% of its machines for production, and a supplier's account told years later (about 86 hours) falls in between, so the restart is 3 to 4 days. Machines released reached 50% on the 26th, 70% on the 27th, 90% on the 28th, 95% on the 30th and 100% by 22 October, but wafer moves (process steps done) ran a day or two behind, so the ranges for 50% and 90% cover both counts. Sources disagree on full: TSMC people said about 10 days and a newspaper 1 October, but a magazine dated only by month says output was back to 100% on 9 October, and TSMC itself said on 30 September that output would stay below normal for a while. The last two forecasts were retold after the event. The president had first expected at least three or four months, and the power came back sooner than he feared. The Taipei Times says TSMC recovered in five days, not the 12 it first expected, without saying what \"recovered\" means."
 }

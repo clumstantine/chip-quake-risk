@@ -1,0 +1,86 @@
+{
+  "id": "2016-08-31_renesas_kawashiri",
+  "plant": "Renesas Kawashiri",
+  "company": "Renesas",
+  "country": "Japan",
+  "event": "31 August 2016 Kumamoto earthquake",
+  "start": "2016-08-31",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "the earthquake that hit Kumamoto Prefecture and the surrounding areas in Kyushu at 7:46 p.m. on August 31 on Renesas Group",
+      "url": "https://www.renesas.com/en/about/newsroom/update-2-impact-earthquake-kumamoto-prefecture-renesas-electronics-operation-0",
+      "language": "en",
+      "published": "2016-09-01"
+    },
+    {
+      "text": "Since the epicenter of the earthquake was close to the Kawashiri Factory, the emergency safety control system was activated, suspending the material supply for the semiconductor manufacturing and temporarily halting the operation of the factory.",
+      "url": "https://www.renesas.com/en/about/newsroom/update-2-impact-earthquake-kumamoto-prefecture-renesas-electronics-operation-0",
+      "language": "en",
+      "published": "2016-09-01"
+    }
+  ],
+  "days_stopped": {
+    "low": 1,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "Tokyo, Japan, September 1, 2016— Renesas Electronics Corporation today announced an update on the impact of the earthquake",
+        "url": "https://www.renesas.com/en/about/newsroom/update-2-impact-earthquake-kumamoto-prefecture-renesas-electronics-operation-0",
+        "language": "en",
+        "published": "2016-09-01"
+      },
+      {
+        "text": "material supply restarted and production of some of the manufacturing processes resumed this afternoon.",
+        "url": "https://www.renesas.com/en/about/newsroom/update-2-impact-earthquake-kumamoto-prefecture-renesas-electronics-operation-0",
+        "language": "en",
+        "published": "2016-09-01"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2016-09-01"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 2,
+      "high": 2,
+      "quotes": [
+        {
+          "text": "to reach full pre-earthquake production capacity (wafer input base) by around September 2.",
+          "url": "https://www.renesas.com/en/about/newsroom/update-2-impact-earthquake-kumamoto-prefecture-renesas-electronics-operation-0",
+          "language": "en",
+          "published": "2016-09-01"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    },
+    {
+      "low": 2,
+      "high": 2,
+      "quotes": [
+        {
+          "text": "the company today announced that it will complete the restoration as scheduled by September 2 evening.",
+          "url": "https://www.renesas.com/en/about/newsroom/update-3-impact-earthquake-kumamoto-prefecture-renesas-electronics-operation-0",
+          "language": "en",
+          "published": "2016-09-02"
+        },
+        {
+          "text": "計画通り本日2日夜までに復旧を完了する予定です。",
+          "url": "https://www.renesas.com/ja/about/newsroom/update-3-impact-earthquake-kumamoto-prefecture-renesas-electronics-operation-0",
+          "language": "ja",
+          "published": "2016-09-02"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Safety systems cut the supply of materials to the whole plant. The tools weren't badly damaged. Full output is left as not stated on purpose: the last notice, of 2 September, only says the plant would be fully back that evening. No later notice says it was late, so day 2 is likely."
+}

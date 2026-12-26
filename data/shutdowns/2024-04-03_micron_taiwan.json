@@ -25,8 +25,8 @@
   "days_to_50": "Not stated",
   "days_to_90": "Not stated",
   "days_to_full": {
-    "low": 7,
-    "high": null,
+    "low": 8,
+    "high": 84,
     "quotes": [
       {
         "text": "On April 10, 2024, Micron Technology, Inc.",
@@ -39,13 +39,19 @@
         "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465924045952/tm2411566d1_8k.htm",
         "language": "en",
         "published": "2024-04-10"
+      },
+      {
+        "text": "We experienced some operational disruptions after the recent Taiwan earthquake but were able to recover quickly",
+        "url": "https://micron.gcs-web.com/static-files/4550f98c-1054-4847-a929-c17d520a0564",
+        "language": "en",
+        "published": "2024-06-26"
       }
     ],
-    "about": false,
+    "about": true,
     "measures": "output",
     "reached": null
   },
   "forecasts": [],
   "checks": [],
-  "notes": "The company speaks of its fabs in Taiwan together. A research firm said the one in Linkou was hit hardest. I found no later notice that says when full production returned."
+  "notes": "The company speaks of its fabs in Taiwan together. A research firm said the one in Linkou was hit hardest. Micron wasn't at full output on 10 April (day 7), and on 26 June (day 84) it said it had been able to recover quickly, without a date. The word \"quickly\" suggests the early part of that range. TrendForce wrote that Micron was back by 8 April, which Micron's own filing contradicts, so that's left out. Micron put the loss at a mid-single-digit percentage of one quarter's DRAM supply."
 }

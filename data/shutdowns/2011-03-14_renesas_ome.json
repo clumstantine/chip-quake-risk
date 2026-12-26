@@ -1,0 +1,83 @@
+{
+  "id": "2011-03-14_renesas_ome",
+  "plant": "Renesas Ome",
+  "company": "Renesas",
+  "country": "Japan",
+  "event": "2011 Tohoku earthquake",
+  "start": "2011-03-14",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "The Group's offices that will be impacted from the blackout measure and their countermeasure taken on March 14 and 15",
+      "url": "https://www.renesas.com/en/about/newsroom/regarding-impact-march-11-earthquake-renesas-electronics-operations-and-its-response-blackouts",
+      "language": "en",
+      "published": "2011-03-14"
+    },
+    {
+      "text": "Renesas Eastern Japan Semiconductor, Inc., Tokyo Device Division (Back-end line)",
+      "url": "https://www.renesas.com/en/about/newsroom/regarding-impact-march-11-earthquake-renesas-electronics-operations-and-its-response-blackouts",
+      "language": "en",
+      "published": "2011-03-14"
+    },
+    {
+      "text": "今回の地震ではルネサス エレクトロニクス本社を含むグループ国内22拠点のうち、東京デバイス本部を含む8つの拠点で生産を停止していた。",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/1103/17/news094.html",
+      "language": "ja",
+      "published": "2011-03-17"
+    }
+  ],
+  "days_stopped": {
+    "low": 1,
+    "high": 2,
+    "quotes": [
+      {
+        "text": "Restarted its manufacturing during the time when the planned blackout is not implemented, however, only for those products that had been in progress",
+        "url": "https://www.renesas.com/en/about/newsroom/update-3-regarding-impact-march-11-earthquake-renesas-electronics-operations-and-its-response",
+        "language": "en",
+        "published": "2011-03-16"
+      },
+      {
+        "text": "ルネサス東日本セミコンダクタ 東京デバイス本部は地震による被害もなく3月16日の時点ですでに生産を再開しており",
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/1103/23/news098.html",
+        "language": "ja",
+        "published": "2011-03-23"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2011-03-16"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 23,
+    "high": 29,
+    "quotes": [
+      {
+        "text": "have restarted manufacturing during the time when there is no planned blackout being implemented.",
+        "url": "https://renesas.com/en/about/newsroom/update-8-regarding-impact-earthquake-renesas-electronics-operations-and-its-response-blackouts-april",
+        "language": "en",
+        "published": "2011-04-06"
+      },
+      {
+        "text": "Status of Renesas Electronics Group's factories (as of April 12, 2011, 12:00 p.m)",
+        "url": "https://www.renesas.com/en/about/newsroom/update-9-regarding-impact-earthquake-renesas-electronics-operations-april-12-2011",
+        "language": "en",
+        "published": "2011-04-12"
+      },
+      {
+        "text": "The three back-end manufacturing sites, Renesas High Components, Inc., Renesas Northern Japan Semiconductor, Inc., Yonezawa Factory and Renesas Eastern Japan Semiconductor, Tokyo Device Division, have resumed normal production.",
+        "url": "https://www.renesas.com/en/about/newsroom/update-9-regarding-impact-earthquake-renesas-electronics-operations-april-12-2011",
+        "language": "en",
+        "published": "2011-04-12"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "The Tokyo Device Division of Renesas Eastern Japan Semiconductor, which packages and tests chips. The quake didn't damage it: it closed from the afternoon of 14 March because of the rolling blackouts that followed. By 16 March it was finishing chips already in progress while the power was on."
+}

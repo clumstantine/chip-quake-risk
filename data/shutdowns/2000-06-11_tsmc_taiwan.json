@@ -1,0 +1,71 @@
+{
+  "id": "2000-06-11_tsmc_taiwan",
+  "plant": "TSMC Taiwan",
+  "company": "TSMC",
+  "country": "Taiwan",
+  "event": "2000 Nantou earthquake",
+  "start": "2000-06-11",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "Although there was lessthan half day’s loss of wafer moves from the initial report, normal production hasresumed in all fabs.",
+      "url": "https://www.electronicsweekly.com/news/archived/resources-archived/earthquake-shakes-taiwan-minimal-damage-reported-at-2000-06/",
+      "language": "en",
+      "published": "2000-06-13"
+    },
+    {
+      "text": "On Sunday, a 6.7-magnitude temblor shook the same area at 2:23 a.m., injuring 36 peopleand causing two people to die of heart attacks, the AP reported.",
+      "url": "https://www.electronicsweekly.com/news/archived/resources-archived/earthquake-shakes-taiwan-minimal-damage-reported-at-2000-06/",
+      "language": "en",
+      "published": "2000-06-13"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0.5,
+    "quotes": [
+      {
+        "text": "Although there was lessthan half day’s loss of wafer moves from the initial report, normal production hasresumed in all fabs.",
+        "url": "https://www.electronicsweekly.com/news/archived/resources-archived/earthquake-shakes-taiwan-minimal-damage-reported-at-2000-06/",
+        "language": "en",
+        "published": "2000-06-13"
+      },
+      {
+        "text": "On Sunday, a 6.7-magnitude temblor shook the same area at 2:23 a.m., injuring 36 peopleand causing two people to die of heart attacks, the AP reported.",
+        "url": "https://www.electronicsweekly.com/news/archived/resources-archived/earthquake-shakes-taiwan-minimal-damage-reported-at-2000-06/",
+        "language": "en",
+        "published": "2000-06-13"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "Although there was lessthan half day’s loss of wafer moves from the initial report, normal production hasresumed in all fabs.",
+        "url": "https://www.electronicsweekly.com/news/archived/resources-archived/earthquake-shakes-taiwan-minimal-damage-reported-at-2000-06/",
+        "language": "en",
+        "published": "2000-06-13"
+      },
+      {
+        "text": "On Sunday, a 6.7-magnitude temblor shook the same area at 2:23 a.m., injuring 36 peopleand causing two people to die of heart attacks, the AP reported.",
+        "url": "https://www.electronicsweekly.com/news/archived/resources-archived/earthquake-shakes-taiwan-minimal-damage-reported-at-2000-06/",
+        "language": "en",
+        "published": "2000-06-13"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "All of TSMC's fabs in Taiwan. The power stayed on. The same article also says that production continued as normal, so perhaps only some machines paused. TSMC measured the loss in wafer moves (process steps done), and spoke on the day of the quake, so \"normal production\" is counted as within a day."
+}

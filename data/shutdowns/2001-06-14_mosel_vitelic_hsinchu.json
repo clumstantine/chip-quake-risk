@@ -1,0 +1,45 @@
+{
+  "id": "2001-06-14_mosel_vitelic_hsinchu",
+  "plant": "Mosel Vitelic Hsinchu",
+  "company": "Mosel Vitelic",
+  "country": "Taiwan",
+  "event": "2001 Yilan earthquake",
+  "start": "2001-06-14",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "According to Mosel vice president Thomas Chang, the company slowed production after some machines automatically shut down for a few hours in a programmed safety response to the quake.",
+      "url": "https://www.eetimes.com/another-powerful-earthquake-rattles-taiwan/",
+      "language": "en",
+      "published": "2001-06-14"
+    },
+    {
+      "text": "A pair of earthquakes measuring 6.3 and 6.2 on the Richter scale shook Taiwan Wednesday night and Thursday morning, according to Taiwan's Central Weather Bureau.",
+      "url": "https://www.eetimes.com/another-powerful-earthquake-rattles-taiwan/",
+      "language": "en",
+      "published": "2001-06-14"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "According to Mosel vice president Thomas Chang, the company slowed production after some machines automatically shut down for a few hours in a programmed safety response to the quake.",
+        "url": "https://www.eetimes.com/another-powerful-earthquake-rattles-taiwan/",
+        "language": "en",
+        "published": "2001-06-14"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "Only some machines stopped, for a few hours, so this is 0. The loss was put at about US$200,000, with no late deliveries expected."
+}

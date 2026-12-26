@@ -1,0 +1,59 @@
+{
+  "id": "1999-09-21_ase_taiwan",
+  "plant": "ASE Taiwan",
+  "company": "ASE",
+  "country": "Taiwan",
+  "event": "1999 Chi-Chi earthquake",
+  "start": "1999-09-21",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "Recalling experience from the 921 earthquake that shook central Taiwan nine years ago, sources at Advanced Semiconductor Engineering (ASE) indicated that company operations were only affected for one day.",
+      "url": "http://hitechtaiwan.blogspot.com/2008/05/effect-of-sichuan-earthquake.html",
+      "language": "en",
+      "published": "2008-05-14"
+    },
+    {
+      "text": "当初中国台湾921南投大地震时，日月光只停工一天随即恢复",
+      "url": "http://www.taiwan.cn/jm/cjfx/it/200805/t20080521_644494.htm",
+      "language": "zh",
+      "published": "2008-05-21"
+    }
+  ],
+  "days_stopped": {
+    "low": 1,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "当初中国台湾921南投大地震时，日月光只停工一天随即恢复",
+        "url": "http://www.taiwan.cn/jm/cjfx/it/200805/t20080521_644494.htm",
+        "language": "zh",
+        "published": "2008-05-21"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 1,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "Recalling experience from the 921 earthquake that shook central Taiwan nine years ago, sources at Advanced Semiconductor Engineering (ASE) indicated that company operations were only affected for one day.",
+        "url": "http://hitechtaiwan.blogspot.com/2008/05/effect-of-sichuan-earthquake.html",
+        "language": "en",
+        "published": "2008-05-14"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "Chip assembly and test, not a wafer fab. Both sources are weak: they're from May 2008, when Taiwanese packaging firms were asked about the Sichuan quake and looked back nine years. The first is a blog that quotes unnamed people at ASE. The second is a newspaper that quotes an unnamed person at a Taiwanese packaging firm: ASE \"stopped work for only one day, then recovered\". Neither says which plants. ASE's sister company ASE Test said at the time that its plant in Kaohsiung hadn't stopped."
+}

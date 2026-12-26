@@ -1,0 +1,45 @@
+{
+  "id": "2021-09-13_bosch_dresden",
+  "plant": "Bosch Dresden",
+  "company": "Bosch",
+  "country": "Germany",
+  "event": "2021 Dresden power cut",
+  "start": "2021-09-13",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "Infineon Technologies AG and Robert Bosch GmbH were forced to halt key chip factories in Germany after a power failure",
+      "url": "https://uk.finance.yahoo.com/news/stray-balloon-triggers-chip-making-131923081.html",
+      "language": "en",
+      "published": "2021-09-16"
+    },
+    {
+      "text": "德國德勒斯登 (Dresden) 在當地時間本週一 (13日) 下午發生大規模停電的情況",
+      "url": "https://finance.technews.tw/2021/09/16/large-scale-power-outage-in-dresden-germany-recently/",
+      "language": "zh",
+      "published": "2021-09-16"
+    }
+  ],
+  "days_stopped": {
+    "low": 0.01,
+    "high": 0.17,
+    "quotes": [
+      {
+        "text": "While Bosch managed to restart operations by late afternoon on Monday, the company said it's still assessing the damage at its 1 billion-euro ($1.2 billion) factory.",
+        "url": "https://uk.finance.yahoo.com/news/stray-balloon-triggers-chip-making-131923081.html",
+        "language": "en",
+        "published": "2021-09-16"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": "2021-09-13"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "The power went at about 2 p.m. and Bosch restarted by late afternoon the same day. The range is worked out from those words: at least the 20 minutes of the power cut, and at most until about 6 p.m. The fab was newly completed. Three days later the company was still assessing the damage."
+}

@@ -1,0 +1,45 @@
+{
+  "id": "2025-11-25_renesas_kawashiri",
+  "plant": "Renesas Kawashiri",
+  "company": "Renesas",
+  "country": "Japan",
+  "event": "25 November 2025 Kumamoto earthquake",
+  "start": "2025-11-25",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "に熊本県阿蘇地方を震源地とする最大震度 5強の地震が発生しました。",
+      "url": "https://www.renesas.com/ja/about/newsroom/impact-november-25-earthquake-aso-region-kumamoto-prefecture-renesas-operations-0",
+      "language": "ja",
+      "published": "2025-11-26"
+    },
+    {
+      "text": "当社グループ拠点として、震源地付近には、川尻工場（熊本県熊本市）、錦工場（熊本県錦町）、大分工場（大分県中津市）がありますが、建屋や用役および生産設備には被害は見られず、工場の操業を継続しております。",
+      "url": "https://www.renesas.com/ja/about/newsroom/impact-november-25-earthquake-aso-region-kumamoto-prefecture-renesas-operations-0",
+      "language": "ja",
+      "published": "2025-11-26"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "川尻工場で、一部生産設備が停止しましたが、生産への影響はありません。",
+        "url": "https://www.renesas.com/ja/about/newsroom/impact-november-25-earthquake-aso-region-kumamoto-prefecture-renesas-operations-0",
+        "language": "ja",
+        "published": "2025-11-26"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "Only some machines stopped, so the days stopped are 0. Renesas said the plant kept running and production wasn't affected. It doesn't say when the last machines were back."
+}

@@ -1,0 +1,45 @@
+{
+  "id": "2007-07-16_sanyo_niigata",
+  "plant": "Sanyo Niigata",
+  "company": "Sanyo",
+  "country": "Japan",
+  "event": "2007 Chuetsu-oki earthquake",
+  "start": "2007-07-16",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "Sanyo Electric Co. Ltd. has restarted chip production at a factory that automatically stopped when a powerful earthquake hit on Monday.",
+      "url": "https://www.computerworld.com/article/1475377/sanyo-restarts-chip-plant-after-earthquake.html",
+      "language": "en",
+      "published": "2007-07-18"
+    },
+    {
+      "text": "The factory in Ojiya, Niigata prefecture, was heavily damaged in 2004 when another powerful earthquake hit the same area, but it escaped this time without serious problems.",
+      "url": "https://www.computerworld.com/article/1475377/sanyo-restarts-chip-plant-after-earthquake.html",
+      "language": "en",
+      "published": "2007-07-18"
+    }
+  ],
+  "days_stopped": {
+    "low": 1,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "Operations at the plant, which makes semiconductor chips for various consumer electronics devices, resumed on Tuesday, Sanyo said.",
+        "url": "https://www.computerworld.com/article/1475377/sanyo-restarts-chip-plant-after-earthquake.html",
+        "language": "en",
+        "published": "2007-07-18"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2007-07-17"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "The plant stopped by itself when the quake hit on Monday 16 July, and Sanyo reported no serious damage. The source doesn't say when output was back to normal."
+}

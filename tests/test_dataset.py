@@ -55,6 +55,16 @@ def test_a_plant_either_stopped_or_kept_running(records, kept_running):
     assert [plant for plant, times in ran.items() if times > 1 or plant in stopped] == []
 
 
+def test_a_record_inside_a_wider_one_points_to_it(records):
+    """Otherwise, one fab would count twice: on its own, and again in its company's record."""
+    by_id = {record.id: record for record in records}
+    for record in records:
+        if record.part_of:
+            wide = by_id[record.part_of]
+            assert (wide.event, wide.company) == (record.event, record.company), record.id
+            assert wide.part_of is None, record.id
+
+
 def test_a_disaster_has_one_date_and_cause_everywhere(records, kept_running):
     """Plants that stopped in the same disaster can stop on different days, but not months apart."""
     days = {}

@@ -1,0 +1,83 @@
+{
+  "id": "2011-03-11_renesas_kofu",
+  "plant": "Renesas Kofu",
+  "company": "Renesas",
+  "country": "Japan",
+  "event": "2011 Tohoku earthquake",
+  "start": "2011-03-11",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "the impact of the earthquake in northern Japan on March 11",
+      "url": "https://www.renesas.com/en/about/newsroom/regarding-impact-march-11-earthquake-renesas-electronics-operations-and-its-response-blackouts",
+      "language": "en",
+      "published": "2011-03-14"
+    },
+    {
+      "text": "The Group has confirmed that seven out of 22 of its factories in Japan have temporarily shut down production.",
+      "url": "https://www.renesas.com/en/about/newsroom/regarding-impact-march-11-earthquake-renesas-electronics-operations-and-its-response-blackouts",
+      "language": "en",
+      "published": "2011-03-14"
+    },
+    {
+      "text": "Renesas Electronics, Kofu Factory (Front-end line)",
+      "url": "https://www.renesas.com/en/about/newsroom/regarding-impact-march-11-earthquake-renesas-electronics-operations-and-its-response-blackouts",
+      "language": "en",
+      "published": "2011-03-14"
+    }
+  ],
+  "days_stopped": {
+    "low": 14,
+    "high": 26,
+    "quotes": [
+      {
+        "text": "Resumed wafer test process on March 25 and backside grinding process on April 6, as these operations can be scheduled even though outages are anticipated. (April 7)",
+        "url": "https://www.semiconportal.com/en/quake/",
+        "language": "en",
+        "published": "2011-04-26"
+      },
+      {
+        "text": "Status of Renesas Electronics Group's factories (as of April 6, 2011, 12:00 p.m)",
+        "url": "https://renesas.com/en/about/newsroom/update-8-regarding-impact-earthquake-renesas-electronics-operations-and-its-response-blackouts-april",
+        "language": "en",
+        "published": "2011-04-06"
+      },
+      {
+        "text": "Restarted its manufacturing at part of its processes when there is no planned blackout being implemented",
+        "url": "https://renesas.com/en/about/newsroom/update-8-regarding-impact-earthquake-renesas-electronics-operations-and-its-response-blackouts-april",
+        "language": "en",
+        "published": "2011-04-06"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 28,
+    "high": 33,
+    "quotes": [
+      {
+        "text": "Restarted its manufacturing from April 9.",
+        "url": "https://www.renesas.com/en/about/newsroom/update-9-regarding-impact-earthquake-renesas-electronics-operations-april-12-2011",
+        "language": "en",
+        "published": "2011-04-12"
+      },
+      {
+        "text": "高崎工場と甲府工場については、4月8日に生産を再開しており、現在、フル稼働の状態に戻っている。",
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/1104/13/news072.html",
+        "language": "ja",
+        "published": "2011-04-13"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "A wafer plant for power and analogue chips in Kai, Yamanashi. The building and the equipment were partly damaged, and rolling blackouts kept it from starting up. Semiconductor Portal says wafer testing resumed on 25 March (day 14), between the blackouts. The company still described the plant as waiting for the blackouts to end on 28 March, and by 6 April some steps ran, so the range covers both. The company itself dates the restart to 9 April (day 29), and EE Times Japan to 8 April."
+}

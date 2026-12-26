@@ -1,0 +1,66 @@
+{
+  "id": "2022-03-23_psmc_taiwan",
+  "plant": "PSMC Taiwan",
+  "company": "PSMC",
+  "country": "Taiwan",
+  "event": "23 March 2022 Hualien earthquake",
+  "start": "2022-03-23",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "凌晨1時41分發生芮氏規模6.6地震，震央在花蓮縣政府南方62.6公里，位於花蓮近海。",
+      "url": "https://www.cna.com.tw/news/afe/202203230033.aspx",
+      "language": "zh",
+      "published": "2022-03-23"
+    },
+    {
+      "text": "晶圓代工廠力積電表示，有若干機台因地震自動暫停",
+      "url": "https://www.cna.com.tw/news/afe/202203230033.aspx",
+      "language": "zh",
+      "published": "2022-03-23"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "有若干機台因地震自動暫停，已陸續回線生產",
+        "url": "https://www.cna.com.tw/news/afe/202203230033.aspx",
+        "language": "zh",
+        "published": "2022-03-23"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 0,
+      "high": 0.43,
+      "quotes": [
+        {
+          "text": "已陸續回線生產，預計今天中午前完全恢復正常。",
+          "url": "https://www.cna.com.tw/news/afe/202203230033.aspx",
+          "language": "zh",
+          "published": "2022-03-23"
+        },
+        {
+          "text": "凌晨1時41分發生芮氏規模6.6地震，震央在花蓮縣政府南方62.6公里，位於花蓮近海。",
+          "url": "https://www.cna.com.tw/news/afe/202203230033.aspx",
+          "language": "zh",
+          "published": "2022-03-23"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Only some machines paused, and they were coming back the same morning. PSMC said the stop cost 2 to 3 hours of capacity, which is lost output and not a recovery time. The forecast of noon is counted from the quake at 1:41, and no source here says whether PSMC met it."
+}

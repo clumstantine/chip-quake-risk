@@ -1,0 +1,106 @@
+{
+  "id": "2008-05-12_intel_chengdu",
+  "plant": "Intel Chengdu",
+  "company": "Intel",
+  "country": "China",
+  "event": "2008 Wenchuan earthquake",
+  "start": "2008-05-12",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "Intel spokesman Chuck Mulloy confirmed with Electronic News that the company halted production at its test and assembly plant in Chengdu after the quake hit.",
+      "url": "https://www.edn.com/china-earthquake-impact-on-intel-plant-appears-to-be-superficial/",
+      "language": "en",
+      "published": "2008-05-14"
+    },
+    {
+      "text": "此前的12日，这家巨头在成都的封测厂暂时停产",
+      "url": "http://www.taiwan.cn/jm/cjfx/it/200805/t20080515_641183.htm",
+      "language": "zh",
+      "published": "2008-05-15"
+    },
+    {
+      "text": "Intel Corp said Tuesday it has reopened its chip assembly and test facility in Chengdu, China, a site 55 miles from the epicenter of the massive earthquake that rattled Sichuan province on May 12.",
+      "url": "https://www.legitreviews.com/intels-chengdu-plant-reopens-after-china-quake_4814",
+      "language": "en",
+      "published": "2008-05-20"
+    }
+  ],
+  "days_stopped": {
+    "low": 6,
+    "high": 6,
+    "quotes": [
+      {
+        "text": "Mulloy said the company started powering up the plant and checking its machinery on Friday and output resumed Sunday.",
+        "url": "https://www.legitreviews.com/intels-chengdu-plant-reopens-after-china-quake_4814",
+        "language": "en",
+        "published": "2008-05-20"
+      }
+    ],
+    "about": false,
+    "measures": "output",
+    "reached": "2008-05-18"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 8,
+    "high": null,
+    "quotes": [
+      {
+        "text": "“We are ramping it up as fast as we can,” Intel spokesman Chuck Mulloy said, without giving an estimate on when the facility would return to full capacity.",
+        "url": "https://www.legitreviews.com/intels-chengdu-plant-reopens-after-china-quake_4814",
+        "language": "en",
+        "published": "2008-05-20"
+      },
+      {
+        "text": "By Nathan Kirsch • May 20, 2008",
+        "url": "https://www.legitreviews.com/intels-chengdu-plant-reopens-after-china-quake_4814",
+        "language": "en",
+        "published": "2008-05-20"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [
+    {
+      "low": 2,
+      "high": 7,
+      "quotes": [
+        {
+          "text": "“Intel may take a few days to a week to resume production, lower than some initial expectations of around 2 weeks of disruption,” said Tim Luke, an analyst with Lehman Brothers Inc., in a research report.",
+          "url": "https://www.eetimes.com/china-earthquake-halts-some-high-tech-production/",
+          "language": "en",
+          "published": "2008-05-13"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "analyst"
+    },
+    {
+      "low": 4,
+      "high": null,
+      "quotes": [
+        {
+          "text": "We will begin the process of restarting [production] on Friday.",
+          "url": "https://www.edn.com/china-earthquake-impact-on-intel-plant-appears-to-be-superficial/",
+          "language": "en",
+          "published": "2008-05-14"
+        },
+        {
+          "text": "May 14, 2008 by Suzanne Deffree",
+          "url": "https://www.edn.com/china-earthquake-impact-on-intel-plant-appears-to-be-superficial/",
+          "language": "en",
+          "published": "2008-05-14"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "A chip assembly and test plant, not a wafer fab. Intel evacuated it and cut its own power and water, and found only cosmetic damage. Output resumed on Sunday 18 May. On 20 May (day 8) Intel was still ramping up and gave no date for full capacity, so full is only 'at least 8'. The company's forecast of 14 May was to begin the process of restarting on Friday, which was 16 May."
+}

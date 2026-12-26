@@ -1,0 +1,71 @@
+{
+  "id": "2020-07-05_x_fab_plants",
+  "plant": "X-FAB plants",
+  "company": "X-FAB",
+  "country": "Several countries",
+  "event": "2020 X-FAB ransomware",
+  "start": "2020-07-05",
+  "start_precision": "day",
+  "cause": "malware",
+  "evidence": [
+    {
+      "text": "On July 5, 2020, X-FAB Group was the target of a cyber security attack.",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2020/07/FCBWR126928_20200706.pdf",
+      "language": "en",
+      "published": "2020-07-06"
+    },
+    {
+      "text": "As an additional preventive measure, production at all six manufacturing sites has been stopped.",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2020/07/FCBWR126928_20200706.pdf",
+      "language": "en",
+      "published": "2020-07-06"
+    },
+    {
+      "text": "Investigations meanwhile revealed that it was a so-called Maze ransomware attack.",
+      "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2020/07/FCBWR127140_20200713.pdf",
+      "language": "en",
+      "published": "2020-07-13"
+    }
+  ],
+  "days_stopped": {
+    "low": 7,
+    "high": 14,
+    "quotes": [
+      {
+        "text": "X-FAB Group, whose IT systems and production lines were stopped to prevent damage following the cyber attack on July 5, resumed production at one of its manufacturing sites.",
+        "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2020/07/FCBWR127140_20200713.pdf",
+        "language": "en",
+        "published": "2020-07-13"
+      },
+      {
+        "text": "After two weeks X-FAB was able to resume production at one of its manufacturing sites",
+        "url": "https://www.xfab.com/fileadmin/X-FAB/Investor_Relations/Reports/X-FAB_Annual_Report_2020_ENG.pdf",
+        "language": "en",
+        "published": "2021-03-23"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 8,
+    "high": null,
+    "quotes": [
+      {
+        "text": "X-FAB Group, whose IT systems and production lines were stopped to prevent damage following the cyber attack on July 5, resumed production at one of its manufacturing sites.",
+        "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2020/07/FCBWR127140_20200713.pdf",
+        "language": "en",
+        "published": "2020-07-13"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "All six plants stopped: Erfurt, Dresden and Itzehoe in Germany, Corbeil-Essonnes in France, Kuching in Malaysia and Lubbock in the US. The days are until the first one restarted, and the company's two accounts differ: on 13 July (day 8) it said one was already running, but its annual report says that took two weeks and the others followed within a week after that. The low end, 7, is from a German newspaper, where the company's spokeswoman said the French plant was first, after a good week. X-FAB used the time for a two-week stop it had planned for later that quarter, so the attack alone might have kept the plants shut for less. Only one plant was running on 13 July, so full is at least 8 days, and no page says when all six were back to normal output."
+}

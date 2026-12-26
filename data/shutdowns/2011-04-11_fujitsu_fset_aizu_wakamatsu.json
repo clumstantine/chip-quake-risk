@@ -1,0 +1,80 @@
+{
+  "id": "2011-04-11_fujitsu_fset_aizu_wakamatsu",
+  "plant": "Fujitsu FSET Aizu-Wakamatsu",
+  "company": "Fujitsu",
+  "country": "Japan",
+  "event": "11 April 2011 Fukushima earthquake",
+  "start": "2011-04-11",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "3月28日から一部で操業再開した後、4月11日夕方に福島県浜通りで発生した地震により操業を停止したが、4月14日から一部操業を開始。",
+      "url": "https://info.archives.global.fujitsu/jp/news/2011/04/14.html",
+      "language": "ja",
+      "published": "2011-04-14"
+    },
+    {
+      "text": "3月11日の東日本大震災、および4月7日と11日の余震の発生により、半導体製造子会社である富士通セミコンダクターグループの製造5工場が被害を受けましたが、岩手工場（岩手県胆沢郡金ケ崎町）は4月18日に、富士通セミコンダクターテクノロジ（FSET）本社工場（福島県会津若松市）は本日、それぞれ復旧しました。",
+      "url": "https://info.archives.global.fujitsu/jp/news/2011/04/20-1.html",
+      "language": "ja",
+      "published": "2011-04-20"
+    }
+  ],
+  "days_stopped": {
+    "low": 3,
+    "high": 3,
+    "quotes": [
+      {
+        "text": "3月28日から一部で操業再開した後、4月11日夕方に福島県浜通りで発生した地震により操業を停止したが、4月14日から一部操業を開始。",
+        "url": "https://info.archives.global.fujitsu/jp/news/2011/04/14.html",
+        "language": "ja",
+        "published": "2011-04-14"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2011-04-14"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 9,
+    "high": 9,
+    "quotes": [
+      {
+        "text": "富士通セミコンダクターの主力3工場の1つである岩手工場（岩手県胆沢郡金ケ崎町）（図1）が2011年4月18日に通常操業（100％ウエハー投入の状態）を再開したのに続き、グループ会社でロジックLSIとフラッシュメモリの半導体前工程を担当する富士通セミコンダクターテクノロジ本社工場（福島県会津若松市）も20日に通常操業を再開した。",
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/1104/20/news106.html",
+        "language": "ja",
+        "published": "2011-04-20"
+      },
+      {
+        "text": "3月11日の東日本大震災、および4月7日と11日の余震の発生により、半導体製造子会社である富士通セミコンダクターグループの製造5工場が被害を受けましたが、岩手工場（岩手県胆沢郡金ケ崎町）は4月18日に、富士通セミコンダクターテクノロジ（FSET）本社工場（福島県会津若松市）は本日、それぞれ復旧しました。",
+        "url": "https://info.archives.global.fujitsu/jp/news/2011/04/20-1.html",
+        "language": "ja",
+        "published": "2011-04-20"
+      }
+    ],
+    "about": false,
+    "measures": "wafer starts",
+    "reached": "2011-04-20"
+  },
+  "forecasts": [
+    {
+      "low": 9,
+      "high": 9,
+      "quotes": [
+        {
+          "text": "4月20日を目途に生産能力100％復旧見込み。",
+          "url": "https://info.archives.global.fujitsu/jp/news/2011/04/14.html",
+          "language": "ja",
+          "published": "2011-04-14"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Fujitsu Semiconductor Technology's wafer plant for logic and flash memory, only partly running again since 28 March after the quake of 11 March. Full means that 100% of its normal wafers were going in. Shipments were back to full by 9 June, which is counted in the record for 11 March."
+}

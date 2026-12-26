@@ -1,0 +1,45 @@
+{
+  "id": "2004-10-23_nec_yamagata",
+  "plant": "NEC Yamagata",
+  "company": "NEC Electronics",
+  "country": "Japan",
+  "event": "2004 Chuetsu earthquake",
+  "start": "2004-10-23",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "NEC Electronics Inc. restarted production at its Yamagata, Japan, factory on Monday evening after a series of strong earthquakes over the weekend halted manufacturing.",
+      "url": "https://www.infoworld.com/article/2227738/nec-restarts-factory-after-earthquake.html",
+      "language": "en",
+      "published": "2004-10-26"
+    },
+    {
+      "text": "Production stopped Saturday evening when the first earthquake struck at 5:56 p.m. local time.",
+      "url": "https://www.infoworld.com/article/2227738/nec-restarts-factory-after-earthquake.html",
+      "language": "en",
+      "published": "2004-10-26"
+    }
+  ],
+  "days_stopped": {
+    "low": 1,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "Production resumed on Sunday but stopped early on Monday when another strong earthquake shook the area, before resuming again on Monday evening",
+        "url": "https://www.infoworld.com/article/2227738/nec-restarts-factory-after-earthquake.html",
+        "language": "en",
+        "published": "2004-10-26"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2004-10-24"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "It restarted on Sunday 24 October. An aftershock stopped it again early on Monday 25 October, and it was running again that evening, two days after the first quake."
+}

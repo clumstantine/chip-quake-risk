@@ -1,0 +1,57 @@
+{
+  "id": "2024-01-01_tpsco_uozu",
+  "plant": "TPSCo Uozu",
+  "company": "Tower Semiconductor",
+  "country": "Japan",
+  "event": "2024 Noto earthquake",
+  "start": "2024-01-01",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "Tower Semiconductorが51％の所有権を持つTPSCo(タワー パートナーズ セミコンダクター)の魚津工場(300mm)および砺波工場(200mm)",
+      "url": "https://news.mynavi.jp/techplus/article/20240105-2857562",
+      "language": "ja",
+      "published": "2024-01-05"
+    },
+    {
+      "text": "On January 1, 2024, an earthquake hit Japan in a neighboring vicinity to the location of TPSCo’s facilities.",
+      "url": "https://www.sec.gov/Archives/edgar/data/928876/000117891324000772/R27.htm",
+      "language": "en",
+      "published": "2024-02-29"
+    },
+    {
+      "text": "It did suffer tools damage and scrap of some percentage of work in progress at both factories, as well as cessation of operations.",
+      "url": "https://www.sec.gov/Archives/edgar/data/928876/000117891324000527/exhibit_99-1.htm",
+      "language": "en",
+      "published": "2024-02-14"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 21,
+    "high": 44,
+    "quotes": [
+      {
+        "text": "By the fourth week of January, beginning of February, both factories were up and running as if there had been no impact, other than the fact that the work in progress became nonlinear",
+        "url": "https://stockanalysis.com/stocks/tsem/transcripts/189107-j-p-morgan-52nd-annual-global-technology-media-and-communications-conference/",
+        "language": "en",
+        "published": "2024-05-20"
+      },
+      {
+        "text": "have recovered both factories to full operation with start levels currently to the levels set in the annual plan.",
+        "url": "https://www.sec.gov/Archives/edgar/data/928876/000117891324000527/exhibit_99-1.htm",
+        "language": "en",
+        "published": "2024-02-14"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "This is the 300 mm fab. Tower's chief executive spoke about both of its Japanese fabs, Uozu and Tonami, at once, so both records rest on the same words. He said chips in progress took longer to flow as usual. The first restart has no date: Tower says only that the fabs were running again \"after several weeks\", and that use of both suffered somewhat, most of all in the first three weeks of January. On 2 January it had said there was \"no impact on operations\", which its later reports contradict."
+}

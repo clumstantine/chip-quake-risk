@@ -1,0 +1,60 @@
+{
+  "id": "2003-05-26_fujitsu_iwate",
+  "plant": "Fujitsu Iwate",
+  "company": "Fujitsu",
+  "country": "Japan",
+  "event": "26 May 2003 Miyagi earthquake",
+  "start": "2003-05-26",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "The earthquake struck Tohoku district on Monday (May 26) where major electronics manufacturers such as Amkor, Fujitsu, Motorola, NEC and Toshiba have operations. All production was suspended immediately after the earthquake.",
+      "url": "https://www.eetimes.com/fabs-quickly-recovering-from-japan-earthquake/",
+      "language": "en",
+      "published": "2003-05-30"
+    }
+  ],
+  "days_stopped": {
+    "low": 4,
+    "high": null,
+    "quotes": [
+      {
+        "text": "Fujitsu said renovation of the clean room is scheduled to be completed by June 2, and production is expected to resume shortly thereafter.",
+        "url": "https://www.eetimes.com/fabs-quickly-recovering-from-japan-earthquake/",
+        "language": "en",
+        "published": "2003-05-30"
+      },
+      {
+        "text": "The earthquake struck Tohoku district on Monday (May 26) where major electronics manufacturers such as Amkor, Fujitsu, Motorola, NEC and Toshiba have operations. All production was suspended immediately after the earthquake.",
+        "url": "https://www.eetimes.com/fabs-quickly-recovering-from-japan-earthquake/",
+        "language": "en",
+        "published": "2003-05-30"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 7,
+      "high": null,
+      "quotes": [
+        {
+          "text": "Fujitsu said renovation of the clean room is scheduled to be completed by June 2, and production is expected to resume shortly thereafter.",
+          "url": "https://www.eetimes.com/fabs-quickly-recovering-from-japan-earthquake/",
+          "language": "en",
+          "published": "2003-05-30"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "It was still stopped on 30 May (day 4), when the article came out. Production was to restart 'shortly' after 2 June, so the forecast has no high end either. No page found gives the day it restarted."
+}

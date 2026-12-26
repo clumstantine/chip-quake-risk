@@ -1,0 +1,60 @@
+{
+  "id": "2024-08-13_nanya",
+  "plant": "Nanya",
+  "company": "Nanya",
+  "country": "Taiwan",
+  "event": "2024 Taiwan thunderstorm power cut",
+  "start": "2024-08-13",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "in response to the temporary power outage caused by a severe thunderstorm on the afternoon of August 13th",
+      "url": "https://www.trendforce.com/news/2024/08/15/news-nanya-techs-operations-to-resume-in-2-3-days-after-power-outage-estimated-a-ntd-300-500-million-loss/",
+      "language": "en",
+      "published": "2024-08-15"
+    },
+    {
+      "text": "memory manufacturer Nanya Technology announced on the evening of August 14th that the outage led to a halt in some machinery operations.",
+      "url": "https://www.trendforce.com/news/2024/08/15/news-nanya-techs-operations-to-resume-in-2-3-days-after-power-outage-estimated-a-ntd-300-500-million-loss/",
+      "language": "en",
+      "published": "2024-08-15"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "memory manufacturer Nanya Technology announced on the evening of August 14th that the outage led to a halt in some machinery operations.",
+        "url": "https://www.trendforce.com/news/2024/08/15/news-nanya-techs-operations-to-resume-in-2-3-days-after-power-outage-estimated-a-ntd-300-500-million-loss/",
+        "language": "en",
+        "published": "2024-08-15"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 1,
+      "high": 4,
+      "quotes": [
+        {
+          "text": "the company is working to restore operations, which are expected to resume within 2-3 days.",
+          "url": "https://www.trendforce.com/news/2024/08/15/news-nanya-techs-operations-to-resume-in-2-3-days-after-power-outage-estimated-a-ntd-300-500-million-loss/",
+          "language": "en",
+          "published": "2024-08-15"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Power was off for 20 minutes in a thunderstorm. Only some machines stopped, so days_stopped is 0. Nanya made its forecast on the evening of 14 August (day 1), so \"within 2-3 days\" is day 1 to 4, and no report found says that it was met. It put the loss at NT$300 to 500 million."
+}

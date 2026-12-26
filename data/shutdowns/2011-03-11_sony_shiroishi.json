@@ -1,0 +1,51 @@
+{
+  "id": "2011-03-11_sony_shiroishi",
+  "plant": "Sony Shiroishi",
+  "company": "Sony",
+  "country": "Japan",
+  "event": "2011 Tohoku earthquake",
+  "start": "2011-03-11",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "As of March 14, 2011, operations at ten Sony Group sites and facilities had been suspended as a result of damage caused by the earthquake, tsunami and related power outages.",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/201104/11-0406E/",
+      "language": "en",
+      "published": "2011-04-06"
+    },
+    {
+      "text": "Sony Shiroishi Semiconductor Inc. (Miyagi Prefecture) - Partially resumed on April 6, 2011.",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/201104/11-0406E/",
+      "language": "en",
+      "published": "2011-04-06"
+    },
+    {
+      "text": "Damaged: preparing for start-up. (Mar. 17)",
+      "url": "https://www.semiconportal.com/en/quake/",
+      "language": "en",
+      "published": "2011-04-26"
+    }
+  ],
+  "days_stopped": {
+    "low": 26,
+    "high": 26,
+    "quotes": [
+      {
+        "text": "Sony Shiroishi Semiconductor Inc. (Miyagi Prefecture) - Partially resumed on April 6, 2011.",
+        "url": "https://www.sony.com/en/SonyInfo/News/Press/201104/11-0406E/",
+        "language": "en",
+        "published": "2011-04-06"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2011-04-06"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "It makes laser diodes, not chips with whole circuits. Only part of it restarted on 6 April. The quake of 7 April stopped it again for a short time, and that stop has its own record. No source says when output was back to normal."
+}

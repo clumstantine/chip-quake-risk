@@ -8,7 +8,7 @@ It sets out to answer three questions:
 2. What is a fair price for insuring against that?
 3. Which new factory sites in Arizona, Texas and Japan cut the risk most for each dollar of subsidy?
 
-**Nothing here is finished, and there are no results yet.** Work started in December 2026. The first piece is an open dataset of past chip-plant shutdowns: what stopped each plant, and how long it took to come back.
+**Nothing here is finished, and there are no results yet.** Work started in December 2026. The first piece is an open dataset of past chip-plant shutdowns: what stopped each plant, and how long it took to come back. It also lists plants that a disaster reached but didn't stop.
 
 ## How AI was used
 

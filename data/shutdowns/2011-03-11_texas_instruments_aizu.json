@@ -1,0 +1,112 @@
+{
+  "id": "2011-03-11_texas_instruments_aizu",
+  "plant": "Texas Instruments Aizu",
+  "company": "Texas Instruments",
+  "country": "Japan",
+  "event": "2011 Tohoku earthquake",
+  "start": "2011-03-11",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "On March 11, 2011, a magnitude 9.0 earthquake struck near two of our three semiconductor wafer manufacturing facilities in Japan.",
+      "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747611000030/txn-2011630x10q.htm",
+      "language": "en",
+      "published": "2011-08-05"
+    },
+    {
+      "text": "TI's fab in Aizu-wakamatsu, about 150 miles north of Tokyo, also was damaged in the earthquake, though equipment there already is being re-started and full production is estimated by mid-April, assuming a stable power supply.",
+      "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2011/2011-03-14-update-from-ti-on-earthquake-damage-to-factories-in-japan",
+      "language": "en",
+      "published": "2011-03-14"
+    },
+    {
+      "text": "TI's Japanese fabs in Aizu-wakamatsu and Miho were idled in the aftermath of the quake.",
+      "url": "https://www.eetimes.com/ti-says-damaged-japan-fabs-back-in-action/",
+      "language": "en",
+      "published": "2011-07-25"
+    }
+  ],
+  "days_stopped": {
+    "low": 3,
+    "high": 18,
+    "quotes": [
+      {
+        "text": "TI's fab in Aizu-wakamatsu, about 150 miles north of Tokyo, also was damaged in the earthquake, though equipment there already is being re-started and full production is estimated by mid-April, assuming a stable power supply.",
+        "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2011/2011-03-14-update-from-ti-on-earthquake-damage-to-factories-in-japan",
+        "language": "en",
+        "published": "2011-03-14"
+      },
+      {
+        "text": "TI's fab in Aizu, about 150 miles north of Tokyo, has resumed initial production and is on track for full production by mid-April or earlier.",
+        "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2011/2011-03-29-ti-s-japan-factories-on-track-for-full-recovery",
+        "language": "en",
+        "published": "2011-03-29"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 38,
+    "high": 55,
+    "quotes": [
+      {
+        "text": "We will soon be restoring Aizu to full production status and just last week we started initial production in Miho.",
+        "url": "https://investor.ti.com/static-files/9a0a7845-271c-4f9f-bacd-9161abf95e7a",
+        "language": "en",
+        "published": "2011-04-18"
+      },
+      {
+        "text": "Aizu has since resumed full production.",
+        "url": "https://www.sec.gov/Archives/edgar/data/97476/000114036111025120/form10q.htm",
+        "language": "en",
+        "published": "2011-05-05"
+      },
+      {
+        "text": "So basically Aizu is back to full production, and we really ramped that during the month of April.",
+        "url": "https://investor.ti.com/static-files/3e684fcc-91a3-479c-a1bf-fcd467a34870",
+        "language": "en",
+        "published": "2011-06-08"
+      }
+    ],
+    "about": false,
+    "measures": "wafer starts",
+    "reached": null
+  },
+  "forecasts": [
+    {
+      "low": 31,
+      "high": 40,
+      "quotes": [
+        {
+          "text": "TI's fab in Aizu-wakamatsu, about 150 miles north of Tokyo, also was damaged in the earthquake, though equipment there already is being re-started and full production is estimated by mid-April, assuming a stable power supply.",
+          "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2011/2011-03-14-update-from-ti-on-earthquake-damage-to-factories-in-japan",
+          "language": "en",
+          "published": "2011-03-14"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    },
+    {
+      "low": 18,
+      "high": 40,
+      "quotes": [
+        {
+          "text": "TI's fab in Aizu, about 150 miles north of Tokyo, has resumed initial production and is on track for full production by mid-April or earlier.",
+          "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2011/2011-03-29-ti-s-japan-factories-on-track-for-full-recovery",
+          "language": "en",
+          "published": "2011-03-29"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "TI never gave the exact days. On 14 March machines were being restarted, and by 29 March 'initial production' had resumed, so the restart was in between. Full production was still to come on 18 April and was back by the report of 5 May. In TI's words of 8 June, that counts wafers going in."
+}

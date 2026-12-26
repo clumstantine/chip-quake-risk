@@ -1,0 +1,92 @@
+{
+  "id": "2010-03-24_samsung_giheung",
+  "plant": "Samsung Giheung",
+  "company": "Samsung",
+  "country": "South Korea",
+  "event": "2010 Giheung power cut",
+  "start": "2010-03-24",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "경기 기흥에 위치한 반도체 제조라인들이 정전으로 이날 오후 2시30분부터 가동이 중단됐다",
+      "url": "https://www.mt.co.kr/industry/2010/03/24/2010032417474963433",
+      "language": "ko",
+      "published": "2010-03-24"
+    },
+    {
+      "text": "삼성전자(대표 최지성)는 24일 오후 2시 30분경 기흥 사업장에서 정전이 발생했다고 밝혔다. 이 사고로 기흥 사업장 내 반도체 7개 라인(5, 6, 7, 8, 9, 14, S라인)과 연구동에 전력 공급이 중단됐다.",
+      "url": "https://www.etnews.com/201003240329",
+      "language": "ko",
+      "published": "2010-03-25"
+    }
+  ],
+  "days_stopped": {
+    "low": 0.04,
+    "high": 0.14,
+    "quotes": [
+      {
+        "text": "오후 3시35분에 K2지역 반도체라인에 대한 전원공급이 재개된 데 이어, 5시38분부터 K1지역의 전원공급도 이뤄지면서 현재 정상 가동 중",
+        "url": "https://www.mt.co.kr/industry/2010/03/24/2010032417474963433",
+        "language": "ko",
+        "published": "2010-03-24"
+      },
+      {
+        "text": "Samsung said its 12-inch or 300 millimeters fab-13 and fab-14 products were mostly affected by the one-hour suspension.",
+        "url": "https://www.koreatimes.co.kr/amp/business/tech-science/20100325/power-outage-at-samsung-to-raise-memory-chip-prices",
+        "language": "en",
+        "published": "2010-03-25"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2010-03-24"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0.13,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "오후 3시35분에 K2지역 반도체라인에 대한 전원공급이 재개된 데 이어, 5시38분부터 K1지역의 전원공급도 이뤄지면서 현재 정상 가동 중",
+        "url": "https://www.mt.co.kr/industry/2010/03/24/2010032417474963433",
+        "language": "ko",
+        "published": "2010-03-24"
+      },
+      {
+        "text": "삼성전자(대표 최지성) 측은 “현재는 정상 가동 중”이라며",
+        "url": "https://www.etnews.com/201003250355",
+        "language": "ko",
+        "published": "2010-03-26"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [
+    {
+      "low": 3,
+      "high": 14,
+      "quotes": [
+        {
+          "text": "the firm would need a minimum of three to five days, or a maximum of seven to 10 days, to resume complete production, DRAMeXchange said in a report released earlier this week.",
+          "url": "https://www.taipeitimes.com/News/biz/archives/2010/03/27/2003469062",
+          "language": "en",
+          "published": "2010-03-27"
+        },
+        {
+          "text": "In the worst-case scenario it could take as long as two weeks for total resumption, the researcher said.",
+          "url": "https://www.taipeitimes.com/News/biz/archives/2010/03/27/2003469062",
+          "language": "en",
+          "published": "2010-03-27"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "analyst"
+    }
+  ],
+  "checks": [],
+  "notes": "Seven lines lost power: 6, 7, 8, 9, 14 and S (the K2 area) for 65 minutes, and line 5 (K1) for just over 3 hours. Backup power kept the key tools on. The company said the same evening, and again on 25 March, that the lines were running normally, so full is 3 hours to 1 day. ETNews wrote that line 5 lost some production and that experts say normal output takes more than a day. The loss was put at about 9 billion won."
+}

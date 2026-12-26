@@ -1,0 +1,45 @@
+{
+  "id": "2022-03-23_umc_taiwan",
+  "plant": "UMC Taiwan",
+  "company": "UMC",
+  "country": "Taiwan",
+  "event": "23 March 2022 Hualien earthquake",
+  "start": "2022-03-23",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "凌晨1時41分發生芮氏規模6.6地震，震央在花蓮縣政府南方62.6公里",
+      "url": "https://www.cna.com.tw/news/afe/202203230033.aspx",
+      "language": "zh",
+      "published": "2022-03-23"
+    },
+    {
+      "text": "廠區都未達到疏散標準，一些機台因自我保護當機，重新開啟，對整體業績表現並無影響。",
+      "url": "https://www.cna.com.tw/news/afe/202203230033.aspx",
+      "language": "zh",
+      "published": "2022-03-23"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "廠區都未達到疏散標準，一些機台因自我保護當機，重新開啟，對整體業績表現並無影響。",
+        "url": "https://www.cna.com.tw/news/afe/202203230033.aspx",
+        "language": "zh",
+        "published": "2022-03-23"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "UMC spoke for the whole company. Some machines shut themselves down and were started again. Nobody had to leave the building."
+}

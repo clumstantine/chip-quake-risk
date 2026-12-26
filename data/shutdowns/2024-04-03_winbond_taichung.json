@@ -1,0 +1,65 @@
+{
+  "id": "2024-04-03_winbond_taichung",
+  "plant": "Winbond Taichung",
+  "company": "Winbond",
+  "country": "Taiwan",
+  "event": "2024 Hualien earthquake",
+  "start": "2024-04-03",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "清明連假前一天的 403 大地震，加上餘震不斷，連假四天記憶體廠仍在加速修復",
+      "url": "https://technews.tw/?p=1210556",
+      "language": "zh",
+      "published": "2024-04-08"
+    },
+    {
+      "text": "華邦電部分，中科廠及高雄廠部份機台因地震啟動自我保護機制重開機",
+      "url": "https://technews.tw/?p=1210556",
+      "language": "zh",
+      "published": "2024-04-08"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "華邦電部分，中科廠及高雄廠部份機台因地震啟動自我保護機制重開機",
+        "url": "https://technews.tw/?p=1210556",
+        "language": "zh",
+        "published": "2024-04-08"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0,
+    "high": 5,
+    "quotes": [
+      {
+        "text": "Leading DRAM producers, including Micron, Nanya, PSMC, and Winbond had all returned to full operational status by April 8th.",
+        "url": "https://iconnect007.com/article/140313/dram-manufacturers-gradually-resume-production-impact-on-total-q2-dram-output-estimated-to-be-less-than-1/140310/design",
+        "language": "en",
+        "published": "2024-04-10"
+      },
+      {
+        "text": "美光、南亞科、力積電、華邦電等，均大致恢復 100% 產線運作",
+        "url": "https://technews.tw/2024/04/10/403-earthquake-2024q2-dram/",
+        "language": "zh",
+        "published": "2024-04-10"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "Only some machines shut themselves down and were started again, so the days stopped are 0. The sources speak of Winbond's Taichung and Kaohsiung plants together, and this record has a twin for the other one. The date for full operation is from TrendForce, a research firm, which wrote \"by April 8th\" in English and \"largely back to 100%\" in Chinese. The same sentence says Micron was back too, which Micron's own filing of 10 April contradicts, so treat it with care. TrendForce also wrote on 4 April that Winbond reported no damage."
+}

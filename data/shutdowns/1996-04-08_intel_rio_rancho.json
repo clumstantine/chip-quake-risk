@@ -1,0 +1,77 @@
+{
+  "id": "1996-04-08_intel_rio_rancho",
+  "plant": "Intel Rio Rancho",
+  "company": "Intel",
+  "country": "United States",
+  "event": "1996 Rio Rancho power cut",
+  "start": "1996-04-08",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "From April 9, 1996 Albuquerque Tribune",
+      "url": "https://catless.ncl.ac.uk/Risks/18/3",
+      "language": "en",
+      "published": "1996-04-10"
+    },
+    {
+      "text": "Computer-chip-manufacturing operations at Intel Corp.'s Rio Rancho plant were back to normal today after a five-hour power failure, the company said.",
+      "url": "https://catless.ncl.ac.uk/Risks/18/3",
+      "language": "en",
+      "published": "1996-04-10"
+    },
+    {
+      "text": "Draper said the power failure occurred about 9 a.m. Monday; full power was restored about 2 p.m. Monday.",
+      "url": "https://catless.ncl.ac.uk/Risks/18/3",
+      "language": "en",
+      "published": "1996-04-10"
+    }
+  ],
+  "days_stopped": {
+    "low": 0.2,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "Computer-chip-manufacturing operations at Intel Corp.'s Rio Rancho plant were back to normal today after a five-hour power failure, the company said.",
+        "url": "https://catless.ncl.ac.uk/Risks/18/3",
+        "language": "en",
+        "published": "1996-04-10"
+      },
+      {
+        "text": "Draper said the power failure occurred about 9 a.m. Monday; full power was restored about 2 p.m. Monday.",
+        "url": "https://catless.ncl.ac.uk/Risks/18/3",
+        "language": "en",
+        "published": "1996-04-10"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0.2,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "From April 9, 1996 Albuquerque Tribune",
+        "url": "https://catless.ncl.ac.uk/Risks/18/3",
+        "language": "en",
+        "published": "1996-04-10"
+      },
+      {
+        "text": "Computer-chip-manufacturing operations at Intel Corp.'s Rio Rancho plant were back to normal today after a five-hour power failure, the company said.",
+        "url": "https://catless.ncl.ac.uk/Risks/18/3",
+        "language": "en",
+        "published": "1996-04-10"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "1996-04-09"
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "The page is the RISKS mailing list of 10 April 1996, which copies out the Albuquerque Tribune's story of Tuesday 9 April. The start, Monday 8 April, is worked out from \"Monday\". The time operations restarted isn't given: power was fully back after five hours (0.2 days), and the next day everything was \"back to normal\". Intel's spokesman said the original glitch lasted a few seconds, but Intel waited before restarting until it was sure of full power, and sent about 600 workers out. An undisclosed number of chips was ruined."
+}

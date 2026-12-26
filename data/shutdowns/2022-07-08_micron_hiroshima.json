@@ -1,0 +1,51 @@
+{
+  "id": "2022-07-08_micron_hiroshima",
+  "plant": "Micron Hiroshima",
+  "company": "Micron",
+  "country": "Japan",
+  "event": "2022 Hiroshima power cut",
+  "start": "2022-07-08",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "Micron reported on July 11th that it experienced a prolonged power disruption at its Hiroshima DRAM manufacturing facility on Friday, July 8, 2022, due to inclement weather in the area.",
+      "url": "https://evertiq.com/news/52154",
+      "language": "en",
+      "published": "2022-07-14"
+    },
+    {
+      "text": "resulting in a complete shutdown of its production lines.",
+      "url": "https://www.theregister.com/2022/07/13/power_disruption_at_micron_facility/",
+      "language": "en",
+      "published": "2022-07-13"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 3,
+    "quotes": [
+      {
+        "text": "Micron reported on July 11th that it experienced a prolonged power disruption at its Hiroshima DRAM manufacturing facility on Friday, July 8, 2022, due to inclement weather in the area.",
+        "url": "https://evertiq.com/news/52154",
+        "language": "en",
+        "published": "2022-07-14"
+      },
+      {
+        "text": "Operations have resumed at reduced levels and will continue to ramp over the next week.",
+        "url": "https://evertiq.com/news/52154",
+        "language": "en",
+        "published": "2022-07-14"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "Bad weather cut the power and the whole plant shut down. Micron's notice of 11 July (day 3) said it had restarted at reduced levels and would keep ramping up over the next week, with no date for full output. Micron called the cut prolonged, but TrendForce said it lasted 5 to 10 minutes. Micron expected to lose output in the fourth quarter of its fiscal 2022 and the first of fiscal 2023."
+}

@@ -1,0 +1,65 @@
+{
+  "id": "2008-05-12_smic_chengdu",
+  "plant": "SMIC Chengdu",
+  "company": "SMIC",
+  "country": "China",
+  "event": "2008 Wenchuan earthquake",
+  "start": "2008-05-12",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "SMIC’s “AT2” 200mm backend site in Chengdu (a JV with UTAC) was “not being affected” by the quake, according to Digitimes, though AT2 did suspend operations automatically.",
+      "url": "https://sst.semiconductor-digest.com/2008/05/reports-china-quake-affects-few-chip-firms/",
+      "language": "en",
+      "published": "2008-05-14"
+    },
+    {
+      "text": "中芯国际成都封装测试厂在震后30小时（5月13日晚上）已恢复生产",
+      "url": "http://www.taiwan.cn/jm/cjfx/it/200805/t20080515_641183.htm",
+      "language": "zh",
+      "published": "2008-05-15"
+    }
+  ],
+  "days_stopped": {
+    "low": 1,
+    "high": 1.25,
+    "quotes": [
+      {
+        "text": "中芯国际成都封装测试厂在震后30小时（5月13日晚上）已恢复生产",
+        "url": "http://www.taiwan.cn/jm/cjfx/it/200805/t20080515_641183.htm",
+        "language": "zh",
+        "published": "2008-05-15"
+      },
+      {
+        "text": "SMIC's assembly and testing facility resumed production as of last night (May 13) while the 200-mm wafer fab owned by Cension, and managed by SMIC, will undergo some further testing.",
+        "url": "https://www.eetimes.com/infrastructure-problems-will-slow-earthquake-recovery-efforts/",
+        "language": "en",
+        "published": "2008-05-15"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2008-05-13"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 7,
+    "high": 8,
+    "quotes": [
+      {
+        "text": "我们在震后的第二天晚上就开始恢复生产，70%至80%的员工随即正常工作，一个星期后100%恢复生产。",
+        "url": "https://www.esmchina.com/article/2008-08-01/7160.html",
+        "language": "zh",
+        "published": "2008-08-01"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "A chip assembly and test plant, a joint venture with UTAC. It restarted on the evening of 13 May, about 30 hours after the quake. Full output came 'a week later', which could count from the quake (day 7) or from the restart (day 8). Some machines had moved, but none was damaged. The wafer fab next door, Cension, has its own record."
+}

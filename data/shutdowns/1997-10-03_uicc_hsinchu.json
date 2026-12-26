@@ -1,0 +1,196 @@
+{
+  "id": "1997-10-03_uicc_hsinchu",
+  "plant": "UICC Hsinchu",
+  "company": "UMC",
+  "country": "Taiwan",
+  "event": "1997 UICC plant fire",
+  "start": "1997-10-03",
+  "start_precision": "day",
+  "cause": "fire",
+  "evidence": [
+    {
+      "text": "production at its UICC joint venture has been shifted to its other sites after a fire destroyed the fab",
+      "url": "https://sst.semiconductor-digest.com/issue/?id=18709",
+      "language": "en",
+      "published": "1998-01-01"
+    },
+    {
+      "text": "The fire, which began at about 5:50 p.m. on October 3, caused an estimated 12 billion Taiwan dollars (about $421 million) in smoke and water damages after burning uncontrollably inside the sealed fab for almost 36 hours, according to UMC.",
+      "url": "https://sst.semiconductor-digest.com/issue/?id=18709",
+      "language": "en",
+      "published": "1998-01-01"
+    },
+    {
+      "text": "new Fab 8D is being set up in a facility that was heavily damaged by a fire two years ago when it was operated by United Integrated Circuits Corp. (UICC).",
+      "url": "https://www.eetimes.com/in-foundry-race-umc-bets-tsmc-will-struggle-with-first-tainan-fab/",
+      "language": "en",
+      "published": "1999-11-04"
+    }
+  ],
+  "days_stopped": {
+    "low": 820,
+    "high": 1185,
+    "quotes": [
+      {
+        "text": "Three of our fabs, a fab formerly named Fab 8B (currently part of Fab 8AB), Fab 8C and Fab 8D, were established under these foundry ventures and began commercial production in 1996, 1998 and 2000, respectively.",
+        "url": "https://www.sec.gov/Archives/edgar/data/1033767/000102140803009106/d20f.htm",
+        "language": "en",
+        "published": "2003-06-25"
+      },
+      {
+        "text": "The commencement of commercial operations of Fab 8D was delayed because of a fire in 1997 that substantially damaged the fab.",
+        "url": "https://www.sec.gov/Archives/edgar/data/1033767/000102140803009106/d20f.htm",
+        "language": "en",
+        "published": "2003-06-25"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "milestone": "days_stopped",
+      "low": 365,
+      "high": null,
+      "quotes": [
+        {
+          "text": "UICC had just started to ship wafers at the time of the fire, and UMC originally said it would take at least a year to get the facility back into production.",
+          "url": "https://www.eetimes.com/umcs-joint-venture-uicc-fab-still-on-track-despite-ess-sellout/",
+          "language": "en",
+          "published": "1998-10-28"
+        }
+      ],
+      "made_by": "company"
+    },
+    {
+      "low": 365,
+      "high": 365,
+      "quotes": [
+        {
+          "text": "facility was severely damaged by fire in October 1997 resulting in a delay in wafer production of approximately 12 months.",
+          "url": "https://www.sec.gov/Archives/edgar/data/854701/000089161897004912/0000891618-97-004912.txt",
+          "language": "en",
+          "published": "1997-12-12"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "other"
+    },
+    {
+      "low": 0,
+      "high": 365,
+      "quotes": [
+        {
+          "text": "may be shut down for as long as a year, according to one of the joint venture partners, ATI Technologies, Toronto, Ontario.",
+          "url": "https://sst.semiconductor-digest.com/issue/?id=18709",
+          "language": "en",
+          "published": "1998-01-01"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "other"
+    },
+    {
+      "low": 455,
+      "high": null,
+      "quotes": [
+        {
+          "text": "the UICC fab will be shut down until at least 1999, a move that could cost the company more than NT$15 billion (US$470 million).",
+          "url": "https://sst.semiconductor-digest.com/issue/?id=18631",
+          "language": "en",
+          "published": "1998-02-01"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "press"
+    },
+    {
+      "low": 455,
+      "high": 819,
+      "quotes": [
+        {
+          "text": "The new fabrication facility is currently projected to commence production of 8-inch wafers in 1999.",
+          "url": "https://www.sec.gov/Archives/edgar/data/907410/000089161898001485/0000891618-98-001485.txt",
+          "language": "en",
+          "published": "1998-03-31"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "other"
+    },
+    {
+      "low": 728,
+      "high": 819,
+      "quotes": [
+        {
+          "text": "it expects to complete reinforcement of the building structure before the end of the year, to install fab equipment by May 1999, and to be in production by the last quarter of Calendar 1999",
+          "url": "https://www.sec.gov/Archives/edgar/data/824225/0001047469-98-035754.txt",
+          "language": "en",
+          "published": "1998-09-28"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    },
+    {
+      "milestone": "days_stopped",
+      "low": 455,
+      "high": 819,
+      "quotes": [
+        {
+          "text": "The fab is now expected to resume shipping production wafers sometime next year.",
+          "url": "https://www.eetimes.com/umcs-joint-venture-uicc-fab-still-on-track-despite-ess-sellout/",
+          "language": "en",
+          "published": "1998-10-28"
+        },
+        {
+          "text": "By EETimes 10.28.1998",
+          "url": "https://www.eetimes.com/umcs-joint-venture-uicc-fab-still-on-track-despite-ess-sellout/",
+          "language": "en",
+          "published": "1998-10-28"
+        }
+      ],
+      "made_by": "company"
+    },
+    {
+      "milestone": "days_stopped",
+      "low": 728,
+      "high": 758,
+      "quotes": [
+        {
+          "text": "According to UMC, the completion of its recovery plan is slated for August, with production to resume in October.",
+          "url": "https://www.edn.com/ati-cashes-out-of-uicc/",
+          "language": "en",
+          "published": "1999-05-17"
+        }
+      ],
+      "made_by": "company"
+    },
+    {
+      "low": 820,
+      "high": 910,
+      "quotes": [
+        {
+          "text": "Two new 8-inch fabs will be ramping production in the first quarter",
+          "url": "https://www.umc.com/en/News/press_release/Content/investor/20000110",
+          "language": "en",
+          "published": "2000-01-10"
+        },
+        {
+          "text": "Design Capacity: 35,000 wafers/month Location: Hsin-Chu Production start: Q1 '00",
+          "url": "https://www.umc.com/en/News/press_release/Content/investor/20000110",
+          "language": "en",
+          "published": "2000-01-10"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "The fab had only just begun shipping wafers when it was gutted. UMC rebuilt the building, merged UICC into itself in January 2000 and opened the fab as its own Fab 8D, with newer technology, so \"back\" means commercial production in the same building. UMC's filing gives only the year, 2000. A research report's table of 7 July 2000 (day 1008) gave Fab 8D a capacity of 10,000 wafers a month, so it was probably back before then. The date kept slipping: UMC's forecasts were at least a year, then 1999, October 1999 and early 2000. Part of that was choice, because UMC said in October 1998 that a glut meant there was no hurry. It served UICC's customers from its other fabs. The filing of March 1998 that expected production in 1999 is by ESS, a chip designer that owned part of UICC. One 1998 article wrongly puts the fire in September."
+}

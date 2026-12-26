@@ -1,0 +1,52 @@
+{
+  "id": "1999-09-21_vanguard_hsinchu",
+  "plant": "Vanguard Hsinchu",
+  "company": "Vanguard",
+  "country": "Taiwan",
+  "event": "1999 Chi-Chi earthquake",
+  "start": "1999-09-21",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "Of the DRAM manufacturers, Vanguard Semiconductor said it would need another week before becoming operational",
+      "url": "https://www.electronicsweekly.com/news/archived/resources-archived/taiwan-backs-recovery-but-rival-fabs-stand-by-1999-09/",
+      "language": "en",
+      "published": "1999-09-29"
+    },
+    {
+      "text": "The 28 semiconductor fabs located in the Hsinchu Science Park here remained closed Wednesday morning local time, following the major earthquake that jolted the island early Tuesday.",
+      "url": "https://www.eetimes.com/tour-of-hsinchu-shows-fabs-closed-but-probably-not-seriously-damaged-by-quake",
+      "language": "en",
+      "published": "1999-09-21"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 13,
+      "high": 15,
+      "quotes": [
+        {
+          "text": "Of the DRAM manufacturers, Vanguard Semiconductor said it would need another week before becoming operational",
+          "url": "https://www.electronicsweekly.com/news/archived/resources-archived/taiwan-backs-recovery-but-rival-fabs-stand-by-1999-09/",
+          "language": "en",
+          "published": "1999-09-29"
+        },
+        {
+          "text": "29th September 1999",
+          "url": "https://www.electronicsweekly.com/news/archived/resources-archived/taiwan-backs-recovery-but-rival-fabs-stand-by-1999-09/",
+          "language": "en",
+          "published": "1999-09-29"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Only a forecast. The paper of 29 September doesn't say which day Vanguard spoke, so the week is counted from the 27th to the 29th. No source found says when it really restarted."
+}

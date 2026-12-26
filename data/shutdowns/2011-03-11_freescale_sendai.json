@@ -1,0 +1,65 @@
+{
+  "id": "2011-03-11_freescale_sendai",
+  "plant": "Freescale Sendai",
+  "company": "Freescale",
+  "country": "Japan",
+  "event": "2011 Tohoku earthquake",
+  "start": "2011-03-11",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "The company has a 150mm plant in Sendai — among the hardest hit areas — which reportedly was without power, shut down and evacuated; once power is restored the plant’s condition will be evaluated.",
+      "url": "https://sst.semiconductor-digest.com/2011/03/japan-update-list/",
+      "language": "en",
+      "published": "2011-03-15"
+    },
+    {
+      "text": "Freescale Semiconductor Inc. said Wednesday (April 6) it will not re-open a 6-inch fab in Sendai, Japan, which sustained serious damage in the earthquake.",
+      "url": "https://www.eetimes.com/japan-quake-tracking-the-status-of-fabs-in-wake-of-disaster/",
+      "language": "en",
+      "published": "2011-04-22"
+    },
+    {
+      "text": "But the company said Wednesday that when personnel first reentered the fab 10 days ago they found equipment severely damaged, broken ducts, pipes and windows and discovered that chemicals had leaked.",
+      "url": "https://www.eetimes.com/japan-quake-tracking-the-status-of-fabs-in-wake-of-disaster/",
+      "language": "en",
+      "published": "2011-04-22"
+    }
+  ],
+  "days_stopped": {
+    "low": 26,
+    "high": null,
+    "quotes": [
+      {
+        "text": "Freescale Semiconductor Inc. said Wednesday (April 6) it will not re-open a 6-inch fab in Sendai, Japan, which sustained serious damage in the earthquake.",
+        "url": "https://www.eetimes.com/japan-quake-tracking-the-status-of-fabs-in-wake-of-disaster/",
+        "language": "en",
+        "published": "2011-04-22"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 26,
+    "high": null,
+    "quotes": [
+      {
+        "text": "Freescale Semiconductor Inc. said Wednesday (April 6) it will not re-open a 6-inch fab in Sendai, Japan, which sustained serious damage in the earthquake.",
+        "url": "https://www.eetimes.com/japan-quake-tracking-the-status-of-fabs-in-wake-of-disaster/",
+        "language": "en",
+        "published": "2011-04-22"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "This wafer plant never came back. The low end is only the day the company said so, 6 April 2011. Freescale had already planned to close it in December 2011, so the quake brought its end forward. Staff first got back in about 16 days after the quake (10 days before 6 April), and found badly damaged equipment and leaked chemicals."
+}

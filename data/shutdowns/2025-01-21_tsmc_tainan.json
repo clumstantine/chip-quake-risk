@@ -13,9 +13,29 @@
       "url": "https://www.cna.com.tw/news/afe/202501240176.aspx",
       "language": "zh",
       "published": "2025-01-24"
+    },
+    {
+      "text": "TSMC and UMC’s Tainan fabs, which experienced seismic intensity levels above 4, initiated immediate personnel evacuation and equipment shutdowns for inspections.",
+      "url": "https://iconnect007.com/article/143779/taiwan-earthquake-shows-shows-minimal-impact-on-wafer-fabs-but-tightness-in-the-tv-panel-supply-may-worsen-in-1q25/143776/aep",
+      "language": "en",
+      "published": "2025-01-21"
     }
   ],
-  "days_stopped": "Not stated",
+  "days_stopped": {
+    "low": 0.2,
+    "high": 0.5,
+    "quotes": [
+      {
+        "text": "Operations at these facilities began resuming on the morning of January 21",
+        "url": "https://iconnect007.com/article/143779/taiwan-earthquake-shows-shows-minimal-impact-on-wafer-fabs-but-tightness-in-the-tv-panel-supply-may-worsen-in-1q25/143776/aep",
+        "language": "en",
+        "published": "2025-01-21"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2025-01-21"
+  },
   "days_to_50": "Not stated",
   "days_to_90": "Not stated",
   "days_to_full": {
@@ -33,7 +53,22 @@
     "measures": "not stated",
     "reached": "2025-01-23"
   },
-  "forecasts": [],
+  "forecasts": [
+    {
+      "low": 2,
+      "high": 2,
+      "quotes": [
+        {
+          "text": "除了位於震幅較大地區的少數生產線，尚在調整校正以回復自動化大量生產外，台灣晶圓廠預計23日皆可大致復原",
+          "url": "https://technews.tw/2025/01/24/tsmc-fab-chiayi/",
+          "language": "zh",
+          "published": "2025-01-24"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
   "checks": [],
-  "notes": "According to the science park's managers, whose words were \"largely recovered\". The company gave no date that I found."
+  "notes": "TSMC's plants in Tainan together. TrendForce, a research firm, said they began restarting on the morning of the quake, which struck at 00:17, so that's put at 0.2 to 0.5 days. The science park's managers said TSMC was \"largely recovered\" on 23 January. TSMC itself said that day that it expected as much, except for a few lines where the shaking was strongest. Fab 18 and Fab 14 also have their own records."
 }

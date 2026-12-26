@@ -1,0 +1,71 @@
+{
+  "id": "2017-08-15_chipmos_tainan",
+  "plant": "ChipMOS Tainan",
+  "company": "ChipMOS",
+  "country": "Taiwan",
+  "event": "2017 Taiwan blackout",
+  "start": "2017-08-15",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "南茂竹北與南科廠一開始停電，陸續恢復後，南科廠又遇上分區停電，損失同樣在統計中，不過今日早上強調產線皆已恢復正常。",
+      "url": "https://www.nownews.com/news/2599505",
+      "language": "zh",
+      "published": "2017-08-16"
+    },
+    {
+      "text": "15 日下午 4 時多，全台各地陸續傳出停電消息",
+      "url": "https://www.nownews.com/news/2599505",
+      "language": "zh",
+      "published": "2017-08-16"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "南茂竹北與南科廠一開始停電，陸續恢復後，南科廠又遇上分區停電，損失同樣在統計中，不過今日早上強調產線皆已恢復正常。",
+        "url": "https://www.nownews.com/news/2599505",
+        "language": "zh",
+        "published": "2017-08-16"
+      },
+      {
+        "text": "15 日下午 4 時多，全台各地陸續傳出停電消息",
+        "url": "https://www.nownews.com/news/2599505",
+        "language": "zh",
+        "published": "2017-08-16"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "南茂竹北與南科廠一開始停電，陸續恢復後，南科廠又遇上分區停電，損失同樣在統計中，不過今日早上強調產線皆已恢復正常。",
+        "url": "https://www.nownews.com/news/2599505",
+        "language": "zh",
+        "published": "2017-08-16"
+      },
+      {
+        "text": "15 日下午 4 時多，全台各地陸續傳出停電消息",
+        "url": "https://www.nownews.com/news/2599505",
+        "language": "zh",
+        "published": "2017-08-16"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "A chip assembly and test plant. This plant lost power twice: in the blackout, then in the rolling cuts that followed. The company said on the morning of 16 August (day 1) that all its lines were back to normal. No source says how many hours it was stopped."
+}

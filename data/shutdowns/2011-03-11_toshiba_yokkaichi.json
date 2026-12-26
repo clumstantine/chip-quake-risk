@@ -1,0 +1,77 @@
+{
+  "id": "2011-03-11_toshiba_yokkaichi",
+  "plant": "Toshiba Yokkaichi",
+  "company": "Toshiba",
+  "country": "Japan",
+  "event": "2011 Tohoku earthquake",
+  "start": "2011-03-11",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "3月11日の地震発生時、一部の製造装置が停止したが、すぐに復旧し、3月17日午前10時時点で通常の稼働状態に戻っている。",
+      "url": "https://xtech.nikkei.com/dm/article/NEWS/20110318/190475/",
+      "language": "ja",
+      "published": "2011-03-18"
+    },
+    {
+      "text": "Flash memory vendor SanDisk Corp. said in a statement March 11 that the epicenter of the quake was approximately 500 miles from Yokkaichi, the location of two fab joint ventures between SanDisk and Toshiba.",
+      "url": "https://www.eetimes.com/japan-quake-tracking-the-status-of-fabs-in-wake-of-disaster/",
+      "language": "en",
+      "published": "2011-04-22"
+    },
+    {
+      "text": "Both fabs were down for a short period of time due to the earthquake , but were back up by Friday morning Pacific time, SanDisk said.",
+      "url": "https://www.eetimes.com/japan-quake-tracking-the-status-of-fabs-in-wake-of-disaster/",
+      "language": "en",
+      "published": "2011-04-22"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "3月11日の地震発生時、一部の製造装置が停止したが、すぐに復旧し、3月17日午前10時時点で通常の稼働状態に戻っている。",
+        "url": "https://xtech.nikkei.com/dm/article/NEWS/20110318/190475/",
+        "language": "ja",
+        "published": "2011-03-18"
+      },
+      {
+        "text": "Both fabs were down for a short period of time due to the earthquake , but were back up by Friday morning Pacific time, SanDisk said.",
+        "url": "https://www.eetimes.com/japan-quake-tracking-the-status-of-fabs-in-wake-of-disaster/",
+        "language": "en",
+        "published": "2011-04-22"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0,
+    "high": 6,
+    "quotes": [
+      {
+        "text": "3月11日の地震発生時、一部の製造装置が停止したが、すぐに復旧し、3月17日午前10時時点で通常の稼働状態に戻っている。",
+        "url": "https://xtech.nikkei.com/dm/article/NEWS/20110318/190475/",
+        "language": "ja",
+        "published": "2011-03-18"
+      },
+      {
+        "text": "Both fabs were down for a short period of time due to the earthquake , but were back up by Friday morning Pacific time, SanDisk said.",
+        "url": "https://www.eetimes.com/japan-quake-tracking-the-status-of-fabs-in-wake-of-disaster/",
+        "language": "en",
+        "published": "2011-04-22"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "Two flash-memory fabs run with SanDisk, about 800 km from the epicentre. Toshiba says some machines stopped and were soon running again. SanDisk says both fabs were down for a short time and back up within about 14 hours: Friday morning in California was at latest 5 a.m. on 12 March in Japan. They were running as usual by 17 March. A smaller quake on 15 March stopped some machines again and has its own record."
+}

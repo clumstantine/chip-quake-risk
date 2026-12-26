@@ -1,0 +1,52 @@
+{
+  "id": "2025-01-21_tsmc_fab_14",
+  "plant": "TSMC Fab 14",
+  "company": "TSMC",
+  "country": "Taiwan",
+  "event": "2025 Chiayi earthquake",
+  "part_of": "2025-01-21_tsmc_tainan",
+  "start": "2025-01-21",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "After the 6.4 earthquake on January 21, Taiwanese foundry giant TSMC reportedly managed to restore operations and largely resume normal production by January 23, according to the Commercial Times.",
+      "url": "https://www.trendforce.com/news/2025/01/24/news-tsmc-reportedly-expects-fab-18-recovery-by-jan-23-fab-14-timeline-uncertain-after-6-4-magnitude-earthquake/",
+      "language": "en",
+      "published": "2025-01-24"
+    },
+    {
+      "text": "supply chain sources estimate that around half of the equipment in the fab was affected, with over 30,000 wafers from Fab 14A and 14B rendered unusable.",
+      "url": "https://www.trendforce.com/news/2025/01/24/news-tsmc-reportedly-expects-fab-18-recovery-by-jan-23-fab-14-timeline-uncertain-after-6-4-magnitude-earthquake/",
+      "language": "en",
+      "published": "2025-01-24"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 2,
+    "high": null,
+    "quotes": [
+      {
+        "text": "while TSMC’s Fab 18, specializing in advanced 3nm and 5nm nodes, was fully operational by January 23, the recovery timeline for Fab 14, which focuses on legacy nodes, remains uncertain.",
+        "url": "https://www.trendforce.com/news/2025/01/24/news-tsmc-reportedly-expects-fab-18-recovery-by-jan-23-fab-14-timeline-uncertain-after-6-4-magnitude-earthquake/",
+        "language": "en",
+        "published": "2025-01-24"
+      },
+      {
+        "text": "除了位於震幅較大地區的少數生產線，尚在調整校正以回復自動化大量生產外，台灣晶圓廠預計23日皆可大致復原",
+        "url": "https://technews.tw/2025/01/24/tsmc-fab-chiayi/",
+        "language": "zh",
+        "published": "2025-01-24"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "An older plant in Tainan for mature chips. It's also part of the record for TSMC Tainan, so don't count both. Suppliers told Liberty Times that nobody could say when it would be back, while Fab 18 was fully running by 23 January. TSMC said that day that a few lines where the shaking was strongest were still being adjusted, without naming the plant. No source found gives a date for its recovery."
+}

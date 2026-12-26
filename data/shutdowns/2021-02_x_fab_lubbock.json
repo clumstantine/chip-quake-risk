@@ -1,0 +1,45 @@
+{
+  "id": "2021-02_x_fab_lubbock",
+  "plant": "X-FAB Lubbock",
+  "company": "X-FAB",
+  "country": "United States",
+  "event": "2021 Texas winter storm",
+  "start": "2021-02-01",
+  "start_precision": "month",
+  "cause": "storm",
+  "evidence": [
+    {
+      "text": "As the weather conditions also effected the Lubbock area, we have been forced to hold manufacturing as facilities have been impacted there too.",
+      "url": "https://semiengineering.com/week-in-review-manufacturing-test-137/",
+      "language": "en",
+      "published": "2021-02-26"
+    },
+    {
+      "text": "a severe winter storm which hit Texas in February and caused two weeks of lost production",
+      "url": "https://www.businesswire.com/news/home/20210428005938/en/X-FAB-First-Quarter-2021-Results",
+      "language": "en",
+      "published": "2021-04-29"
+    }
+  ],
+  "days_stopped": {
+    "low": 14,
+    "high": 14,
+    "quotes": [
+      {
+        "text": "a severe winter storm which hit Texas in February and caused two weeks of lost production",
+        "url": "https://www.businesswire.com/news/home/20210428005938/en/X-FAB-First-Quarter-2021-Results",
+        "language": "en",
+        "published": "2021-04-29"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "The company gave no day for the stop or the restart. The 14 days are its \"two weeks of lost production\", read as the time the fab stood still. On 26 February it was still \"on the path to re-start\" and expected full operation \"during the next days\", which fits. That forecast can't be counted in days without a start date."
+}

@@ -1,0 +1,60 @@
+{
+  "id": "2008-05-12_unisem_chengdu",
+  "plant": "Unisem Chengdu",
+  "company": "Unisem",
+  "country": "China",
+  "event": "2008 Wenchuan earthquake",
+  "start": "2008-05-12",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "Malaysia's Unisem said in a statement that it has adopted a cautious attitude in its response to the earthquake by immediately shutting down its factory in Chengdu and evacuating employees.",
+      "url": "https://www.eetimes.com/infrastructure-problems-will-slow-earthquake-recovery-efforts/",
+      "language": "en",
+      "published": "2008-05-15"
+    },
+    {
+      "text": "search for survivors after Monday's (May 12) devastating earthquake",
+      "url": "https://www.eetimes.com/infrastructure-problems-will-slow-earthquake-recovery-efforts/",
+      "language": "en",
+      "published": "2008-05-15"
+    }
+  ],
+  "days_stopped": {
+    "low": 2,
+    "high": null,
+    "quotes": [
+      {
+        "text": "our factory was shut down for the remainder of Tuesday (May 13) and will remain shut down on Wednesday while we do our complete assessment of all materials, equipment and the factory building",
+        "url": "https://www.eetimes.com/infrastructure-problems-will-slow-earthquake-recovery-efforts/",
+        "language": "en",
+        "published": "2008-05-15"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 3,
+      "high": null,
+      "quotes": [
+        {
+          "text": "our factory was shut down for the remainder of Tuesday (May 13) and will remain shut down on Wednesday while we do our complete assessment of all materials, equipment and the factory building",
+          "url": "https://www.eetimes.com/infrastructure-problems-will-slow-earthquake-recovery-efforts/",
+          "language": "en",
+          "published": "2008-05-15"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "A chip assembly and test plant. It shut as a precaution, and no source read so far gives the day it restarted. It was shut through Tuesday 13 May, so it was back on the 14th (day 2) at the earliest, and it planned to stay shut that day too, so its own forecast is at least 3."
+}

@@ -1,0 +1,65 @@
+{
+  "id": "2023-11-14_samsung_pyeongtaek",
+  "plant": "Samsung Pyeongtaek",
+  "company": "Samsung",
+  "country": "South Korea",
+  "event": "2023 Pyeongtaek voltage dip",
+  "start": "2023-11-14",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "16일 업계에 따르면 지난 14일 경기지역 345Kv 고덕변전소에서 발생한 전압 강하 현상으로 삼성전자 평택캠퍼스 평택2·3라인(P2·3) 라인에 배치된 EUV 노광장비가 약 0.25초 멈춰 섰다.",
+      "url": "https://dealsite.co.kr/articles/113263",
+      "language": "ko",
+      "published": "2023-11-16"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "이에 삼성전자와 SK하이닉스 모두 라인이 정상 가동 중이다.",
+        "url": "https://dealsite.co.kr/articles/113175",
+        "language": "ko",
+        "published": "2023-11-15"
+      },
+      {
+        "text": "순간적으로 공장에 전압 강하 현상이 발생했지만 생산라인에 피해는 없었다",
+        "url": "https://dealsite.co.kr/articles/113175",
+        "language": "ko",
+        "published": "2023-11-15"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0,
+    "high": 2,
+    "quotes": [
+      {
+        "text": "16일 업계에 따르면 지난 14일 경기지역 345Kv 고덕변전소에서 발생한 전압 강하 현상으로 삼성전자 평택캠퍼스 평택2·3라인(P2·3) 라인에 배치된 EUV 노광장비가 약 0.25초 멈춰 섰다.",
+        "url": "https://dealsite.co.kr/articles/113263",
+        "language": "ko",
+        "published": "2023-11-16"
+      },
+      {
+        "text": "현재는 평택캠퍼스에 배치된 EUV 노광장비가 정상 가동 되고 있다",
+        "url": "https://dealsite.co.kr/articles/113263",
+        "language": "ko",
+        "published": "2023-11-16"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "The voltage at a nearby substation dipped for 0.05 seconds. No line stopped, but one trade paper says the EUV tools of lines P2 and P3 did, and that ASML's repair team was still at work on them on 16 November. Samsung said that day that those tools were running normally and that ASML's visit was routine. So full is by day 2 at the latest, for those tools only."
+}

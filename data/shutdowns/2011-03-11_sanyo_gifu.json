@@ -1,0 +1,71 @@
+{
+  "id": "2011-03-11_sanyo_gifu",
+  "plant": "Sanyo Gifu",
+  "company": "ON Semiconductor",
+  "country": "Japan",
+  "event": "2011 Tohoku earthquake",
+  "start": "2011-03-11",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "March 16, 2011 – ON Semiconductor Corporation (Nasdaq: ONNN) today announced the impact to operations in Japan from last Friday’s 9.0 magnitude earthquake.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1097864/000119312511070143/dex991.htm",
+      "language": "en",
+      "published": "2011-03-16"
+    },
+    {
+      "text": "Production has been restored at Niigata, Gifu, Kasukawa and Hanyu and was initially restored at Aizu.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1097864/000119312511070143/dex991.htm",
+      "language": "en",
+      "published": "2011-03-16"
+    },
+    {
+      "text": "Initial reports indicate all six sites have sustained only minimal physical damage and remain structurally sound as a result of the earthquake and tsunami.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1097864/000119312511070143/dex991.htm",
+      "language": "en",
+      "published": "2011-03-16"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 6,
+    "quotes": [
+      {
+        "text": "March 16, 2011 – ON Semiconductor Corporation (Nasdaq: ONNN) today announced the impact to operations in Japan from last Friday’s 9.0 magnitude earthquake.",
+        "url": "https://www.sec.gov/Archives/edgar/data/1097864/000119312511070143/dex991.htm",
+        "language": "en",
+        "published": "2011-03-16"
+      },
+      {
+        "text": "Production has been restored at Niigata, Gifu, Kasukawa and Hanyu and was initially restored at Aizu.",
+        "url": "https://www.sec.gov/Archives/edgar/data/1097864/000119312511070143/dex991.htm",
+        "language": "en",
+        "published": "2011-03-16"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0,
+    "high": 81,
+    "quotes": [
+      {
+        "text": "all of our factories in Japan were capable of full production during the second half of May.",
+        "url": "https://www.sec.gov/Archives/edgar/data/1097864/000119312511208176/dex992.htm",
+        "language": "en",
+        "published": "2011-08-03"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "A wafer plant in Anpachi, Gifu, with little damage. ON Semiconductor said on 16 March, US time, that production had been restored, but not when. Full means able to make as much as before. ON Semiconductor said on 3 August that all its factories in Japan had been capable of that in the second half of May, so this one may have got there sooner. ON Semiconductor, which had bought Sanyo Semiconductor in January 2011, ran the plant and leased it from Sanyo Electric."
+}

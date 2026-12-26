@@ -1,0 +1,45 @@
+{
+  "id": "2008-05-12_cension_chengdu",
+  "plant": "Cension Chengdu",
+  "company": "Cension",
+  "country": "China",
+  "event": "2008 Wenchuan earthquake",
+  "start": "2008-05-12",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "除了英特尔之外，中芯国际与成都市政府合资的成芯半导体公司同样位于震区。",
+      "url": "http://www.taiwan.cn/jm/cjfx/it/200805/t20080521_644494.htm",
+      "language": "zh",
+      "published": "2008-05-21"
+    },
+    {
+      "text": "而由其负责运营管理的成都成芯工厂，还需要做进一步的气体管线安全预防检测，以及全线通氮气预防性清洗，近日有望恢复正常营运。",
+      "url": "http://www.taiwan.cn/jm/cjfx/it/200805/t20080515_641183.htm",
+      "language": "zh",
+      "published": "2008-05-15"
+    }
+  ],
+  "days_stopped": {
+    "low": 9,
+    "high": null,
+    "quotes": [
+      {
+        "text": "成芯半导体制造有限公司中的200毫米晶圆设备目前已在进行安全性试运行，一旦测试结束，成芯半导体公司将完全恢复运行。",
+        "url": "http://www.taiwan.cn/jm/cjfx/it/200805/t20080521_644494.htm",
+        "language": "zh",
+        "published": "2008-05-21"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "An 8-inch wafer fab that SMIC ran for its owner, Cension. No source gives the day it restarted. SMIC's named spokesperson said on 14 May that it still needed testing, and a report of 21 May still had it in safety trial runs, so 'at least 9'. DigiTimes, quoted in a blog, had unnamed sources saying production resumed on the evening of 12 May, which doesn't fit with SMIC's own statement. About 300 wafers were damaged, and gas pipes moved."
+}

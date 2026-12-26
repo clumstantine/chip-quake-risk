@@ -1,0 +1,106 @@
+{
+  "id": "2021-02-15_infineon_austin",
+  "plant": "Infineon Austin",
+  "company": "Infineon",
+  "country": "United States",
+  "event": "2021 Texas winter storm",
+  "start": "2021-02-15",
+  "start_precision": "day",
+  "cause": "storm",
+  "evidence": [
+    {
+      "text": "Infrastructure had been recovered within one week after the forced shutdown on 15 February 2021.",
+      "url": "https://timestech.in/infineon-re-ramps-production-in-austin/",
+      "language": "en",
+      "published": "2021-03-22"
+    },
+    {
+      "text": "The shutdown was required after a severe winter storm and its resulting long-lasting regional power outage.",
+      "url": "https://timestech.in/infineon-re-ramps-production-in-austin/",
+      "language": "en",
+      "published": "2021-03-22"
+    }
+  ],
+  "days_stopped": {
+    "low": 2,
+    "high": 35,
+    "quotes": [
+      {
+        "text": "electricity and natural gas providers have temporarily suspended service to Austin semiconductor manufacturers",
+        "url": "https://nxp.com/company/about-nxp/newsroom/NW-NXP-PROVIDES-FACILITIES-TEXAS",
+        "language": "en",
+        "published": "2021-02-17"
+      },
+      {
+        "text": "we were required to temporarily shut-down production but have since initiated the restart of operations.",
+        "url": "https://semiengineering.com/week-in-review-manufacturing-test-137/",
+        "language": "en",
+        "published": "2021-02-26"
+      },
+      {
+        "text": "Infrastructure had been recovered within one week after the forced shutdown on 15 February 2021. Tools are operational, production has been resumed and will ramp up over time to pre-outage levels.",
+        "url": "https://timestech.in/infineon-re-ramps-production-in-austin/",
+        "language": "en",
+        "published": "2021-03-22"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 79,
+    "high": 166,
+    "quotes": [
+      {
+        "text": "Meanwhile, we have reached pre-shutdown output levels again at our Austin site.",
+        "url": "https://www.roic.ai/quote/IFNNF/transcripts/2021-year/3-quarter",
+        "language": "en",
+        "published": "2021-08-03"
+      },
+      {
+        "text": "Following a pause in manufacturing, production increased over the following months, and the facility was back to full capacity by July.",
+        "url": "https://www.infineon.com/assets/row/public/documents/corporate/investors/annual-reports/2021/infineon-annual-report-report-v11-00-en.pdf",
+        "language": "en",
+        "published": "2021-11-25"
+      }
+    ],
+    "about": false,
+    "measures": "output",
+    "reached": null
+  },
+  "forecasts": [
+    {
+      "low": 106,
+      "high": 135,
+      "quotes": [
+        {
+          "text": "For most product categories from Austin, we expect to reach pre-shutdown output levels in June 2021.",
+          "url": "https://timestech.in/infineon-re-ramps-production-in-austin/",
+          "language": "en",
+          "published": "2021-03-22"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    },
+    {
+      "low": 106,
+      "high": 135,
+      "quotes": [
+        {
+          "text": "Production was revamped swiftly by our operations team, but we expect it will be June until we reach pre-shutdown output levels.",
+          "url": "https://www.roic.ai/quote/IFNNF/transcripts/2021-year/2-quarter",
+          "language": "en",
+          "published": "2021-05-04"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Infineon never gave a restart date. Power to Austin's chip makers was still off on 17 February (day 2), it said by 26 February that it had begun restarting, and by 22 March (day 35) that production had resumed, so the restart lies between days 2 and 35. \"By July\" is read as any time up to 31 July. The low end of 79 is worked out: on 4 May (day 78) the company still expected to need until June. The annual report's date is its copy deadline."
+}

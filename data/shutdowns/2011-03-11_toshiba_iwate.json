@@ -19,6 +19,12 @@
       "url": "https://toshiba.semicon-storage.com/content/dam/toshiba-ss-v3/apc/ja/company/technical-review/pdf/bcp_jp.pdf",
       "language": "ja",
       "published": "2025-01-01"
+    },
+    {
+      "text": "Toshiba Corp. said Monday its subsidiary's microchip-making factory in Kitakami, Iwate Prefecture, resumed part of its operations after they were suspended due to the March 11 earthquake.",
+      "url": "https://www.thefreelibrary.com/Toshiba+Electronics+restarts+partial+operations+at+quake-hit+plant.-a0254253403",
+      "language": "en",
+      "published": "2011-04-18"
     }
   ],
   "days_stopped": {
@@ -76,5 +82,5 @@
     }
   ],
   "checks": [],
-  "notes": "Iwate Toshiba Electronics in Kitakami. The 80 days come from a company paper of 2025, dated only by year. It gave up on repairing an older line for smaller wafers."
+  "notes": "Iwate Toshiba Electronics in Kitakami. It put off the restart planned for 11 April because of the aftershocks, so the days run through the quakes of 7 and 11 April. The 80 days come from a company paper of 2025, dated only by year. It gave up on repairing an older line for smaller wafers."
 }

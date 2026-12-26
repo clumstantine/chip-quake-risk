@@ -1,0 +1,59 @@
+{
+  "id": "2011-10_toshiba_pathum_thani",
+  "plant": "Toshiba Pathum Thani",
+  "company": "Toshiba",
+  "country": "Thailand",
+  "event": "2011 Thailand floods",
+  "start": "2011-10-01",
+  "start_precision": "month",
+  "cause": "flood",
+  "evidence": [
+    {
+      "text": "TST was forced to halt production in October 2011 when its factory in the Bangkadi Industrial Park in Patumtani, immediately north of Bangkok, was inundated by flood waters.",
+      "url": "https://siliconsemiconductor.net/article/78144/Toshiba_opens_new_semiconductor_plant_in_Thailand",
+      "language": "en",
+      "published": "2013-08-29"
+    }
+  ],
+  "days_stopped": {
+    "low": 367,
+    "high": 406,
+    "quotes": [
+      {
+        "text": "昨年のタイ洪水の被害を受け操業を停止していた、タイ パトウンタニ県にある東芝セミコンダクタ・タイ社（以下、TST）の既存工場での一時的な操業を11月初旬から再開し、本日から順次出荷します。",
+        "url": "https://www.global.toshiba/jp/news/corporate/2012/11/pr1401.html",
+        "language": "ja",
+        "published": "2012-11-14"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 518,
+    "high": 698,
+    "quotes": [
+      {
+        "text": "The firm has also started mass production, marking the company's full recovery from the devastating flooding of 2011.",
+        "url": "https://siliconsemiconductor.net/article/78144/Toshiba_opens_new_semiconductor_plant_in_Thailand",
+        "language": "en",
+        "published": "2013-08-29"
+      },
+      {
+        "text": "Construction started in July 2012, limited production began this April, and the facility is now operating at its current target capacity.",
+        "url": "https://siliconsemiconductor.net/article/78144/Toshiba_opens_new_semiconductor_plant_in_Thailand",
+        "language": "en",
+        "published": "2013-08-29"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "An assembly plant, Toshiba Semiconductor (Thailand), which moved for good. The restart of November 2012 was a stopgap in part of the flooded building. Full means that the new plant in Prachinburi had reached its \"current target capacity\", which was reported as Toshiba's full recovery. How that compares with output before the flood isn't stated. Until then, plants in Japan and Malaysia and outside suppliers filled in. The ranges cover any day in October 2011 for the stop, 1 to 10 November 2012 for the restart, and April to 29 August 2013 for full."
+}

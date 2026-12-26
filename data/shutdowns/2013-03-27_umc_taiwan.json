@@ -1,0 +1,45 @@
+{
+  "id": "2013-03-27_umc_taiwan",
+  "plant": "UMC Taiwan",
+  "company": "UMC",
+  "country": "Taiwan",
+  "event": "27 March 2013 Nantou earthquake",
+  "start": "2013-03-27",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "南投仁愛鄉昨（27）日上午10時3分發生芮氏規模6.1級地震",
+      "url": "https://www.ctee.com.tw/news/20130328700127-439901",
+      "language": "zh",
+      "published": "2013-03-28"
+    },
+    {
+      "text": "聯電指出，少數機台地震後出現當機，需時間恢復，但影響有限。",
+      "url": "https://www.ctee.com.tw/news/20130328700127-439901",
+      "language": "zh",
+      "published": "2013-03-28"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "聯電指出，少數機台地震後出現當機，需時間恢復，但影響有限。",
+        "url": "https://www.ctee.com.tw/news/20130328700127-439901",
+        "language": "zh",
+        "published": "2013-03-28"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "UMC spoke for the whole company. A few machines went down and needed time to recover, and it called the effect limited."
+}

@@ -1,0 +1,82 @@
+{
+  "id": "2002-03-31_promos_hsinchu",
+  "plant": "ProMOS Hsinchu",
+  "company": "ProMOS",
+  "country": "Taiwan",
+  "event": "2002 Hualien earthquake",
+  "start": "2002-03-31",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "ProMos Technologies Inc (茂德科技) said it lost less than a day's worth of production after equipment shut down automatically when the 6.8-magnitude earthquake hit the island, killing five people and injuring more than 270 others.",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2002/04/02/0000130244",
+      "language": "en",
+      "published": "2002-04-02"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "ProMos Technologies Inc (茂德科技) said it lost less than a day's worth of production after equipment shut down automatically when the 6.8-magnitude earthquake hit the island, killing five people and injuring more than 270 others.",
+        "url": "https://www.taipeitimes.com/News/biz/archives/2002/04/02/0000130244",
+        "language": "en",
+        "published": "2002-04-02"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 5,
+    "high": null,
+    "quotes": [
+      {
+        "text": "한편 D램업체들은 이같은 피해를 만회하기 위해 잇따라 정비작업에 돌입했으며 앞으로 일주일내에 풀가동체제로 복귀할 수 있기 때문에 향후 출하차질은 없을 것이라고 밝혔다.",
+        "url": "https://www.etnews.com/200204060011",
+        "language": "ko",
+        "published": "2002-04-06"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [
+    {
+      "low": 5,
+      "high": 13,
+      "quotes": [
+        {
+          "text": "한편 D램업체들은 이같은 피해를 만회하기 위해 잇따라 정비작업에 돌입했으며 앞으로 일주일내에 풀가동체제로 복귀할 수 있기 때문에 향후 출하차질은 없을 것이라고 밝혔다.",
+          "url": "https://www.etnews.com/200204060011",
+          "language": "ko",
+          "published": "2002-04-06"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    },
+    {
+      "low": 7,
+      "high": null,
+      "quotes": [
+        {
+          "text": "특히 대만의 4대 D램업체인 난야테크놀로지와 윈본드일렉트로닉스, 파워칩 세미컨덕터, 프로모스테크놀로지 등은 지진에 따른 생산라인의 이상으로 최소 1주일 이상 가동차질을 겪은 것으로 드러났다.",
+          "url": "https://www.etnews.com/200204060011",
+          "language": "ko",
+          "published": "2002-04-06"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "press"
+    }
+  ],
+  "checks": [],
+  "notes": "The machines shut themselves down. ProMOS gave the loss as less than a day's production, which is read here as a stop of less than a day. A Korean paper of 6 April (day 6) reported from Taiwan's press that the four big memory makers had been disrupted for at least a week, worse than they had first announced, so it's entered as the press's forecast. The makers themselves said, as a group, that they could be fully running within a week, so full came on day 5 at the earliest. ProMOS replied only that it had lost a few hundred wafers, not thousands."
+}

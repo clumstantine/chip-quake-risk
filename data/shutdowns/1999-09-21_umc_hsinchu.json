@@ -19,10 +19,56 @@
       "url": "https://www.gvm.com.tw/article/6028",
       "language": "zh",
       "published": "1999-11-01"
+    },
+    {
+      "text": "At the time of this announcement, the Hsinchu Science Park is still without power.",
+      "url": "https://www.umc.com/en/News/press_release/Content/corporate/19990922",
+      "language": "en",
+      "published": "1999-09-23"
     }
   ],
-  "days_stopped": "Not stated",
-  "days_to_50": "Not stated",
+  "days_stopped": {
+    "low": 2,
+    "high": 6,
+    "quotes": [
+      {
+        "text": "At the time of this announcement, the Hsinchu Science Park is still without power.",
+        "url": "https://www.umc.com/en/News/press_release/Content/corporate/19990922",
+        "language": "en",
+        "published": "1999-09-23"
+      },
+      {
+        "text": "Power at UMC Group has been restored, and 90% of the machinery in UMC Group's fabs has already returned to production.",
+        "url": "https://www.umc.com/en/News/press_release/Content/corporate/19990922",
+        "language": "en",
+        "published": "1999-09-27"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "days_to_50": {
+    "low": 2,
+    "high": 6,
+    "quotes": [
+      {
+        "text": "At the time of this announcement, the Hsinchu Science Park is still without power.",
+        "url": "https://www.umc.com/en/News/press_release/Content/corporate/19990922",
+        "language": "en",
+        "published": "1999-09-23"
+      },
+      {
+        "text": "Power at UMC Group has been restored, and 90% of the machinery in UMC Group's fabs has already returned to production.",
+        "url": "https://www.umc.com/en/News/press_release/Content/corporate/19990922",
+        "language": "en",
+        "published": "1999-09-27"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
   "days_to_90": {
     "low": 8,
     "high": 8,
@@ -43,17 +89,50 @@
     "high": 10,
     "quotes": [
       {
+        "text": "As of today, UMC Group has returned to 100% pre-earthquake production levels in all of our facilities in Hsinchu.",
+        "url": "https://www.umc.com/en/News/press_release/Content/corporate/19990922",
+        "language": "en",
+        "published": "1999-10-01"
+      },
+      {
         "text": "十月一日，中午十二點，聯電在網路上發布即時新聞稿，告知媒體與客戶：「聯電集團回復地震前百分之百的產出水準。」",
         "url": "https://www.gvm.com.tw/article/6028",
         "language": "zh",
         "published": "1999-11-01"
+      },
+      {
+        "text": "On Friday, UMC Group in Hsinchu said its wafer fabs in the city's science park had returned to “100% pre-earthquake production levels.”",
+        "url": "https://www.eetimes.com/quake-update-with-fabs-back-in-operation-attention-turns-to-yields/",
+        "language": "en",
+        "published": "1999-10-04"
       }
     ],
     "about": false,
     "measures": "output",
     "reached": "1999-10-01"
   },
-  "forecasts": [],
+  "forecasts": [
+    {
+      "low": 5,
+      "high": 5,
+      "quotes": [
+        {
+          "text": "after Taiwan Power Company has begun supplying power, it will require three days to complete our inspection and maintenance operations before returning to normal production.",
+          "url": "https://www.umc.com/en/News/press_release/Content/corporate/19990922",
+          "language": "en",
+          "published": "1999-09-23"
+        },
+        {
+          "text": "Taiwan Power Company estimates that 70% of UMC Group's power requirements in the Science Park will be restored by this afternoon (9/23 Taiwan time).",
+          "url": "https://www.umc.com/en/News/press_release/Content/corporate/19990922",
+          "language": "en",
+          "published": "1999-09-23"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
   "checks": [],
-  "notes": "The UMC group's eight fabs. The article counts 21 September as day one, so its \"ninth day\" is 29 September. The magazine is dated only by month."
+  "notes": "The UMC group's eight fabs. No source gives the day the first machines restarted. The park had no power on the afternoon of 23 September (day 2), and 90% of the machines were back in production by the 27th (day 6), so the ranges for the restart and for half are worked out from those two notices. The magazine counts 21 September as day one, so its \"ninth day\" is 29 September. It's dated only by month. UMC's page holds several updates under one date, and the undated one about 100% is dated 1 October by the magazine and by EE Times, which wrote on Monday 4 October that UMC said so on Friday. UMC put its loss at 25% of September's sales and at first 12.5% of October's, which its foundry chief later expected to shrink to about 5%."
 }

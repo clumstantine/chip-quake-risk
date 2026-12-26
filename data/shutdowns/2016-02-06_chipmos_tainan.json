@@ -1,0 +1,52 @@
+{
+  "id": "2016-02-06_chipmos_tainan",
+  "plant": "ChipMOS Tainan",
+  "company": "ChipMOS",
+  "country": "Taiwan",
+  "event": "2016 Meinong earthquake",
+  "start": "2016-02-06",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "105/2/6凌晨3:57高雄美濃大地震對本公司財務、業務並無重大影響。",
+      "url": "https://n.yam.com/Article/20160206547129",
+      "language": "zh",
+      "published": "2016-02-06"
+    },
+    {
+      "text": "台南廠人員平安無事，僅設備和線上產品有些許受損，目前確認統計中。",
+      "url": "https://n.yam.com/Article/20160206547129",
+      "language": "zh",
+      "published": "2016-02-06"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 0,
+      "high": 0.84,
+      "quotes": [
+        {
+          "text": "預計今天稍晚可以全面恢復生產。",
+          "url": "https://n.yam.com/Article/20160206547129",
+          "language": "zh",
+          "published": "2016-02-06"
+        },
+        {
+          "text": "105/2/6凌晨3:57高雄美濃大地震對本公司財務、業務並無重大影響。",
+          "url": "https://n.yam.com/Article/20160206547129",
+          "language": "zh",
+          "published": "2016-02-06"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Assembly and test, not a wafer fab. ChipMOS told the stock exchange the same day that machines and products on the line were slightly damaged and that it expected full production later that day. No source here says which lines stopped or whether it met that. 0.84 is the time from the quake at 3:57 to midnight."
+}

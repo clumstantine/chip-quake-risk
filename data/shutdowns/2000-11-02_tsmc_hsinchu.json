@@ -1,0 +1,51 @@
+{
+  "id": "2000-11-02_tsmc_hsinchu",
+  "plant": "TSMC Hsinchu",
+  "company": "TSMC",
+  "country": "Taiwan",
+  "event": "2 November 2000 Hsinchu power cut",
+  "start": "2000-11-02",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "Taiwan's top chip maker TSMC shut down its factory in the Hsinchu Science Park for 12 hours following a power outage caused by an explosion.",
+      "url": "https://www.theregister.co.uk/2000/11/02/chip_plants_shut_in_taiwan/",
+      "language": "en",
+      "published": "2000-11-02"
+    },
+    {
+      "text": "Other semiconductor companies also shut their fabs after the 2.40am blow up at a distribution station run by the state owned Taiwan Power co.",
+      "url": "https://www.theregister.co.uk/2000/11/02/chip_plants_shut_in_taiwan/",
+      "language": "en",
+      "published": "2000-11-02"
+    }
+  ],
+  "days_stopped": {
+    "low": 0.5,
+    "high": 0.5,
+    "quotes": [
+      {
+        "text": "Taiwan's top chip maker TSMC shut down its factory in the Hsinchu Science Park for 12 hours following a power outage caused by an explosion.",
+        "url": "https://www.theregister.co.uk/2000/11/02/chip_plants_shut_in_taiwan/",
+        "language": "en",
+        "published": "2000-11-02"
+      },
+      {
+        "text": "TSMC said four of its chip plants were affected for about 12 hours following the outage according to Bloomberg.",
+        "url": "https://www.theregister.co.uk/2000/11/02/chip_plants_shut_in_taiwan/",
+        "language": "en",
+        "published": "2000-11-02"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "An explosion at a Taipower substation cut the park's power at 2:40 in the morning, and four of TSMC's plants there were down for about 12 hours. TSMC had to wait until its nitrogen supply was back to normal. The article came out about 16 hours after the power failed and doesn't say when output was back to normal."
+}

@@ -1,0 +1,45 @@
+{
+  "id": "2003-05-26_nec_yamagata",
+  "plant": "NEC Yamagata",
+  "company": "NEC Electronics",
+  "country": "Japan",
+  "event": "26 May 2003 Miyagi earthquake",
+  "start": "2003-05-26",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "The earthquake struck Tohoku district on Monday (May 26) where major electronics manufacturers such as Amkor, Fujitsu, Motorola, NEC and Toshiba have operations. All production was suspended immediately after the earthquake.",
+      "url": "https://www.eetimes.com/fabs-quickly-recovering-from-japan-earthquake/",
+      "language": "en",
+      "published": "2003-05-30"
+    },
+    {
+      "text": "NEC Electronics Corp.'s Yamagata fab in the Tohoku district fabricates system-on-chip LSIs using 8- and 5-inch wafers.",
+      "url": "https://www.eetimes.com/fabs-quickly-recovering-from-japan-earthquake/",
+      "language": "en",
+      "published": "2003-05-30"
+    }
+  ],
+  "days_stopped": {
+    "low": 0.4,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "Farther from the quake's epicenter, operations there were only suspended about 10 hours and resumed the next day.",
+        "url": "https://www.eetimes.com/fabs-quickly-recovering-from-japan-earthquake/",
+        "language": "en",
+        "published": "2003-05-30"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": "2003-05-27"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "Ten hours is about 0.4 of a day, and by the calendar it restarted the next day, so the range covers both."
+}

@@ -1,0 +1,65 @@
+{
+  "id": "2011-03-15_toshiba_yokkaichi",
+  "plant": "Toshiba Yokkaichi",
+  "company": "Toshiba",
+  "country": "Japan",
+  "event": "15 March 2011 Shizuoka earthquake",
+  "start": "2011-03-15",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "四日市工場（三重県四日市市）",
+      "url": "https://xtech.nikkei.com/dm/article/NEWS/20110318/190475/",
+      "language": "ja",
+      "published": "2011-03-18"
+    },
+    {
+      "text": "同拠点は3月15日夜に発生した静岡県東部地震の際にも、震度3の揺れを受けて一部の製造装置が停止した",
+      "url": "https://xtech.nikkei.com/dm/article/NEWS/20110318/190475/",
+      "language": "ja",
+      "published": "2011-03-18"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "同拠点は3月15日夜に発生した静岡県東部地震の際にも、震度3の揺れを受けて一部の製造装置が停止した",
+        "url": "https://xtech.nikkei.com/dm/article/NEWS/20110318/190475/",
+        "language": "ja",
+        "published": "2011-03-18"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "同拠点は3月15日夜に発生した静岡県東部地震の際にも、震度3の揺れを受けて一部の製造装置が停止した",
+        "url": "https://xtech.nikkei.com/dm/article/NEWS/20110318/190475/",
+        "language": "ja",
+        "published": "2011-03-18"
+      },
+      {
+        "text": "このときには、3月16日午前7時時点でほぼ復旧した。",
+        "url": "https://xtech.nikkei.com/dm/article/NEWS/20110318/190475/",
+        "language": "ja",
+        "published": "2011-03-18"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": "2011-03-16"
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "A shake of only 3 on Japan's scale stopped some machines late on 15 March. Almost everything was back by 7 the next morning."
+}

@@ -22,7 +22,7 @@
     }
   ],
   "days_stopped": {
-    "low": 2,
+    "low": 0,
     "high": 3,
     "quotes": [
       {
@@ -38,7 +38,33 @@
   },
   "days_to_50": "Not stated",
   "days_to_90": "Not stated",
-  "days_to_full": "Not stated",
+  "days_to_full": {
+    "low": 2,
+    "high": 51,
+    "quotes": [
+      {
+        "text": "台積電表示，晶圓6廠與晶圓14B廠如預期於地震後2至3天順利恢復正常運作",
+        "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8D%97%E7%A7%91%E5%BB%A013%E6%97%A5%E5%B0%87%E5%85%A8%E9%9D%A2%E5%BE%A9%E5%B7%A5-110523036.html",
+        "language": "zh",
+        "published": "2016-02-12"
+      },
+      {
+        "text": "現在台南的6廠跟14B已經完全回復正常",
+        "url": "https://ntdtv.com.tw/b5/20160212/video/165761.html",
+        "language": "zh",
+        "published": "2016-02-12"
+      },
+      {
+        "text": "雖然2月南台灣強震影響晶片產出，但目前所有生產線已回復正常量產",
+        "url": "https://www.chinatimes.com/newspapers/20160328000032-260202",
+        "language": "zh",
+        "published": "2016-03-28"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
   "forecasts": [
     {
       "low": 2,
@@ -56,5 +82,5 @@
     }
   ],
   "checks": [],
-  "notes": "On 17 February TSMC said some of this fab's equipment would also take longer than it first estimated, and that wafers would arrive 5 to 20 days late."
+  "notes": "TSMC said on 12 February that this fab had been back to normal 2 to 3 days after the quake. But on 17 February it wrote that some of this fab's equipment would take longer than it first estimated, and that wafers would arrive 5 to 20 days late. By 28 March a newspaper said every TSMC line was back to normal, so full is 2 to 51 days."
 }

@@ -1,0 +1,46 @@
+{
+  "id": "2011-04-07_epson_sakata",
+  "plant": "Epson Sakata",
+  "company": "Seiko Epson",
+  "country": "Japan",
+  "event": "7 April 2011 Miyagi earthquake",
+  "start": "2011-04-07",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "坂田事業所， 東北エプソン | 山形県酒田市 | 被害なし | 4 月 7 日の地震による 停電で生産停止。 4 月 11 日から生産再開 | インクジェットプリンタ 部品，半導体",
+      "url": "https://doi.org/10.34382/00001003",
+      "language": "ja",
+      "published": "2011-09-01"
+    },
+    {
+      "text": "表1は，『日経ものづくり』2011年5月号に掲載された，東日本に工場を置く主な部品・材料メーカーの被害状況をまとめたものである。",
+      "url": "https://doi.org/10.34382/00001003",
+      "language": "ja",
+      "published": "2011-09-01"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "milestone": "days_stopped",
+      "low": 4,
+      "high": 4,
+      "made_by": "company",
+      "quotes": [
+        {
+          "text": "坂田事業所， 東北エプソン | 山形県酒田市 | 被害なし | 4 月 7 日の地震による 停電で生産停止。 4 月 11 日から生産再開 | インクジェットプリンタ 部品，半導体",
+          "url": "https://doi.org/10.34382/00001003",
+          "language": "ja",
+          "published": "2011-09-01"
+        }
+      ]
+    }
+  ],
+  "checks": [],
+  "notes": "The quake of 7 April cut the power and stopped production, but didn't damage the plant. The restart on 11 April is from a trade magazine's survey of plants, reprinted in a university paper that misprints Sakata's first character. The survey uses the same words for restarts that were still to come, so this one may have been only a plan, though it probably happened. It's entered as a forecast. It covers Epson's Sakata Plant and its unit Tohoku Epson, which make chips and inkjet printer parts."
+}

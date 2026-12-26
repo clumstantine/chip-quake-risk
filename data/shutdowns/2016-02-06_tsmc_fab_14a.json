@@ -22,7 +22,7 @@
     }
   ],
   "days_stopped": {
-    "low": 7,
+    "low": 0,
     "high": 7,
     "quotes": [
       {
@@ -36,13 +36,45 @@
         "url": "https://ec.ltn.com.tw/article/paper/958214",
         "language": "zh",
         "published": "2016-02-16"
+      },
+      {
+        "text": "台積電南科14A廠有4條產線，其中2條雖已恢復，但僅開出3成產能，另外2條仍在停擺檢修中",
+        "url": "https://ntdtv.com.tw/b5/20160212/video/165761.html",
+        "language": "zh",
+        "published": "2016-02-12"
       }
     ],
     "about": true,
     "measures": "not stated",
     "reached": null
   },
-  "days_to_50": "Not stated",
+  "days_to_50": {
+    "low": 0,
+    "high": 7,
+    "quotes": [
+      {
+        "text": "受影響較嚴重的晶圓14A廠今天產能已恢復超過8成水準",
+        "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8D%97%E7%A7%91%E5%BB%A013%E6%97%A5%E5%B0%87%E5%85%A8%E9%9D%A2%E5%BE%A9%E5%B7%A5-110523036.html",
+        "language": "zh",
+        "published": "2016-02-12"
+      },
+      {
+        "text": "機台當然是有一些影響，但是現在已經恢復到超過80%，明天就可以到100%。",
+        "url": "https://ntdtv.com.tw/b5/20160212/video/165761.html",
+        "language": "zh",
+        "published": "2016-02-12"
+      },
+      {
+        "text": "直到13日才完全恢復產能。",
+        "url": "https://www.cw.com.tw/article/5074578",
+        "language": "zh",
+        "published": "2016-02-16"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
   "days_to_90": "Not stated",
   "days_to_full": {
     "low": 7,
@@ -102,5 +134,5 @@
     }
   ],
   "checks": [],
-  "notes": "TSMC's spokesperson said 85% of the tools were back by 12 February and all of them on the 13th. But on 17 February the company wrote that this fab's equipment would take longer to recover than it first estimated, and that wafers would arrive 10 to 50 days late. By 28 March a newspaper said every line was back to normal."
+  "notes": "A magazine and a newspaper wrote that this fab was down for about a week, but TSMC said it was over 80% back on 12 February (day 6), and an engineer told a newspaper that two of its four lines were running again, at 30% of capacity. So some production restarted by day 6, and no source here gives the day. Those two figures for the same day disagree, so half is given up to the 13th (day 7), when the magazine says it was fully back. TSMC expected 100% on the 13th, but on the 17th it wrote that this fab's equipment would take longer to recover than it first estimated, and that wafers would arrive 10 to 50 days late. By 28 March a newspaper said every line was back to normal."
 }

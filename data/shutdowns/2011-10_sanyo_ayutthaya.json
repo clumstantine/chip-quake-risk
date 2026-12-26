@@ -1,0 +1,51 @@
+{
+  "id": "2011-10_sanyo_ayutthaya",
+  "plant": "Sanyo Ayutthaya",
+  "company": "ON Semiconductor",
+  "country": "Thailand",
+  "event": "2011 Thailand floods",
+  "start": "2011-10-01",
+  "start_precision": "month",
+  "cause": "flood",
+  "evidence": [
+    {
+      "text": "More news this week from companies reassessing their plans following the devastating Thailand flooding.",
+      "url": "https://sst.semiconductor-digest.com/2011/12/stats-chippac-thai-plant-offline-until-1q12",
+      "language": "en",
+      "published": "2011-12-09"
+    },
+    {
+      "text": "In October On Semiconductor suspended indefinitely its local operations, formerly owned by Sanyo Semiconductor and acquired earlier this year.",
+      "url": "https://sst.semiconductor-digest.com/2011/12/stats-chippac-thai-plant-offline-until-1q12",
+      "language": "en",
+      "published": "2011-12-09"
+    }
+  ],
+  "days_stopped": {
+    "low": 39,
+    "high": null,
+    "quotes": [
+      {
+        "text": "In October On Semiconductor suspended indefinitely its local operations, formerly owned by Sanyo Semiconductor and acquired earlier this year.",
+        "url": "https://sst.semiconductor-digest.com/2011/12/stats-chippac-thai-plant-offline-until-1q12",
+        "language": "en",
+        "published": "2011-12-09"
+      },
+      {
+        "text": "So it is ceasing all production at its Sanyo Semiconductor sites in Ayutthaya, Thailand, and will keep limited production at the Bang Pa In facility, a decision that affects some 1600 employees.",
+        "url": "https://sst.semiconductor-digest.com/2011/12/stats-chippac-thai-plant-offline-until-1q12",
+        "language": "en",
+        "published": "2011-12-09"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "This plant closed for good. It probed, assembled and tested chips in the Rojana estate, in ON Semiconductor's Sanyo division. The low end only says it was still stopped on 9 December 2011, when the company had decided not to restart: 39 days if it stopped on the last day of October, and more if earlier. Most of its output was to move to other plants. The Bang Pa In plant flooded later, was to keep limited production, and isn't part of this record."
+}

@@ -1,0 +1,45 @@
+{
+  "id": "2022-03-16_kioxia_kitakami",
+  "plant": "Kioxia Kitakami",
+  "company": "Kioxia",
+  "country": "Japan",
+  "event": "2022 Fukushima earthquake",
+  "start": "2022-03-16",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "ルネサス エレクトロニクスは2022年3月17日、同16日深夜に発生し宮城県と福島県で最大震度6強を観測した地震による影響について発表した。",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2203/17/news169.html",
+      "language": "ja",
+      "published": "2022-03-17"
+    },
+    {
+      "text": "When the earthquake occurred, wafer input was partially damaged.",
+      "url": "https://www.trendforce.com/presscenter/news/20220317-11162.html",
+      "language": "en",
+      "published": "2022-03-17"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "一方、キオクシアでは、北上工場（岩手県北上市）で一部の製造装置が揺れを検知し、自動停止したものの、生産は継続している。",
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/2203/17/news169.html",
+        "language": "ja",
+        "published": "2022-03-17"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "Sources disagree. EE Times Japan wrote on 17 March that some tools stopped by themselves when they felt the shaking but production went on, though its headline says the plant stopped for a time. Kioxia's press office told it that the effect on production was still being checked. TrendForce wrote on the same day that the K1 fab was shut down for inspection. The record follows the text of the EE Times Japan article, and no source says when the tools that stopped were back."
+}

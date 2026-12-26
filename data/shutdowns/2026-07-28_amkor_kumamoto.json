@@ -1,0 +1,63 @@
+{
+  "id": "2026-07-28_amkor_kumamoto",
+  "plant": "Amkor Kumamoto",
+  "company": "Amkor",
+  "country": "Japan",
+  "event": "2026 Kumamoto earthquake",
+  "start": "2026-07-28",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "熊本県内の半導体・エレクトロニクス工場の多くが地震発生を受けて稼働を停止した。",
+      "url": "https://chemicaldaily.com/archives/835514",
+      "language": "ja",
+      "published": "2026-07-30"
+    },
+    {
+      "text": "半導体後工程・テスト企業のアムコーテクノロジーでは熊本事業所（同大津町）、泗水事業所（同菊池市）の稼働を停止して点検を進めており操業・出荷への影響を確認中。",
+      "url": "https://chemicaldaily.com/archives/835514",
+      "language": "ja",
+      "published": "2026-07-30"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 1,
+    "high": 64,
+    "quotes": [
+      {
+        "text": "化学工業日報が２９日正午までに確認したところ",
+        "url": "https://chemicaldaily.com/archives/835514",
+        "language": "ja",
+        "published": "2026-07-30"
+      },
+      {
+        "text": "the impact of the July earthquake on our Kumamoto Japan facility.",
+        "url": "https://ir.amkor.com/static-files/70fef79b-6e7c-4f65-91d1-2ee19e575e3c",
+        "language": "en",
+        "published": "2026-10-26"
+      },
+      {
+        "text": "Our Japan facility returned to full operations within the quarter.",
+        "url": "https://ir.amkor.com/static-files/70fef79b-6e7c-4f65-91d1-2ee19e575e3c",
+        "language": "en",
+        "published": "2026-10-26"
+      },
+      {
+        "text": "As of September 30, we held $2.4 billion in cash and short-term investments",
+        "url": "https://ir.amkor.com/static-files/70fef79b-6e7c-4f65-91d1-2ee19e575e3c",
+        "language": "en",
+        "published": "2026-10-26"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "Two assembly and test sites, in Ozu and at Shisui in Kikuchi. They were still stopped at noon on 29 July. Amkor says only that it was back to full operations before the quarter ended on 30 September, so the range is worked out from those two dates."
+}

@@ -1,0 +1,86 @@
+{
+  "id": "2019-06-15_kioxia_yokkaichi",
+  "plant": "Kioxia Yokkaichi",
+  "company": "Kioxia",
+  "country": "Japan",
+  "event": "2019 Yokkaichi power cut",
+  "start": "2019-06-15",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "on Saturday, June 15, an unexpected power outage occurred in the Yokkaichi region in Japan, affecting production operations at the flash fabrication facilities operated by the company's joint venture partner, Toshiba Memory Corporation.",
+      "url": "https://www.westerndigital.com/company/newsroom/press-releases/2019/2019-06-27-western-digital-comments-on-power-outage-in-yokkaichi-region",
+      "language": "en",
+      "published": "2019-06-27"
+    },
+    {
+      "text": "15日に13分間の停電事故が発生し、NANDフラッシュ製造ラインが稼働停止した問題で、第2～第6製造棟が影響を受け",
+      "url": "https://pc.watch.impress.co.jp/docs/news/1193544.html",
+      "language": "ja",
+      "published": "2019-07-01"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 9,
+    "quotes": [
+      {
+        "text": "東芝メモリの四日市工場は２４日時点で一部の製造棟で操業を再開していない。停電は１５日１８時台に発生し、電力供給は同日に回復したものの、現在も生産ラインの復旧作業中という。",
+        "url": "https://newswitch.jp/p/18177",
+        "language": "ja",
+        "published": "2019-06-26"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 33,
+    "high": 47,
+    "quotes": [
+      {
+        "text": "東芝メモリのある社員は、今月半ばに操業を再開したとはいえ、全面復旧には時間がかかり、同社はなお既存の受注量に生産が追い付いていないと打ち明けた。",
+        "url": "https://www.newsweekjapan.jp/articles/-/34274?page=2",
+        "language": "ja",
+        "published": "2019-07-23"
+      },
+      {
+        "text": "an unexpected power outage occurred on June 15, affecting production operations at the flash fabrication facilities operated by TMC. Since that event, the WD and TMC teams have worked on recovery activities. And as of now, nearly all of the equipment in the fabs has returned to normal operations.",
+        "url": "https://www.storagenewsletter.com/2019/08/01/western-digital-fiscal-4q19-financial-results/",
+        "language": "en",
+        "published": "2019-08-01"
+      }
+    ],
+    "about": true,
+    "measures": "tools running",
+    "reached": null
+  },
+  "forecasts": [
+    {
+      "low": 26,
+      "high": 35,
+      "quotes": [
+        {
+          "text": "We are currently recovering production in the affected areas of the factory and expect that the vast majority of production equipment will be operational by mid-July.",
+          "url": "https://www.kioxia.com/en-jp/about/news/2019/20190628-1.html",
+          "language": "en",
+          "published": "2019-06-28"
+        },
+        {
+          "text": "7月中旬までには、ほぼ全ての装置が再稼働できるとの見通しを発表している。",
+          "url": "https://pc.watch.impress.co.jp/docs/news/1193544.html",
+          "language": "ja",
+          "published": "2019-07-01"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "The company was still called Toshiba Memory, and it shares the plant with Western Digital. Power was off for 13 minutes and hit all five buildings. On 24 June (day 9) some of them still hadn't restarted, which means the others had, and an employee told Reuters that operations resumed in mid-July. Full is a range, worked out from two reports: on 18 July (day 33, the date on Reuters' story, which was reprinted on the 23rd) the same employee said full recovery would take time, and by 1 August (day 47) Western Digital's CEO said nearly all the equipment was back to normal. Western Digital lost about 6 exabytes of wafers."
+}

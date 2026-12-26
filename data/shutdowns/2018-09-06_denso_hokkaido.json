@@ -1,0 +1,59 @@
+{
+  "id": "2018-09-06_denso_hokkaido",
+  "plant": "Denso Hokkaido",
+  "company": "Denso",
+  "country": "Japan",
+  "event": "2018 Hokkaido Eastern Iburi earthquake",
+  "start": "2018-09-06",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "デンソーは、車載用半導体センサーを生産するデンソー北海道（千歳市）が9月6日から停止していたが、10日から一部の稼働を再開しており、今後順次稼働範囲を広げていく方針である。",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/1809/11/news038.html",
+      "language": "ja",
+      "published": "2018-09-11"
+    },
+    {
+      "text": "2018年9月6日午前3時8分ごろに北海道で発生した大きな地震に伴い生じている北海道全域に及ぶ停電により、半導体や電子部品の生産拠点に影響が及んでいる。",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/1809/06/news096.html",
+      "language": "ja",
+      "published": "2018-09-06"
+    }
+  ],
+  "days_stopped": {
+    "low": 4,
+    "high": 4,
+    "quotes": [
+      {
+        "text": "デンソーは、車載用半導体センサーを生産するデンソー北海道（千歳市）が9月6日から停止していたが、10日から一部の稼働を再開しており、今後順次稼働範囲を広げていく方針である。",
+        "url": "https://monoist.itmedia.co.jp/mn/articles/1809/11/news038.html",
+        "language": "ja",
+        "published": "2018-09-11"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2018-09-10"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 4,
+    "high": null,
+    "quotes": [
+      {
+        "text": "デンソーは、車載用半導体センサーを生産するデンソー北海道（千歳市）が9月6日から停止していたが、10日から一部の稼働を再開しており、今後順次稼働範囲を広げていく方針である。",
+        "url": "https://monoist.itmedia.co.jp/mn/articles/1809/11/news038.html",
+        "language": "ja",
+        "published": "2018-09-11"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "Makes chip sensors for cars in Chitose. The quake blacked out the whole island. Only part of the plant restarted on 10 September, and no source found says when the rest did."
+}

@@ -1,0 +1,65 @@
+{
+  "id": "2021-02-15_nxp_austin",
+  "plant": "NXP Austin",
+  "company": "NXP",
+  "country": "United States",
+  "event": "2021 Texas winter storm",
+  "start": "2021-02-15",
+  "start_precision": "day",
+  "cause": "storm",
+  "evidence": [
+    {
+      "text": "The storm and subsequent loss of utilities damaged NXP’s two wafer manufacturing facilities in Austin and caused a full shutdown that began on February 15.",
+      "url": "https://www.nxp.com/company/about-nxp/newsroom/NW-NXP-RESUMES-OPERATIONS-AUSTIN",
+      "language": "en",
+      "published": "2021-03-11"
+    }
+  ],
+  "days_stopped": {
+    "low": 12,
+    "high": 24,
+    "quotes": [
+      {
+        "text": "Utilities were restored to the impacted facilities and clean room environments were deemed safe for personnel to return on February 27.",
+        "url": "https://www.nxp.com/company/about-nxp/newsroom/NW-NXP-RESUMES-OPERATIONS-AUSTIN",
+        "language": "en",
+        "published": "2021-03-11"
+      },
+      {
+        "text": "March 11, 2021 (GLOBE NEWSWIRE) -- NXP Semiconductors (NASDAQ: NXPI) today announced it has resumed initial operations at its manufacturing facilities in Austin, Texas",
+        "url": "https://www.nxp.com/company/about-nxp/newsroom/NW-NXP-RESUMES-OPERATIONS-AUSTIN",
+        "language": "en",
+        "published": "2021-03-11"
+      },
+      {
+        "text": "NXP said its two Austin fabrication plants are back up and running nearly a month after they lost power during statewide outages",
+        "url": "https://www.statesman.com/story/business/2021/03/12/nxp-could-lose-100-million-due-weather-shutdown-austin-plants/4664621001",
+        "language": "en",
+        "published": "2021-03-12"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 56,
+    "high": 63,
+    "quotes": [
+      {
+        "text": "I can tell you that about eight to nine weeks after the fact, so after Feb 15, we have been fully up and running in both facilities again. So by now both factories are 100% running again at the pre-storm -- pre-winter storm levels",
+        "url": "https://www.fool.com/earnings/call-transcripts/2021/04/27/nxp-semiconductors-nv-nxpi-q1-2021-earnings-call-t",
+        "language": "en",
+        "published": "2021-04-27"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "This covers NXP's two Austin fabs together, Oak Hill and ATMC. The company announced the restart on 11 March (day 24) without giving its date, and staff were first let back into the clean rooms on 27 February (day 12), so the restart lies between the two. NXP put the loss at about one month of wafer production by 11 March. The chief executive gave \"eight to nine weeks\" for both fabs being fully back, on the call of 27 April."
+}

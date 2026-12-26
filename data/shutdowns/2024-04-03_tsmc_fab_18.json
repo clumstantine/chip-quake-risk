@@ -1,0 +1,101 @@
+{
+  "id": "2024-04-03_tsmc_fab_18",
+  "plant": "TSMC Fab 18",
+  "company": "TSMC",
+  "country": "Taiwan",
+  "event": "2024 Hualien earthquake",
+  "part_of": "2024-04-03_tsmc_taiwan",
+  "start": "2024-04-03",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "the recovery rate of chip equipment operations at its most advanced factory, such as the Fab 18 in the Southern Taiwan Science Park's (南部科學園區) Tainan section, had exceeded 80 percent.",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2024/04/04/2003815903",
+      "language": "en",
+      "published": "2024-04-04"
+    },
+    {
+      "text": "TSMC's advanced 5/4/3nm process plants, boasting higher capacity utilization rates, did not evacuate personnel and managed to resume more than 90% of their operations within 6–8 hours post-quake",
+      "url": "https://www.trendforce.com/presscenter/news/20240404-12108.html",
+      "language": "en",
+      "published": "2024-04-04"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": {
+    "low": 0,
+    "high": 0.42,
+    "quotes": [
+      {
+        "text": "TSMC said in a separate statement late last night that more than 70 percent of its chipmaking tools had recovered within 10 hours of the earthquake",
+        "url": "https://www.taipeitimes.com/News/biz/archives/2024/04/04/2003815903",
+        "language": "en",
+        "published": "2024-04-04"
+      },
+      {
+        "text": "the recovery rate of chip equipment operations at its most advanced factory, such as the Fab 18 in the Southern Taiwan Science Park's (南部科學園區) Tainan section, had exceeded 80 percent.",
+        "url": "https://www.taipeitimes.com/News/biz/archives/2024/04/04/2003815903",
+        "language": "en",
+        "published": "2024-04-04"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "days_to_90": {
+    "low": 0,
+    "high": 1.67,
+    "quotes": [
+      {
+        "text": "managed to resume more than 90% of their operations within 6–8 hours post-quake",
+        "url": "https://www.trendforce.com/presscenter/news/20240404-12108.html",
+        "language": "en",
+        "published": "2024-04-04"
+      },
+      {
+        "text": "said yesterday that about 80 percent of its wafer manufacturing equipment had resumed operation and operation at new fabs had been fully restored.",
+        "url": "https://www.taipeitimes.com/News/biz/archives/2024/04/05/2003815956",
+        "language": "en",
+        "published": "2024-04-05"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_full": {
+    "low": 0.33,
+    "high": 1.67,
+    "quotes": [
+      {
+        "text": "said yesterday that about 80 percent of its wafer manufacturing equipment had resumed operation and operation at new fabs had been fully restored.",
+        "url": "https://www.taipeitimes.com/News/biz/archives/2024/04/05/2003815956",
+        "language": "en",
+        "published": "2024-04-05"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": "2024-04-04"
+  },
+  "forecasts": [
+    {
+      "low": 1,
+      "high": 1.67,
+      "quotes": [
+        {
+          "text": "newly built fabs (such as Fab 18 responsible for producing 3 and 5 nanometers wafers) expected to fully recover by the evening of the 4th",
+          "url": "https://www.trendforce.com/news/2024/04/05/news-after-taiwans-strong-earthquake-latest-recovery-progress-of-major-foundries/",
+          "language": "en",
+          "published": "2024-04-05"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "The plant in Tainan that makes 5, 4 and 3 nm chips. It's also part of the record for TSMC Taiwan, so don't count both. Its staff weren't evacuated. TrendForce, a research firm, put it at over 90% within 6 to 8 hours, while TSMC itself said over 80% within 10 hours, so 90% may have come later. The Taipei Times had TSMC saying late on 4 April that its new plants were fully restored. TrendForce's report of 5 April names Fab 18 as one of the new plants, but says only that it was expected to recover fully by the evening of 4 April."
+}

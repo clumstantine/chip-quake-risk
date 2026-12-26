@@ -1,0 +1,59 @@
+{
+  "id": "2011-03-11_rohm_tsukuba",
+  "plant": "Rohm Tsukuba",
+  "company": "Rohm",
+  "country": "Japan",
+  "event": "2011 Tohoku earthquake",
+  "start": "2011-03-11",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "ロームは、2011年3月13日に、電力供給などの問題から、半導体製造子会社2社の操業を停止していることを発表している。",
+      "url": "https://edn.itmedia.co.jp/edn/articles/1103/15/news085.html",
+      "language": "ja",
+      "published": "2011-03-15"
+    },
+    {
+      "text": "操業を停止しているのは、モノリシックICの前工程を担当するOKIセミコンダクタ宮城（宮城県大衡村）と、SiC（シリコンカーバイド）デバイスやトランジスタ、ダイオードの前工程を担当するロームつくば（茨城県つくば市）である。",
+      "url": "https://edn.itmedia.co.jp/edn/articles/1103/15/news085.html",
+      "language": "ja",
+      "published": "2011-03-15"
+    }
+  ],
+  "days_stopped": {
+    "low": 8,
+    "high": 8,
+    "quotes": [
+      {
+        "text": "Operation resumed partially on March 19, though water supply to the factory is not yet restored.",
+        "url": "https://www.semiconportal.com/en/quake/",
+        "language": "en",
+        "published": "2011-04-26"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2011-03-19"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 20,
+    "high": 20,
+    "quotes": [
+      {
+        "text": "Full operation resumed on March 31 (April 1)",
+        "url": "https://www.semiconportal.com/en/quake/",
+        "language": "en",
+        "published": "2011-04-26"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2011-03-31"
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "It stopped for lack of power and water. The sources say only that it was stopped by 13 March: 11 March is our reading. Rohm Wako and Rohm Apollo made its products meanwhile. The page with the restart dates is a list by Semiconductor Portal that was updated until 26 April 2011 and has no date of its own."
+}

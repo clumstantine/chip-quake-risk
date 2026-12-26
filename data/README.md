@@ -2,7 +2,7 @@
 
 Past shutdowns of chip plants, from 1995 on, and how long each plant took to come back.
 
-**These are only the first records, and no person has checked them yet.** An AI wrote them from the sources they quote. Don't rely on a row until its `person_check` says `agrees`.
+**No person has checked these records yet.** An AI wrote them from the sources they quote, and a second AI compared nearly all of them with those sources. Don't rely on a row until its `person_check` says `agrees`.
 
 - `shutdowns/` has one JSON file for each shutdown. This is the full record. Every number has a short quote from its source, in the original language, and a link.
 - `shutdowns.csv` has one row for each shutdown, for a spreadsheet. It's built from the JSON files and holds only what happened.
@@ -23,6 +23,7 @@ Past shutdowns of chip plants, from 1995 on, and how long each plant took to com
 | `days_to_50`, `days_to_90`, `days_to_full` | Days until half, 90% and all of normal output was back |
 | `_low`, `_high` | The range the sources give. A blank `_high` beside a filled `_low` means "at least". Both blank means no source says |
 | `_measures` | What the source counted: tools running, wafer starts, output or shipments |
+| `part_of` | The `id` of a wider record that already includes this plant, such as one for all of a company's plants. Count one or the other, never both |
 | `person_check` | `agrees` or `differs` if a person has compared the row with its sources, and `none` if nobody has yet |
 | `links` | The pages the row comes from |
 
@@ -56,7 +57,7 @@ The JSON files also say when a source wrote "about", and which date it gave.
 | `quote` | The words that say production carried on, copied from the source |
 | `url`, `language`, `published` | The page the quote comes from, its language, and the day it came out |
 
-A plant is here only if a source says its production wasn't stopped. A source that only says "no damage" isn't enough. Nobody has checked these rows by hand yet either.
+A plant is here only if a source says its production went on. A source that only says "no damage" isn't enough. If a source says that some of its machines stopped, it's in `shutdowns.csv` with 0 `days_stopped` instead, so count both when you ask how often plants stop. Nobody has checked these rows by hand yet either.
 
 ## Search lists
 

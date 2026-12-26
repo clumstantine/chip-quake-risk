@@ -1,0 +1,86 @@
+{
+  "id": "2016-04_amkor_kumamoto",
+  "plant": "Amkor Kumamoto",
+  "company": "Amkor",
+  "country": "Japan",
+  "event": "2016 Kumamoto earthquake",
+  "start": "2016-04-01",
+  "start_precision": "month",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "In April 2016, our Kumamoto factory was damaged by the earthquakes in Japan.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712717000011/amkr12311610k.htm",
+      "language": "en",
+      "published": "2017-01-01"
+    },
+    {
+      "text": "Our Kumamoto factory was damaged in the earthquakes and is operating on a limited basis today.",
+      "url": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-first-quarter-2016",
+      "language": "en",
+      "published": "2016-04-27"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 13,
+    "quotes": [
+      {
+        "text": "Our Kumamoto factory was damaged in the earthquakes and is operating on a limited basis today.",
+        "url": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-first-quarter-2016",
+        "language": "en",
+        "published": "2016-04-27"
+      },
+      {
+        "text": "Apr. 27, 2016-- Amkor Technology, Inc. (NASDAQ: AMKR), a leading provider of semiconductor packaging and test services",
+        "url": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-first-quarter-2016",
+        "language": "en",
+        "published": "2016-04-27"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 11,
+    "high": 77,
+    "quotes": [
+      {
+        "text": "Our Kumamoto factory was damaged in the earthquakes and is operating on a limited basis today.",
+        "url": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-first-quarter-2016",
+        "language": "en",
+        "published": "2016-04-27"
+      },
+      {
+        "text": "While production was restored at Kumamoto in the second quarter, our sales in the second quarter were reduced by approximately $15 million due to the temporary disruption in operations.",
+        "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712717000011/amkr12311610k.htm",
+        "language": "en",
+        "published": "2017-01-01"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [
+    {
+      "low": 88,
+      "high": 90,
+      "quotes": [
+        {
+          "text": "Repair work is being expedited, and we expect to ramp to full operational capacity over the next 11 weeks.",
+          "url": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-first-quarter-2016",
+          "language": "en",
+          "published": "2016-04-27"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "An assembly and test plant. Amkor doesn't say which day it stopped, so every range here is worked out from the quakes of 14 and 16 April. It was running in part by 27 April, and production was \"restored\" at some point before the end of June. The annual report's page shows no filing date, so its date here is the first day it could be."
+}

@@ -1,0 +1,57 @@
+{
+  "id": "2011-04-07_renesas_tsuruoka",
+  "plant": "Renesas Tsuruoka",
+  "company": "Renesas",
+  "country": "Japan",
+  "event": "7 April 2011 Miyagi earthquake",
+  "start": "2011-04-07",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "Renesas Yamagata Semiconductor Co., Ltd., Tsuruoka Factory (Front-end line)",
+      "url": "https://www.renesas.com/en/about/newsroom/update-9-regarding-impact-earthquake-renesas-electronics-operations-april-12-2011",
+      "language": "en",
+      "published": "2011-04-12"
+    },
+    {
+      "text": "Temporarily shut production after the earthquakes on April 7 and April 11 (Note 1).",
+      "url": "https://www.renesas.com/en/about/newsroom/update-9-regarding-impact-earthquake-renesas-electronics-operations-april-12-2011",
+      "language": "en",
+      "published": "2011-04-12"
+    },
+    {
+      "text": "Earthquake on April 7: 7.4-magnitude earthquake centered in Miyagi Prefecture that occurred on April 7, 11:37p.m.",
+      "url": "https://www.renesas.com/en/about/newsroom/update-9-regarding-impact-earthquake-renesas-electronics-operations-april-12-2011",
+      "language": "en",
+      "published": "2011-04-12"
+    }
+  ],
+  "days_stopped": {
+    "low": 1,
+    "high": 5,
+    "quotes": [
+      {
+        "text": "Temporarily shut production after the earthquakes on April 7 and April 11 (Note 1).",
+        "url": "https://www.renesas.com/en/about/newsroom/update-9-regarding-impact-earthquake-renesas-electronics-operations-april-12-2011",
+        "language": "en",
+        "published": "2011-04-12"
+      },
+      {
+        "text": "これまで生産設備の立ち上げ作業を続けていた津軽工場と鶴岡工場については、4月12日に生産を再開した。",
+        "url": "https://eetimes.itmedia.co.jp/ee/articles/1104/13/news072.html",
+        "language": "ja",
+        "published": "2011-04-13"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "A wafer plant in Yamagata. The company says the quakes of 7 and 11 April each stopped it, but dates only the restart after the second one, 12 April. So this range runs from the day after the first quake to 12 April, and the real figure is probably under 4 days. The return to full supply by 18 May is counted in the record for 11 March."
+}

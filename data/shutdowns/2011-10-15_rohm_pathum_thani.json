@@ -1,0 +1,66 @@
+{
+  "id": "2011-10-15_rohm_pathum_thani",
+  "plant": "Rohm Pathum Thani",
+  "company": "Rohm",
+  "country": "Thailand",
+  "event": "2011 Thailand floods",
+  "start": "2011-10-15",
+  "start_precision": "day",
+  "cause": "flood",
+  "evidence": [
+    {
+      "text": "Due to the effects of flooding in the country, the company had been forced to halt production of ICs, transistors, diodes, resistors, and tantalum capacitors (all five products it manufactures in Thailand).",
+      "url": "https://www.rohm.com/documents/11303/3279959/111221_news_e.pdf/cc4f61e6-636e-471e-970a-e77740621a2c?t=1639120998173",
+      "language": "en",
+      "published": "2011-12-21"
+    },
+    {
+      "text": "and then at ROHM Integrated Systems (Thailand) Co., Ltd., in Navanakom Industrial Park in Pathumthani on October 15.",
+      "url": "https://www.rohm.com/documents/11303/3279959/111221_news_e.pdf/cc4f61e6-636e-471e-970a-e77740621a2c?t=1639120998173",
+      "language": "en",
+      "published": "2011-12-21"
+    }
+  ],
+  "days_stopped": {
+    "low": 27,
+    "high": 42,
+    "quotes": [
+      {
+        "text": "manufacturing of some ICs, transistors, diodes, and resistors restarted on November 26",
+        "url": "https://www.rohm.com/documents/11303/3279959/111221_news_e.pdf/cc4f61e6-636e-471e-970a-e77740621a2c?t=1639120998173",
+        "language": "en",
+        "published": "2011-12-21"
+      },
+      {
+        "text": "11月中旬から一部生産を再開することができました",
+        "url": "https://yamahalabo.com/wp-content/uploads/2022/10/GIR_2012_19-22_J.pdf",
+        "language": "ja",
+        "published": "2012-03-31"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 78,
+      "high": 78,
+      "quotes": [
+        {
+          "text": "Officials plan to fully resume production on January 1, working primarily on the second and third floors.",
+          "url": "https://www.rohm.com/documents/11303/3279959/111221_news_e.pdf/cc4f61e6-636e-471e-970a-e77740621a2c?t=1639120998173",
+          "language": "en",
+          "published": "2011-12-21"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "An assembly and test plant, ROHM Integrated Systems (Thailand), which also makes resistors and capacitors. Rohm's own papers disagree on the restart: its notice of 21 December 2011 says 26 November (day 42), and its 2012 report says mid-November (days 27 to 36). Only some products restarted then, on the upper floors that stayed dry. Rohm says supply was back to normal in January 2012, but with help from other plants, so the plant's own full recovery is not stated. The 2012 report's date is the day its information was current."
+}

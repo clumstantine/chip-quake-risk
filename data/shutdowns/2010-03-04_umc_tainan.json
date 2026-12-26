@@ -1,0 +1,86 @@
+{
+  "id": "2010-03-04_umc_tainan",
+  "plant": "UMC Tainan",
+  "company": "UMC",
+  "country": "Taiwan",
+  "event": "2010 Jiasian earthquake",
+  "start": "2010-03-04",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "some production lines in Fab12A were halted due to the shutdown of certain equipment.",
+      "url": "https://www.umc.com/en/News/press_release/Content/corporate/20100305",
+      "language": "en",
+      "published": "2010-03-05"
+    },
+    {
+      "text": "The earthquake recorded on March 4th, 2010 did not impact the company's Hsinchu fabs and office areas.",
+      "url": "https://www.eetimes.com/tsmc-umc-lose-production-to-quake/",
+      "language": "en",
+      "published": "2010-03-04"
+    }
+  ],
+  "days_stopped": {
+    "low": 0.1,
+    "high": 1.7,
+    "quotes": [
+      {
+        "text": "5日晶圓雙雄臺積電、聯電，還有面板廠奇美電都說產能影響天數約1~2天",
+        "url": "https://www.ntdtv.com/b5/2010/03/05/a394986.html",
+        "language": "zh",
+        "published": "2010-03-05"
+      },
+      {
+        "text": "聯電媒體公關顏聖德：「(地震時)機臺當機嘛，已經陸續復工，大概1.5天後全能生產。」",
+        "url": "https://www.ntdtv.com/b5/2010/03/05/a394986.html",
+        "language": "zh",
+        "published": "2010-03-05"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 1.5,
+      "high": 3,
+      "quotes": [
+        {
+          "text": "聯電媒體公關顏聖德：「(地震時)機臺當機嘛，已經陸續復工，大概1.5天後全能生產。」",
+          "url": "https://www.ntdtv.com/b5/2010/03/05/a394986.html",
+          "language": "zh",
+          "published": "2010-03-05"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    },
+    {
+      "low": 3,
+      "high": 7,
+      "quotes": [
+        {
+          "text": "生產線要完全復工仍需3至5天時間",
+          "url": "https://www.ctee.com.tw/news/20100305700057-439901",
+          "language": "zh",
+          "published": "2010-03-05"
+        },
+        {
+          "text": "晶圓乘載座也需進行清理，完全復工需3至5個工作天。",
+          "url": "https://www.ctee.com.tw/news/20100305700057-439901",
+          "language": "zh",
+          "published": "2010-03-05"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "other"
+    }
+  ],
+  "checks": [],
+  "notes": "Fab 12A. Only some lines stopped, because certain machines shut themselves down, so the days are for those lines. UMC's press officer said on 5 March that machines were coming back, so the restart is somewhere between the quake and the end of that day. UMC put the loss at 1 to 1.5 days of the whole company's output, which isn't a recovery time, and planned to make it up at its Singapore fab."
+}

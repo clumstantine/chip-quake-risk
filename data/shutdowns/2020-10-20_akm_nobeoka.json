@@ -1,0 +1,116 @@
+{
+  "id": "2020-10-20_akm_nobeoka",
+  "plant": "AKM Nobeoka",
+  "company": "Asahi Kasei Microdevices",
+  "country": "Japan",
+  "event": "2020 Nobeoka plant fire",
+  "start": "2020-10-20",
+  "start_precision": "day",
+  "cause": "fire",
+  "evidence": [
+    {
+      "text": "10月20日に宮崎県延岡市にある弊社半導体製造工場 (生産センター 第二製造部) で発生した火災では、近隣住民の皆さま、お客さま、お取引先さま、関係各位には多大なるご心配とご迷惑をおかけしておりますこと、深くお詫び申し上げます。",
+      "url": "https://www.akm.com/jp/ja/about-us/news/information/20201030-information/",
+      "language": "ja",
+      "published": "2020-10-30"
+    },
+    {
+      "text": "本施設は、2020年10月20日に発生した火災により大きな被害を受けて以降、生産を停止しており、再活用に向けた補修工事など工場建屋利用として必要な対応を進めてまいりました。",
+      "url": "https://www.asahi-kasei.com/jp/news/2025/el251224.html",
+      "language": "ja",
+      "published": "2025-12-24"
+    }
+  ],
+  "days_stopped": {
+    "low": 1891,
+    "high": null,
+    "quotes": [
+      {
+        "text": "本施設は、2020年10月20日に発生した火災により大きな被害を受けて以降、生産を停止しており、再活用に向けた補修工事など工場建屋利用として必要な対応を進めてまいりました。",
+        "url": "https://www.asahi-kasei.com/jp/news/2025/el251224.html",
+        "language": "ja",
+        "published": "2025-12-24"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": {
+    "low": 1891,
+    "high": null,
+    "quotes": [
+      {
+        "text": "本施設は、2020年10月20日に発生した火災により大きな被害を受けて以降、生産を停止しており、再活用に向けた補修工事など工場建屋利用として必要な対応を進めてまいりました。",
+        "url": "https://www.asahi-kasei.com/jp/news/2025/el251224.html",
+        "language": "ja",
+        "published": "2025-12-24"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_90": {
+    "low": 1891,
+    "high": null,
+    "quotes": [
+      {
+        "text": "本施設は、2020年10月20日に発生した火災により大きな被害を受けて以降、生産を停止しており、再活用に向けた補修工事など工場建屋利用として必要な対応を進めてまいりました。",
+        "url": "https://www.asahi-kasei.com/jp/news/2025/el251224.html",
+        "language": "ja",
+        "published": "2025-12-24"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_full": {
+    "low": 1891,
+    "high": null,
+    "quotes": [
+      {
+        "text": "本施設は、2020年10月20日に発生した火災により大きな被害を受けて以降、生産を停止しており、再活用に向けた補修工事など工場建屋利用として必要な対応を進めてまいりました。",
+        "url": "https://www.asahi-kasei.com/jp/news/2025/el251224.html",
+        "language": "ja",
+        "published": "2025-12-24"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [
+    {
+      "low": 182,
+      "high": null,
+      "quotes": [
+        {
+          "text": "Production is now for obvious reasons completely halted, and the projection is that it will take at least half a year to recover.",
+          "url": "https://evertiq.com/design/49056",
+          "language": "en",
+          "published": "2020-11-05"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "press"
+    },
+    {
+      "low": 60,
+      "high": null,
+      "quotes": [
+        {
+          "text": "旭化成は6日、10月に火災が発生した宮崎県延岡市の半導体製造工場の復旧に少なくとも数カ月かかるとの見通しを示した。",
+          "url": "https://www.nikkei.com/article/DGXMZO65951780W0A101C2TJC000/",
+          "language": "ja",
+          "published": "2020-11-06"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "The plant never made chips again, so all four numbers are the day it was sold, and mean \"at least\". On 24 December 2025 the company agreed to hand the building to Asahi Yukizai, which makes valves. When the press said in April 2021 that it had given up on the plant, the company replied that nothing was decided. Customers were served by other makers, which isn't the plant recovering. The company's forecast of \"at least several months\" is read here as at least 60 days."
+}

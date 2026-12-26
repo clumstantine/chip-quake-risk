@@ -1,0 +1,78 @@
+{
+  "id": "1999-07-29_macronix_hsinchu",
+  "plant": "Macronix Hsinchu",
+  "company": "Macronix",
+  "country": "Taiwan",
+  "event": "1999 Taiwan power cut",
+  "start": "1999-07-29",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "said a spokesman for Macronix International Co. Ltd. “Some delivery delay will happen in August because of this power failure which we have no control of.",
+      "url": "https://www.eetimes.com/chip-makers-say-power-outages-could-hurt-taiwans-reputation/",
+      "language": "en",
+      "published": "1999-08-02"
+    },
+    {
+      "text": "The blackout, which lasted until dawn Friday in some areas, affected at least 10 million people, and put all of the fabs in the Hsinchu Park off-line for several hours.",
+      "url": "https://www.eetimes.com/power-outage-temporarily-throws-taiwan-fabs-offline/",
+      "language": "en",
+      "published": "1999-07-30"
+    },
+    {
+      "text": "The blackout started at 11:30 p.m. Thursday and affected most of the island except for the southwest",
+      "url": "https://www.thefreelibrary.com/Taiwan%27s+nuclear+plants+back+online+after+power+outage.-a055364600",
+      "language": "en",
+      "published": "1999-08-02"
+    }
+  ],
+  "days_stopped": {
+    "low": 0.08,
+    "high": 0.5,
+    "quotes": [
+      {
+        "text": "The blackout, which lasted until dawn Friday in some areas, affected at least 10 million people, and put all of the fabs in the Hsinchu Park off-line for several hours.",
+        "url": "https://www.eetimes.com/power-outage-temporarily-throws-taiwan-fabs-offline/",
+        "language": "en",
+        "published": "1999-07-30"
+      },
+      {
+        "text": "a half-day blackout last July when a transmission tower fell",
+        "url": "https://www.eetimes.com/tour-of-hsinchu-shows-fabs-closed-but-probably-not-seriously-damaged-by-quake",
+        "language": "en",
+        "published": "1999-09-21"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 0,
+      "high": 1.8,
+      "quotes": [
+        {
+          "text": "A spokesman for the science park said the area's 26 plants hope to restore full production by Saturday afternoon at the latest.",
+          "url": "https://www.thefreelibrary.com/Taiwan%27s+nuclear+plants+back+online+after+power+outage.-a055364600",
+          "language": "en",
+          "published": "1999-08-02"
+        },
+        {
+          "text": "The blackout started at 11:30 p.m. Thursday and affected most of the island except for the southwest",
+          "url": "https://www.thefreelibrary.com/Taiwan%27s+nuclear+plants+back+online+after+power+outage.-a055364600",
+          "language": "en",
+          "published": "1999-08-02"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "other"
+    }
+  ],
+  "checks": [],
+  "notes": "The power failed at 11.30 pm. Macronix expected some late deliveries in August. The restart is for every fab in the Hsinchu park together. \"Several hours\" is taken as 2 to 12, because another report calls it a half-day blackout. The forecast is the science park's, for its 26 plants, written on 30 July. No source says when full output came back."
+}

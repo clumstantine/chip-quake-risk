@@ -143,6 +143,7 @@ class Shutdown(Model):
     company: Name
     country: Name
     event: Name  # the disaster, so that a test can hide every plant it hit
+    part_of: str | None = None  # the id of a wider record that already includes this plant
     start: date = Field(ge=date(1995, 1, 1))
     start_precision: Literal["day", "month"]
     cause: Cause
@@ -196,6 +197,12 @@ class Shutdown(Model):
                     raise ValueError(
                         f"{name}: {days.reached} is {counted} days after the start, not {days}"
                     )
+        return self
+
+    @model_validator(mode="after")
+    def _check_part_of(self):
+        if self.part_of == self.id:
+            raise ValueError("a record can't be part of itself")
         return self
 
     @model_validator(mode="after")
@@ -280,9 +287,10 @@ def outcomes_table(records: Iterable[Shutdown]) -> str:
             row[f"{name}_high"] = _cell(days.high) if days else ""
             row[f"{name}_measures"] = days.measures if days else ""
             quotes += days.quotes if days else []
-        rows.append(row | {"person_check": _person_check(record), "links": _links(quotes)})
+        row |= {"part_of": record.part_of or "", "person_check": _person_check(record)}
+        rows.append(row | {"links": _links(quotes)})
     numbers = [f"{name}_{part}" for name in MILESTONES for part in ("low", "high", "measures")]
-    return _csv([*facts, *numbers, "person_check", "links"], rows)
+    return _csv([*facts, *numbers, "part_of", "person_check", "links"], rows)
 
 
 def forecasts_table(records: Iterable[Shutdown]) -> str:

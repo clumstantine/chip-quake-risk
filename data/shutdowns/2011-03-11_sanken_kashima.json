@@ -1,0 +1,77 @@
+{
+  "id": "2011-03-11_sanken_kashima",
+  "plant": "Sanken Kashima",
+  "company": "Sanken Electric",
+  "country": "Japan",
+  "event": "2011 Tohoku earthquake",
+  "start": "2011-03-11",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "地震発生で操業を停止していた鹿島サンケン（茨城県神栖市）の一部生産ラインにおいて，稼動を再開したとする",
+      "url": "https://xtech.nikkei.com/dm/article/NEWS/20110317/190431/",
+      "language": "ja",
+      "published": "2011-03-17"
+    },
+    {
+      "text": "Yamagata Sanken Co., Ltd., Kashima Sanken Co., Ltd., and Fukushima Sanken Co., Ltd. (hereinafter referred to as “Yamagata SK,” “Kashima SK,” and “Fukushima SK,” respectively), subsidiaries of the Company, were affected by the Great East Japan Earthquake.",
+      "url": "https://www.sanken-ele.co.jp/corp/ch/news/contents/pdf/news_release_110510_2.pdf",
+      "language": "en",
+      "published": "2011-05-10"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 6,
+    "quotes": [
+      {
+        "text": "サンケン電気は，東日本巨大地震による生産活動への影響について，2011年3月17日15時時点での状況を発表した",
+        "url": "https://xtech.nikkei.com/dm/article/NEWS/20110317/190431/",
+        "language": "ja",
+        "published": "2011-03-17"
+      },
+      {
+        "text": "地震発生で操業を停止していた鹿島サンケン（茨城県神栖市）の一部生産ラインにおいて，稼動を再開したとする",
+        "url": "https://xtech.nikkei.com/dm/article/NEWS/20110317/190431/",
+        "language": "ja",
+        "published": "2011-03-17"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 6,
+    "high": 20,
+    "quotes": [
+      {
+        "text": "サンケン電気は，東日本巨大地震による生産活動への影響について，2011年3月17日15時時点での状況を発表した",
+        "url": "https://xtech.nikkei.com/dm/article/NEWS/20110317/190431/",
+        "language": "ja",
+        "published": "2011-03-17"
+      },
+      {
+        "text": "安定的かつ本格的な生産・出荷に至るまでには，まだ時間を要するとサンケン電気はみる。",
+        "url": "https://xtech.nikkei.com/dm/article/NEWS/20110317/190431/",
+        "language": "ja",
+        "published": "2011-03-17"
+      },
+      {
+        "text": "Kashima SK and Fukushima SK fully returned to normal operation before the end of March 2011.",
+        "url": "https://www.sanken-ele.co.jp/corp/ch/news/contents/pdf/news_release_110510_2.pdf",
+        "language": "en",
+        "published": "2011-05-10"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [],
+  "checks": [],
+  "notes": "Some lines were running again by the afternoon of 17 March, and the plant was fully back to normal before the end of March. Both ranges are worked out from those two notices."
+}

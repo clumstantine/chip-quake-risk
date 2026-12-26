@@ -1,0 +1,80 @@
+{
+  "id": "2016-06-18_samsung_xi_an",
+  "plant": "Samsung Xi'an",
+  "company": "Samsung",
+  "country": "China",
+  "event": "2016 Xi'an substation explosion",
+  "start": "2016-06-18",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "중국 산시성 시안의 변전소에서 대형 폭발사고가 발생해 인근의 삼성전자 반도체 공장 라인 일부가 피해를 입었다.",
+      "url": "https://newspim.com/news/view/20160620000018",
+      "language": "ko",
+      "published": "2016-06-20"
+    },
+    {
+      "text": "20일 삼성전자에 따르면 지난 18일 0시께 시안 남쪽 330kv급 변전소 폭발의 영향으로 3세대 V낸드 생산라인 일부가 자동으로 멈췄다.",
+      "url": "https://newspim.com/news/view/20160620000018",
+      "language": "ko",
+      "published": "2016-06-20"
+    },
+    {
+      "text": "해당 변전소에서 바로 전력을 받는 것이 아니어서 일부만 중단됐다",
+      "url": "https://newspim.com/news/view/20160620000018",
+      "language": "ko",
+      "published": "2016-06-20"
+    }
+  ],
+  "days_stopped": "Not stated",
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 2,
+    "high": null,
+    "quotes": [
+      {
+        "text": "삼성전자는 현재 중단된 설비를 복구하는데 집중하고 있으며 해당 설비는 적정 조건에 맞춰 재부팅 하는데 3~4일이 걸린다.",
+        "url": "https://newspim.com/news/view/20160620000018",
+        "language": "ko",
+        "published": "2016-06-20"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [
+    {
+      "low": 3,
+      "high": 6,
+      "quotes": [
+        {
+          "text": "삼성전자는 현재 중단된 설비를 복구하는데 집중하고 있으며 해당 설비는 적정 조건에 맞춰 재부팅 하는데 3~4일이 걸린다.",
+          "url": "https://newspim.com/news/view/20160620000018",
+          "language": "ko",
+          "published": "2016-06-20"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    },
+    {
+      "milestone": "days_to_full",
+      "low": 2,
+      "high": 8,
+      "quotes": [
+        {
+          "text": "三星電子 19 日表示，由於 18 日凌晨中國西安變電廠爆炸所造成的供電閃斷，造成位於鄰近以生產 NAND 快閃記憶體為主的三星半導體廠生產中斷。不過，僅對不到 1 萬片晶圓生產造成影響，而該廠房將在幾天內全面恢復生產。",
+          "url": "https://technews.tw/?p=164006",
+          "language": "zh",
+          "published": "2016-06-21"
+        }
+      ],
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Only some of the lines (third-generation V-NAND flash) stopped, when a substation south of the city blew up and the voltage dipped. It isn't the plant's own substation. Samsung was still working on them on 20 June (day 2), and no source says when they were back. On 20 June the stopped machines were expected to take three to four days to reset, counted here from 18, 19 or 20 June, so day 3 to 6. On 19 June Samsung said the whole plant would be back in production \"within a few days\", read here as one to seven days after that. Samsung thought between a few thousand and 10,000 wafers were affected."
+}

@@ -1,0 +1,51 @@
+{
+  "id": "2004-10-23_matsushita_arai",
+  "plant": "Matsushita Arai",
+  "company": "Matsushita",
+  "country": "Japan",
+  "event": "2004 Chuetsu earthquake",
+  "start": "2004-10-23",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "Following a series of powerful earthquakes in Niigata Prefecture, Japan, some manufacturers reported Sunday that their local operations have been suspended",
+      "url": "https://sst.semiconductor-digest.com/?p=27571",
+      "language": "en",
+      "published": "2004-10-25"
+    },
+    {
+      "text": "chip factory in Arai city has had no damage from the quakes. But “with the series of aftershocks continuing, we just cannot resume operations because it is a delicate production process,” said a Matsushita official.",
+      "url": "https://sst.semiconductor-digest.com/?p=27571",
+      "language": "en",
+      "published": "2004-10-25"
+    }
+  ],
+  "days_stopped": {
+    "low": 1,
+    "high": 4,
+    "quotes": [
+      {
+        "text": "中越地震で被災した主な工場の状況（２７日夕時点）",
+        "url": "http://www.asahi.com/money/topics/TKY200410280108.html",
+        "language": "ja",
+        "published": "2004-10-28"
+      },
+      {
+        "text": "松下電器産業 新井市 ＡＶ機器用半導体 操業しながら再点検",
+        "url": "http://www.asahi.com/money/topics/TKY200410280108.html",
+        "language": "ja",
+        "published": "2004-10-28"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "The plant wasn't damaged, but stayed shut because of the aftershocks. It was still stopped on Sunday 24 October and was running while being rechecked by the evening of 27 October, so it restarted in between. The start is the day of the quake, which the source implies but doesn't state."
+}

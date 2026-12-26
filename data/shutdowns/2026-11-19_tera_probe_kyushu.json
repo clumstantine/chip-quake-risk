@@ -1,0 +1,45 @@
+{
+  "id": "2026-11-19_tera_probe_kyushu",
+  "plant": "Tera Probe Kyushu",
+  "company": "Tera Probe",
+  "country": "Japan",
+  "event": "19 November 2026 Kumamoto earthquake",
+  "start": "2026-11-19",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "2026年11月19日２時22分頃に発生した熊本県天草・芦北地方を震源とする地震による、当社九州事業所（熊 本県葦北郡芦北町）の現時点の状況について、下記のとおりお知らせいたします。",
+      "url": "https://www.teraprobe.com/cwp/wp-content/uploads/20261119.pdf",
+      "language": "ja",
+      "published": "2026-11-19"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0.9,
+    "quotes": [
+      {
+        "text": "2026年11月19日２時22分頃に発生した熊本県天草・芦北地方を震源とする地震による、当社九州事業所（熊 本県葦北郡芦北町）の現時点の状況について、下記のとおりお知らせいたします。",
+        "url": "https://www.teraprobe.com/cwp/wp-content/uploads/20261119.pdf",
+        "language": "ja",
+        "published": "2026-11-19"
+      },
+      {
+        "text": "工場の操業につきましては、状況確認のうえ、順次稼働を再開しております。",
+        "url": "https://www.teraprobe.com/cwp/wp-content/uploads/20261119.pdf",
+        "language": "ja",
+        "published": "2026-11-19"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2026-11-19"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "The quake struck at 2:22 in the morning, and a notice of the same day said the plant was restarting in steps, so it took less than a day. It doesn't say which lines had stopped, or when output was back to normal."
+}

@@ -1,0 +1,45 @@
+{
+  "id": "2026-07-28_sony_kagoshima",
+  "plant": "Sony Kagoshima",
+  "company": "Sony",
+  "country": "Japan",
+  "event": "2026 Kumamoto earthquake",
+  "start": "2026-07-28",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "28日に熊本県で発生した震度7の地震で、同県内の半導体工場への影響が続いている。",
+      "url": "https://www.nikkei.com/article/DGXZQOUC292RF0Z20C26A7000000/",
+      "language": "ja",
+      "published": "2026-07-29"
+    },
+    {
+      "text": "ソニーセミコンの長崎県、大分県、鹿児島県にある他工場は一時生産を停止したものの、29日午後6時までに順次生産を再開した。",
+      "url": "https://www.nikkei.com/article/DGXZQOUC292RF0Z20C26A7000000/",
+      "language": "ja",
+      "published": "2026-07-29"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "ソニーセミコンの長崎県、大分県、鹿児島県にある他工場は一時生産を停止したものの、29日午後6時までに順次生産を再開した。",
+        "url": "https://www.nikkei.com/article/DGXZQOUC292RF0Z20C26A7000000/",
+        "language": "ja",
+        "published": "2026-07-29"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "The chip plant in Kirishima. The source says only that production had restarted by 6 p.m. on 29 July, so the range covers both days. It doesn't say when output was back to normal."
+}

@@ -1,0 +1,45 @@
+{
+  "id": "2021-09-13_infineon_dresden",
+  "plant": "Infineon Dresden",
+  "company": "Infineon",
+  "country": "Germany",
+  "event": "2021 Dresden power cut",
+  "start": "2021-09-13",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "The city of Dresden suffered a large-scale power disruption for 20 minutes from around 2 p.m. on Monday, shutting down Infineon's factory there until Tuesday evening, a spokesperson said.",
+      "url": "https://uk.finance.yahoo.com/news/stray-balloon-triggers-chip-making-131923081.html",
+      "language": "en",
+      "published": "2021-09-16"
+    },
+    {
+      "text": "德國德勒斯登 (Dresden) 在當地時間本週一 (13日) 下午發生大規模停電的情況",
+      "url": "https://finance.technews.tw/2021/09/16/large-scale-power-outage-in-dresden-germany-recently/",
+      "language": "zh",
+      "published": "2021-09-16"
+    }
+  ],
+  "days_stopped": {
+    "low": 1,
+    "high": 1,
+    "quotes": [
+      {
+        "text": "Production resumed on Tuesday evening.",
+        "url": "https://energyconnects.com/news/utilities/2021/september-1/infineon-plant-downed-by-outage-could-worsen-chip-shortage",
+        "language": "en",
+        "published": "2021-09-16"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2021-09-14"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "A foil balloon short-circuited a substation and cut the city's power for 20 minutes. The whole factory stopped at about 2 p.m. on Monday and production resumed on Tuesday evening, which is a little over a day. No source says when output was back to normal, and the company didn't put a number on the loss."
+}

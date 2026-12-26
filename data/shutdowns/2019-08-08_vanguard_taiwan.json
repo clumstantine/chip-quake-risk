@@ -1,0 +1,45 @@
+{
+  "id": "2019-08-08_vanguard_taiwan",
+  "plant": "Vanguard Taiwan",
+  "company": "Vanguard",
+  "country": "Taiwan",
+  "event": "2019 Yilan earthquake",
+  "start": "2019-08-08",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "凌晨5點28分，宜蘭外海發生芮氏規模6.0地震",
+      "url": "https://www.ntdtv.com.tw/b5/20190808/video/251401.html",
+      "language": "zh",
+      "published": "2019-08-08"
+    },
+    {
+      "text": "世界先進則表示，有部分機台當機，需要重新調校，但影響不大。",
+      "url": "https://www.ntdtv.com.tw/b5/20190808/video/251401.html",
+      "language": "zh",
+      "published": "2019-08-08"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "世界先進則表示，有部分機台當機，需要重新調校，但影響不大。",
+        "url": "https://www.ntdtv.com.tw/b5/20190808/video/251401.html",
+        "language": "zh",
+        "published": "2019-08-08"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "Vanguard spoke for the whole company. Some machines went down and had to be set up again, and it said the effect was small."
+}

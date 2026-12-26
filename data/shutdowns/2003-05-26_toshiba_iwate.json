@@ -1,0 +1,39 @@
+{
+  "id": "2003-05-26_toshiba_iwate",
+  "plant": "Toshiba Iwate",
+  "company": "Toshiba",
+  "country": "Japan",
+  "event": "26 May 2003 Miyagi earthquake",
+  "start": "2003-05-26",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "The earthquake struck Tohoku district on Monday (May 26) where major electronics manufacturers such as Amkor, Fujitsu, Motorola, NEC and Toshiba have operations. All production was suspended immediately after the earthquake.",
+      "url": "https://www.eetimes.com/fabs-quickly-recovering-from-japan-earthquake/",
+      "language": "en",
+      "published": "2003-05-30"
+    }
+  ],
+  "days_stopped": {
+    "low": 4,
+    "high": 4,
+    "quotes": [
+      {
+        "text": "Toshiba's Iwate fab resumed operations Friday.",
+        "url": "https://www.eetimes.com/fabs-quickly-recovering-from-japan-earthquake/",
+        "language": "en",
+        "published": "2003-05-30"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2003-05-30"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "Friday was 30 May. Toshiba said its stocks would cover the gap. The article doesn't say when output was back to normal."
+}

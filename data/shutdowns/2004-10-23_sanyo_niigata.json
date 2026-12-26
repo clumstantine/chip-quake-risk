@@ -1,0 +1,100 @@
+{
+  "id": "2004-10-23_sanyo_niigata",
+  "plant": "Sanyo Niigata",
+  "company": "Sanyo",
+  "country": "Japan",
+  "event": "2004 Chuetsu earthquake",
+  "start": "2004-10-23",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "The Japanese consumer electronics maker shut down its largest chipmaking factory in Ojiya on October 23, when a 6.8-magnitude earthquake hit the Niigata area.",
+      "url": "https://sst.semiconductor-digest.com/?p=27602",
+      "language": "en",
+      "published": "2004-11-09"
+    },
+    {
+      "text": "震源に近い旧新潟三洋電子（現在の三洋半導体製造 新潟工場）は，過去に例がないほどの大きな被害を受けた",
+      "url": "https://xtech.nikkei.com/dm/article/FEATURE/20110314/190316/?P=2",
+      "language": "ja",
+      "published": "2011-03-14"
+    }
+  ],
+  "days_stopped": {
+    "low": 60,
+    "high": 60,
+    "quotes": [
+      {
+        "text": "12月22日にアナログLSIの一部ラインで生産を再開した",
+        "url": "https://xtech.nikkei.com/dm/article/NEWS/20041222/189/",
+        "language": "ja",
+        "published": "2004-12-22"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2004-12-22"
+  },
+  "days_to_50": {
+    "low": 60,
+    "high": 159,
+    "quotes": [
+      {
+        "text": "2005年3月末には生産能力が被災前の70％に復旧した。当面はこの生産能力を維持する考えである。",
+        "url": "https://xtech.nikkei.com/dm/article/FEATURE/20110314/190316/?P=3",
+        "language": "ja",
+        "published": "2011-03-14"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 243,
+    "high": null,
+    "quotes": [
+      {
+        "text": "a major semi-con manufacturing plant was severely damaged and business interruption lasted eight months to full recovery of regular production.",
+        "url": "https://www.iitk.ac.in/nicee/wcee/article/WCEE2012_4021.pdf",
+        "language": "en",
+        "published": "2012-01-01"
+      },
+      {
+        "text": "2005年3月末には生産能力が被災前の70％に復旧した。当面はこの生産能力を維持する考えである。",
+        "url": "https://xtech.nikkei.com/dm/article/FEATURE/20110314/190316/?P=3",
+        "language": "ja",
+        "published": "2011-03-14"
+      },
+      {
+        "text": "7月1日には復旧再編計画の完了を宣言している",
+        "url": "https://xtech.nikkei.com/dm/article/FEATURE/20110314/190316/?P=3",
+        "language": "ja",
+        "published": "2011-03-14"
+      }
+    ],
+    "about": true,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [
+    {
+      "low": 60,
+      "high": 60,
+      "quotes": [
+        {
+          "text": "Regular operations are scheduled to resume on Wednesday (Dec. 22).",
+          "url": "https://www.eetimes.com/earthquake-damage-lands-sanyo-in-the-red/",
+          "language": "en",
+          "published": "2004-12-21"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Capacity was back to 70% at the end of March 2005 (day 159), and Sanyo planned to keep it there for the time being without its 200 mm line, so days_to_full has no high end. Its low end comes from an insurers' paper that gives eight months for a major Niigata chip plant without naming it; Sanyo called the recovery finished on 1 July 2005 (day 251), and a government guide says full-scale work took five months, with only three of the plant's five lines back. days_to_50 is worked out, not read: half came back some time between the restart and that 70%. Test wafers began on 6 December (day 44), and Sanyo's Gunma and Gifu plants made some of the chips from 8 November."
+}

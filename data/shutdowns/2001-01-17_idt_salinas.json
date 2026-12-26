@@ -1,0 +1,51 @@
+{
+  "id": "2001-01-17_idt_salinas",
+  "plant": "IDT Salinas",
+  "company": "IDT",
+  "country": "United States",
+  "event": "2001 California blackouts",
+  "start": "2001-01-17",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "saw a production line in Salinas go down for four hours on Wednesday (Jan. 17). The power went out for an additional two hours on Thursday, causing IDT to lose everything on that production line, the Silicon Valley Manufacturing Group said.",
+      "url": "https://www.eetimes.com/rolling-blackouts-raise-concerns-for-silicon-valleys-future/",
+      "language": "en",
+      "published": "2001-01-19"
+    },
+    {
+      "text": "Yet during the day, PG&E did not implement the blackout for undisclosed reasons. And by the time IDT resumed production in the fab later that day, the company experienced a minor loss of productivity, he said.",
+      "url": "https://www.eetimes.com/chipmakers-switched-off-by-power-problems/",
+      "language": "en",
+      "published": "2001-01-31"
+    }
+  ],
+  "days_stopped": {
+    "low": 0.17,
+    "high": 0.17,
+    "quotes": [
+      {
+        "text": "saw a production line in Salinas go down for four hours on Wednesday (Jan. 17). The power went out for an additional two hours on Thursday, causing IDT to lose everything on that production line, the Silicon Valley Manufacturing Group said.",
+        "url": "https://www.eetimes.com/rolling-blackouts-raise-concerns-for-silicon-valleys-future/",
+        "language": "en",
+        "published": "2001-01-19"
+      },
+      {
+        "text": "Yet during the day, PG&E did not implement the blackout for undisclosed reasons. And by the time IDT resumed production in the fab later that day, the company experienced a minor loss of productivity, he said.",
+        "url": "https://www.eetimes.com/chipmakers-switched-off-by-power-problems/",
+        "language": "en",
+        "published": "2001-01-31"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "0.17 days is four hours, and that figure comes from an employers' group. The sources disagree on the cause. The group writes as if the power went out, and its four hours are for one production line, while IDT says it took the factory down. IDT says it shut the fab on purpose, because the power company had warned that morning of an afternoon blackout, and that the blackout never came. It resumed the same day with \"a minor loss of productivity\". A real blackout hit the next day (2001-01-18_idt_salinas)."
+}

@@ -1,0 +1,80 @@
+{
+  "id": "2016-02-06_umc_tainan",
+  "plant": "UMC Tainan",
+  "company": "UMC",
+  "country": "Taiwan",
+  "event": "2016 Meinong earthquake",
+  "start": "2016-02-06",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "The automatic safety measures at Fab 12A in Tainan, Taiwan did trigger an equipment shutdown that affected work-in-progress wafers; however, normal operations are resuming and wafer shipments will not be affected.",
+      "url": "https://www.umc.com/en/News/press_release/Content/corporate/20160206",
+      "language": "en",
+      "published": "2016-02-06"
+    },
+    {
+      "text": "在南科也有廠房的聯電表示，地震造成部分廠房有破片及設備當機停止運轉的情況發生，目前部分生產線已停工進行檢查",
+      "url": "https://www.chinatimes.com/realtimenews/20160206002018-260410",
+      "language": "zh",
+      "published": "2016-02-06"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0.84,
+    "quotes": [
+      {
+        "text": "February 6, 2016 - UMC (TWSE: 2303, NYSE: UMC) today announced that the recent 6.4 magnitude earthquake recorded in southern Taiwan in the early hours of February 6th had limited impact to UMC's operations.",
+        "url": "https://www.umc.com/en/News/press_release/Content/corporate/20160206",
+        "language": "en",
+        "published": "2016-02-06"
+      },
+      {
+        "text": "normal operations are resuming and wafer shipments will not be affected.",
+        "url": "https://www.umc.com/en/News/press_release/Content/corporate/20160206",
+        "language": "en",
+        "published": "2016-02-06"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2016-02-06"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 0,
+    "high": 8,
+    "quotes": [
+      {
+        "text": "至昨（14）日为止，仅剩面板大厂群创复工约85%，尚未完全复工，其馀包括台积电、联电、新日光、茂迪、益通、绿能等业者，南科受创厂区均全数恢复正常生产。",
+        "url": "http://www.tjic.com.cn/newsdetails/2072516733572509696.html",
+        "language": "zh",
+        "published": "2016-02-15"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [
+    {
+      "low": 1,
+      "high": 2,
+      "quotes": [
+        {
+          "text": "目前部分生產線已停工進行檢查，預計在1到2天內，將陸續恢復正常運作。",
+          "url": "https://www.chinatimes.com/realtimenews/20160206002018-260410",
+          "language": "zh",
+          "published": "2016-02-06"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Fab 12A, where only some lines stopped, so the days are for those. UMC said the same day that operations were resuming, but a newspaper that afternoon still had lines stopped for checks, so the restart is less sure than the rest; 0.84 is the time from the quake at 3:57 to midnight, worked out rather than read. Full comes from a trade group's copy of a Taiwanese news story, which says UMC was back to normal by 14 February without giving the day. The same story says UMC lost a few thousand wafers."
+}

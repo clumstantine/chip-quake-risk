@@ -1,0 +1,74 @@
+{
+  "id": "2002-03-31_winbond_hsinchu",
+  "plant": "Winbond Hsinchu",
+  "company": "Winbond",
+  "country": "Taiwan",
+  "event": "2002 Hualien earthquake",
+  "start": "2002-03-31",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "Subsequent to an earthquake of 6.8 magnitude that struck Taiwan on March 31 2002, Winbond Electronics Corporation today issued the following report on the status of Company facilities.",
+      "url": "https://www.winbond.com/hq/about-winbond/news-and-events/news/news00026.html",
+      "language": "en",
+      "published": "2002-03-31"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 7,
+    "quotes": [
+      {
+        "text": "Some machines in Fab 4 and 5 sustained slight losses however, the Company has enough spares in reserve to replace the damage so production operation has already resumed.",
+        "url": "https://www.winbond.com/hq/about-winbond/news-and-events/news/news00026.html",
+        "language": "en",
+        "published": "2002-03-31"
+      },
+      {
+        "text": "그러나 이에 대해 윈본드는 생산차질이 소문과는 달리 일주일을 넘지 않았다고 밝혔으며 프로모스는 웨이퍼 피해 개수가 몇백개에 불과하다고 해명했다.",
+        "url": "https://www.etnews.com/200204060011",
+        "language": "ko",
+        "published": "2002-04-06"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": {
+    "low": 1,
+    "high": 7,
+    "quotes": [
+      {
+        "text": "그러나 이에 대해 윈본드는 생산차질이 소문과는 달리 일주일을 넘지 않았다고 밝혔으며 프로모스는 웨이퍼 피해 개수가 몇백개에 불과하다고 해명했다.",
+        "url": "https://www.etnews.com/200204060011",
+        "language": "ko",
+        "published": "2002-04-06"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "forecasts": [
+    {
+      "low": 5,
+      "high": 13,
+      "quotes": [
+        {
+          "text": "한편 D램업체들은 이같은 피해를 만회하기 위해 잇따라 정비작업에 돌입했으며 앞으로 일주일내에 풀가동체제로 복귀할 수 있기 때문에 향후 출하차질은 없을 것이라고 밝혔다.",
+          "url": "https://www.etnews.com/200204060011",
+          "language": "ko",
+          "published": "2002-04-06"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "Winbond's Fabs 1, 2, 4 and 5. Its notice has no date, so it's entered as 31 March, the earliest it could be. It says that production had already resumed, with Fabs 1 and 2 back to normal and slight damage at 4 and 5. Both ranges come from Winbond's later statement that the disruption lasted no more than a week. It was answering reports in Taiwan's press that the four big memory makers had been disrupted for at least a week. The forecast was made by the memory makers as a group, not by Winbond alone."
+}

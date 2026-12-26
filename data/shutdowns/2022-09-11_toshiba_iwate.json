@@ -1,0 +1,92 @@
+{
+  "id": "2022-09-11_toshiba_iwate",
+  "plant": "Toshiba Iwate",
+  "company": "Toshiba",
+  "country": "Japan",
+  "event": "2022 Iwate power cut",
+  "start": "2022-09-11",
+  "start_precision": "day",
+  "cause": "power cut",
+  "evidence": [
+    {
+      "text": "Operations at Japan Semiconductor Corporation’s Iwate Operations, a key production facility of Toshiba Electronic Devices& Storage Corp, have been suspended due to a power outage that occurred during an inspection on September 11.",
+      "url": "https://toshiba.semicon-storage.com/kr/company/news/news-topics/2022/09/corporate-20220912-1.html",
+      "language": "en",
+      "published": "2022-09-12"
+    },
+    {
+      "text": "９月１１日に当社グループの（株）ジャパンセミコンダクター岩手事業所において、動力施設の点検時に停電が発生しました。",
+      "url": "https://toshiba.semicon-storage.com/jp/company/news/news-topics/2022/09/corporate-20220912-1.html",
+      "language": "ja",
+      "published": "2022-09-12"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 3,
+    "quotes": [
+      {
+        "text": "There is no significant damage to production equipment, and some lines has resumed operation.",
+        "url": "https://toshiba.semicon-storage.com/kr/company/news/news-topics/2022/09/corporate-20220912-1.html",
+        "language": "en",
+        "published": "2022-09-12"
+      },
+      {
+        "text": "岩手事業所で発生した停電にともなう９月１４日１５時時点の状況を以下のとおりお知らせします。",
+        "url": "https://toshiba.semicon-storage.com/jp/company/news/news-topics/2022/09/corporate-20220914-1.html",
+        "language": "ja",
+        "published": "2022-09-14"
+      },
+      {
+        "text": "製造装置の立上げは順調に進捗しており、既に一部生産も再開しています。",
+        "url": "https://toshiba.semicon-storage.com/jp/company/news/news-topics/2022/09/corporate-20220914-1.html",
+        "language": "ja",
+        "published": "2022-09-14"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [
+    {
+      "low": 6,
+      "high": 6,
+      "quotes": [
+        {
+          "text": "We expect to restore full pre-outage production levels by September 17.",
+          "url": "https://toshiba.semicon-storage.com/kr/company/news/news-topics/2022/09/corporate-20220912-1.html",
+          "language": "en",
+          "published": "2022-09-12"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    },
+    {
+      "low": 6,
+      "high": 6,
+      "quotes": [
+        {
+          "text": "We expect to restore full pre-outage production levels by the morning of September 17.",
+          "url": "https://toshiba.semicon-storage.com/kr/company/news/news-topics/2022/09/corporate-20220916-1.html",
+          "language": "en",
+          "published": "2022-09-16"
+        },
+        {
+          "text": "製造装置の立上げは順調に進捗しており、９月１７日午前中より全面再開します。",
+          "url": "https://toshiba.semicon-storage.com/jp/company/news/news-topics/2022/09/corporate-20220916-1.html",
+          "language": "ja",
+          "published": "2022-09-16"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "company"
+    }
+  ],
+  "checks": [],
+  "notes": "The power failed during an inspection of the plant's own power equipment. The English and Japanese notices disagree on the restart: the English one says some lines were running on 12 September (day 1), but the Japanese one says only that they were being started up, and first reports some production on 14 September (day 3). No later notice confirms that the plant was back to full on 17 September as planned. Losses were put at 10 days of production at most."
+}

@@ -1,0 +1,45 @@
+{
+  "id": "2003-05-26_amkor_iwate",
+  "plant": "Amkor Iwate",
+  "company": "Amkor",
+  "country": "Japan",
+  "event": "26 May 2003 Miyagi earthquake",
+  "start": "2003-05-26",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "The earthquake struck Tohoku district on Monday (May 26) where major electronics manufacturers such as Amkor, Fujitsu, Motorola, NEC and Toshiba have operations. All production was suspended immediately after the earthquake.",
+      "url": "https://www.eetimes.com/fabs-quickly-recovering-from-japan-earthquake/",
+      "language": "en",
+      "published": "2003-05-30"
+    },
+    {
+      "text": "Just next to Toshiba's fab is Amkor Iwate Co., Ltd., the Japan unit of Amkor. It has two back-end fabs, one also serving a headquarters next to Toshiba Iwate and another about a 30-minute drive.",
+      "url": "https://www.eetimes.com/fabs-quickly-recovering-from-japan-earthquake/",
+      "language": "en",
+      "published": "2003-05-30"
+    }
+  ],
+  "days_stopped": {
+    "low": 3,
+    "high": 3,
+    "quotes": [
+      {
+        "text": "Operations at both fabs resumed Thursday, according a source close to the Amkor Japan unit.",
+        "url": "https://www.eetimes.com/fabs-quickly-recovering-from-japan-earthquake/",
+        "language": "en",
+        "published": "2003-05-30"
+      }
+    ],
+    "about": false,
+    "measures": "not stated",
+    "reached": "2003-05-29"
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "Two assembly and test plants, not wafer fabs. Thursday was 29 May. The date comes from an unnamed person close to the unit, and Amkor Iwate declined to comment."
+}

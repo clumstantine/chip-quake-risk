@@ -1,0 +1,45 @@
+{
+  "id": "2024-11-22_umc_tainan",
+  "plant": "UMC Tainan",
+  "company": "UMC",
+  "country": "Taiwan",
+  "event": "2024 Tainan earthquake",
+  "start": "2024-11-22",
+  "start_precision": "day",
+  "cause": "earthquake",
+  "evidence": [
+    {
+      "text": "台南市佳里區今天晚間8時40分發生芮氏規模5.4地震",
+      "url": "https://www.cna.com.tw/news/afe/202411220390.aspx",
+      "language": "zh",
+      "published": "2024-11-22"
+    },
+    {
+      "text": "聯電表示，南科廠區有部分機台啟動自動停機保護機制，目前正陸續重啟恢復中。",
+      "url": "https://www.cna.com.tw/news/afe/202411220390.aspx",
+      "language": "zh",
+      "published": "2024-11-22"
+    }
+  ],
+  "days_stopped": {
+    "low": 0,
+    "high": 0,
+    "quotes": [
+      {
+        "text": "聯電表示，南科廠區有部分機台啟動自動停機保護機制，目前正陸續重啟恢復中。",
+        "url": "https://www.cna.com.tw/news/afe/202411220390.aspx",
+        "language": "zh",
+        "published": "2024-11-22"
+      }
+    ],
+    "about": false,
+    "measures": "tools running",
+    "reached": null
+  },
+  "days_to_50": "Not stated",
+  "days_to_90": "Not stated",
+  "days_to_full": "Not stated",
+  "forecasts": [],
+  "checks": [],
+  "notes": "Only some machines shut themselves down, and they were being restarted the same evening, so the days stopped are 0. No source says when all of them were back."
+}

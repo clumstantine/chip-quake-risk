@@ -75,6 +75,34 @@
   },
   "forecasts": [
     {
+      "low": 112,
+      "high": 142,
+      "quotes": [
+        {
+          "text": "Target to restart part of its manufacturing from July, 2011.",
+          "url": "https://www.renesas.com/en/about/press-room/update-7-regarding-impact-earthquake-renesas-electronics-operations-and-its-response-blackouts-march",
+          "language": "en",
+          "published": "2011-03-28"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    },
+    {
+      "low": 96,
+      "high": 96,
+      "quotes": [
+        {
+          "text": "200mm生産ラインについては、生産（量産ウェハー投入）再開を6月15日に前倒しできる見通しだ。",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/1104/25/news041.html",
+          "language": "ja",
+          "published": "2011-04-25"
+        }
+      ],
+      "milestone": "days_stopped",
+      "made_by": "company"
+    },
+    {
       "low": 142,
       "high": 142,
       "quotes": [
@@ -115,8 +143,22 @@
       ],
       "milestone": "days_to_full",
       "made_by": "company"
+    },
+    {
+      "low": 203,
+      "high": 203,
+      "quotes": [
+        {
+          "text": "The fabs are expected to reach 100 percent capacity by the end of September.",
+          "url": "https://spectrum.ieee.org/how-japanese-chipmaker-renesas-recovered-from-the-earthquake",
+          "language": "en",
+          "published": "2011-08-23"
+        }
+      ],
+      "milestone": "days_to_full",
+      "made_by": "press"
     }
   ],
   "checks": [],
-  "notes": "Test production began on 23 April (day 43), which isn't counted as a restart. The 300 mm line restarted on 6 June (day 87). Full means shipments, with help from other plants and outside suppliers. The plant itself was at 90% in September."
+  "notes": "Test production began on 23 April (day 43), which isn't counted as a restart. The 82 days, and the forecast of 15 June, are for the 200 mm line; the 300 mm line restarted on 6 June (day 87). Full means shipments, with help from other plants and outside suppliers. The plant itself was at 90% in September."
 }
