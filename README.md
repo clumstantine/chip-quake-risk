@@ -12,7 +12,7 @@ It sets out to answer three questions:
 
 ## How AI was used
 
-Claude, an AI made by Anthropic, wrote most of this code, and the idea for the project came out of the author's chats with it. The code is not yet reviewed by a person. In the dataset, each row says whether a person has checked it. The AI never marks a row as checked.
+Claude, an AI made by Anthropic, wrote most of this code. It also found the shutdowns in the dataset and wrote up each one from the sources it quotes. The idea for the project came out of the author's chats with it. The code is not yet reviewed by a person. In the dataset, each row says whether a person has checked it. The AI never marks a row as checked.
 
 ## What's here
 
