@@ -273,7 +273,7 @@ def test_the_command_runs_every_window_twice_and_says_what_it_found(monkeypatch,
     search = FakeSearch([result()])
     monkeypatch.setattr(fetch, "connect", lambda: search)
     monkeypatch.chdir(DATA.parent)
-    assert main(["collect", "--private", str(tmp_path)]) == 0
+    assert main(["collect", "--private", str(tmp_path), "--max-credits", "1000"]) == 0
     assert len(search.asked) == 2 * len(read_rows(DATA / "search_windows.csv"))
     assert "1 saved, 0 copies, 0 cut short, 0 unreadable, 0 failed" in capsys.readouterr().out
 
