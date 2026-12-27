@@ -7,7 +7,7 @@ from test_parts import quakes
 from chipquake_sim.odds import choose_quakes
 from chipquake_sim.parts import ANY_BRANCH, Downtime, Site
 from chipquake_sim.recovery import load_models
-from chipquake_sim.run import run_region, split
+from chipquake_sim.run import add_regions, run_region, split
 from chipquake_sim.shaking import LARGER_DIRECTION, formula_sets
 
 HERE = [
@@ -169,3 +169,23 @@ def test_plants_feel_the_stronger_of_the_two_directions(monkeypatch):
     monkeypatch.setattr(module, "draw_shaking", lambda odds, quake, link, rng: np.ones((4000, 2)))
     run(quakes(), [Watch("slow", 1.0, 60)], {"m": [{"a": 0.3, "b": 0.1}]})
     assert (seen[0] == LARGER_DIRECTION).all() and pytest.approx(1.107) == LARGER_DIRECTION
+
+
+def test_regions_add_up():
+    recoveries = [AlwaysDown("slow", 0.5, 60), AlwaysDown("quick", 0.5, 29)]
+    one = run(quakes(), recoveries, {"m": [{"a": 0.3, "b": 0.1}, {"a": 0.1, "b": 0.1}]})
+    both = add_regions([one, one, one])
+    # three regions with 0.02 a year each, but only where recovery is slow and the shares are big
+    assert both.rate["m"].shape == one.rate["m"].shape
+    assert both.rate["m"][:, :, :, 0, 0] == pytest.approx(0.06, rel=0.03)
+    assert (both.rate["m"][:, :, :, 1] == 0).all() and (both.rate["m"][..., 1] == 0).all()
+    days, weights, draw = both.pool["m"]
+    assert (days * weights).sum() == pytest.approx(3 * np.prod(one.pool["m"][:2], axis=0).sum())
+    assert len(set(draw)) == 3 * len(set(one.pool["m"][2]))  # no draw is mistaken for another
+
+
+def test_regions_with_other_recovery_models_cannot_be_added():
+    maps = {"m": [{"a": 0.3, "b": 0.1}]}
+    slow, quick = (run(quakes(), [AlwaysDown(n, 1.0, 60)], maps) for n in ("slow", "quick"))
+    with pytest.raises(ValueError):
+        add_regions([slow, quick])

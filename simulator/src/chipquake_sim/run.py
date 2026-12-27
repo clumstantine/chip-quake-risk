@@ -134,6 +134,37 @@ def run_region(
     return RegionResult(weights, names, rate, error, joined)
 
 
+def add_regions(regions: Sequence[RegionResult]) -> RegionResult:
+    """The whole world: the first region's views, with the other regions' danger added.
+
+    Regions are far apart, so no quake hits two of them and their rates add up. All regions have to
+    be run with the same recovery models and the same share maps, because those choices are about
+    the whole world. The quake models and formulas of the other regions are averaged by weight.
+    That keeps the number of views small, and it's fine as long as the first region has most of the
+    danger, which is Taiwan here.
+    """
+    first, *others = regions
+    rate = {m: r.copy() for m, r in first.rate.items()}
+    square = {m: e**2 for m, e in first.error.items()}
+    pool = {m: [parts] for m, parts in first.pool.items()}
+    used = max((int(p[2].max(initial=-1)) for p in first.pool.values()), default=-1) + 1
+    for other in others:
+        if other.names["recovery"] != first.names["recovery"] or other.rate.keys() != rate.keys():
+            raise ValueError("regions need the same recovery models and the same maps")
+        each = [other.weights[c] for c in ("quakes", "formula", "ground")]
+        for m in rate:
+            rate[m] += np.einsum("q,f,g,qfgrs->rs", *each, other.rate[m])
+            square[m] += np.einsum("q,f,g,qfgrs->rs", *(w**2 for w in each), other.error[m] ** 2)
+            days, weights, draw = other.pool[m]
+            pool[m].append((days, weights, draw + used))
+        used += max(int(p[2].max(initial=-1)) for p in other.pool.values()) + 1
+    joined = {
+        m: tuple(np.concatenate(c) for c in zip(*parts, strict=True)) for m, parts in pool.items()
+    }
+    error = {m: np.sqrt(s) for m, s in square.items()}
+    return RegionResult(first.weights, first.names, rate, error, joined)
+
+
 def split(models: Sequence[RecoveryModel], versions: int) -> list[RecoveryModel]:
     """Swap each fitted model for a few of its own sets of numbers, so the range over views also
     shows how unsure each model is about itself.
