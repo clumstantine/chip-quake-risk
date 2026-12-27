@@ -137,3 +137,10 @@ def test_fitting_again_gives_the_numbers_in_the_file(rows):
     assert worth > 400
     for what, values in kept["numbers"].items():
         assert np.mean(numbers[what]) == pytest.approx(np.mean(values), abs=0.15)
+
+
+def test_shaking_weaker_than_any_case_in_the_fit_stops_nothing():
+    for model in R.load_models():
+        down = model.draw(np.full((2000, 1), 0.02), np.random.default_rng(0))
+        assert (down.full == 0).all()
+        assert model.chance_full_after(np.array([0.02]), 1) == 0

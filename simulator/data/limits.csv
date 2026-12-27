@@ -1,0 +1,13 @@
+record,stop_low,stop_high,full_low,full_high,why
+2024-01-01_sanken_horimatsu,,,70,,"The company said production resumed in full in mid-March: day 70 to 79. It didn't say output was back to its old level, so there's no high end."
+2024-01-01_sanken_noto,,,70,,"As for Horimatsu."
+2024-01-01_sanken_shika,,,80,,"The company said production resumed in full in late March: day 80 to 90. That counts work moved to Horimatsu, so there's no high end."
+2011-03-11_oki_semiconductor_miyagi,24,,24,,"On 4 April (day 24) the restart was still planned for 10 April."
+2011-03-11_toshiba_mobara,7,,7,,"All its equipment was still stopped on 18 March (day 7), when the company gave its forecast."
+2011-03-11_toshiba_kimitsu,7,,7,,"As for Mobara."
+2001-03-24_mitsubishi_electric_saijo,2,,2,,"Still stopped on 26 March (day 2), when the company gave its forecast."
+1999-09-21_vanguard_hsinchu,6,,6,,"Between 27 and 29 September it still needed another week, so it was stopped on day 6."
+2003-05-26_oki_miyagi,,,6,,"Nearly everything ran on 1 June (day 6), so not yet everything."
+2022-03-16_renesas_naka,,7,,,"Only testing restarted on day 1. Half the wafer starts were back on day 7."
+2011-03-11_renesas_naka,,,174,inf,"The full date in the record is about shipments, with help from other plants. The plant itself was at 90% in September (day 174 to 203)."
+2011-03-11_freescale_sendai,265,,265,,"It never reopened. It had been due to close in December 2011, so what we know ends there: day 265 is 1 December."

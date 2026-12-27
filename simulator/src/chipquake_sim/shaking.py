@@ -138,6 +138,12 @@ def site_link(sites: Sequence[Site], how: str = "HM2018") -> np.ndarray:
     raise ValueError(f"no link called {how}")
 
 
+# Our formulas give a middle direction of the shaking. USGS's maps of past quakes, which the
+# recovery models learned from, give the stronger of the two horizontal directions. For PGA that is
+# 1.107 times as much on average (Boore and Kishida 2017, https://doi.org/10.1785/0120160250).
+LARGER_DIRECTION = 1.107
+
+
 def draw_shaking(
     odds: ShakingOdds, quake: np.ndarray, link: np.ndarray, rng: np.random.Generator
 ) -> np.ndarray:

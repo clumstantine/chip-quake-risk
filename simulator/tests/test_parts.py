@@ -64,3 +64,8 @@ def test_quakes_that_make_no_sense_are_refused(change):
 def test_a_plant_cannot_be_back_to_normal_before_it_restarts():
     with pytest.raises(ValueError):
         Downtime(np.array([[5.0]]), np.array([[4.0]]))
+
+
+def test_downtime_refuses_numbers_that_are_missing():
+    with pytest.raises(ValueError):
+        Downtime(np.array([[np.nan]]), np.array([[np.nan]]))

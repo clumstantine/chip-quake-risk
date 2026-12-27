@@ -43,3 +43,18 @@ def test_parts_of_a_bigger_record_and_power_cuts_are_left_out(cases):
 def test_plants_that_stopped_on_14_april_2016_show_that_quakes_shaking(cases):
     first = cases[cases.start == "2016-04-14"]
     assert len(first) == 3 and (first.pga < first.pga_biggest).all()
+
+
+def test_a_plant_held_back_only_by_power_rationing_is_left_out(cases):
+    assert ("2011 Tohoku earthquake", "Renesas Tsuruoka") not in cases.index
+
+
+def test_ninety_percent_on_a_day_means_full_output_came_no_earlier(cases):
+    assert cases.loc[("1995 Kobe earthquake", "NEC Otsu")].full_low == 1
+
+
+def test_limits_that_follow_from_a_record_are_used(cases):
+    noto = cases.loc[("2024 Noto earthquake", "Sanken Noto")]
+    assert (noto.full_low, noto.full_high) == (70, math.inf)
+    naka = cases.loc[("2011 Tohoku earthquake", "Renesas Naka")]
+    assert (naka.stop_low, naka.full_low, naka.full_high) == (82, 174, math.inf)

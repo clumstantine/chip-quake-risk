@@ -140,5 +140,6 @@ class Downtime:
     def __post_init__(self) -> None:
         if self.stopped.shape != self.full.shape:
             raise ValueError("stopped and full should have the same shape")
-        if (self.stopped < 0).any() or (self.full < self.stopped).any():
+        # written so that a missing number (NaN) fails too
+        if not ((self.stopped >= 0) & (self.full >= self.stopped)).all():
             raise ValueError("a plant can't be back to normal before it restarts")

@@ -32,7 +32,7 @@ from .parts import Downtime
 
 FILE = Path(__file__).parents[2] / "data" / "recovery_models.json"
 MIDDLE = 0.2  # g. The line is written around this shaking, so its level means something
-WEAKEST = 0.05  # g. Weaker cases are left out: they'd set the slope, and we don't ask about them
+WEAKEST = 0.03  # g. A guess: weaker shaking stops nothing here, and weaker cases aren't in the fit
 TOP = 1.0  # g. Nobody has seen a plant shaken harder than about 0.8, so harder counts as this
 LONGEST = 730.0  # days. A guess: by then a company has moved or rebuilt the work elsewhere
 KEPT_RUNNING = 1.0  # days. Back to normal sooner than this counts as never having stopped
@@ -115,7 +115,8 @@ class Fitted(RecoveryModel):
         k = np.arange(len(self)).reshape(-1, *[1] * pga.ndim)
         spread = np.hypot(np.exp(self.numbers["ln_own"][k]), np.exp(self.numbers["ln_shared"][k]))
         day = max(day, KEPT_RUNNING)
-        return ndtr((self._line(pga, taiwan, k) - np.log(day)) / spread) * (day < LONGEST)
+        over = ndtr((self._line(pga, taiwan, k) - np.log(day)) / spread)
+        return over * (day < LONGEST) * (pga >= WEAKEST)
 
     def draw(self, pga, rng, taiwan=True) -> Downtime:
         """How long each site is down in each quake. `pga` has a row per quake, a column per site"""
@@ -124,7 +125,7 @@ class Fitted(RecoveryModel):
         k = rng.integers(len(self), size=(len(pga), 1))
         luck = np.exp(n["ln_shared"][k]) * rng.standard_normal((len(pga), 1))
         luck = luck + np.exp(n["ln_own"][k]) * rng.standard_normal(pga.shape)
-        full = np.exp(self._line(pga, taiwan, k) + luck)
+        full = np.exp(self._line(pga, taiwan, k) + luck) * (pga >= WEAKEST)
         odds = n["part"][k] + np.exp(n["ln_part_spread"][k]) * rng.standard_normal(pga.shape)
         return _downtime(full / (1 + np.exp(-odds)), full)
 

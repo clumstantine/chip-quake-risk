@@ -126,7 +126,9 @@ class YearlyLoss:
     worst_error: float
 
 
-def yearly_loss(days: np.ndarray, weights: np.ndarray, worst: float = 0.01) -> YearlyLoss:
+def yearly_loss(
+    days: np.ndarray, weights: np.ndarray, worst: float = 0.01, draw: np.ndarray | None = None
+) -> YearlyLoss:
     """The mean loss in a year, and the mean loss in the worst 1% of years.
 
     `days` is what each drawn quake costs. Years with no quake and with several both count. All of
@@ -135,15 +137,21 @@ def yearly_loss(days: np.ndarray, weights: np.ndarray, worst: float = 0.01) -> Y
     The mean needs no years at all: it's the sum of weight x days. For the worst years we need
     how the yearly total is spread, and `_worst_years` works that out without throwing more dice.
     Its error comes from leaving out a twentieth of the draws at a time and seeing how much the
-    answer moves (the "jackknife").
+    answer moves (the "jackknife"). If several rows come from one draw, for example because every
+    recovery model saw the same shaking, give each row the number of its `draw`, so that they're
+    left out together. Otherwise the error looks too small.
     """
     days, weights = np.asarray(days, float), np.asarray(weights, float)
-    mean, mean_error = yearly_rate(days, weights)
-    part = np.arange(len(days)) % PARTS
+    mean, mean_error = yearly_rate(days, weights)  # this also warns if there are too few draws
+    parts = days * weights
+    part = (np.arange(len(days)) if draw is None else np.asarray(draw)) % PARTS
     less = [
         _worst_years(days[part != p], weights[part != p] * PARTS / (PARTS - 1), worst)
         for p in range(PARTS)
     ]
+    if draw is not None and mean:
+        means = [parts[part != p].sum() * PARTS / (PARTS - 1) for p in range(PARTS)]
+        mean_error = float(np.sqrt((PARTS - 1) * np.var(means)))
     error = float(np.sqrt((PARTS - 1) * np.var(less))) if mean else float("nan")
     return YearlyLoss(mean, mean_error, _worst_years(days, weights, worst), error)
 

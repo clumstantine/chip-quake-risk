@@ -13,7 +13,8 @@ import pandas as pd
 
 HERE = Path(__file__).parents[2] / "data"
 RECORDS = Path(__file__).parents[3] / "data"
-NOT_THE_SHAKING = ("2011-03-14_renesas_ome",)  # closed by planned power cuts days later
+# Held back only by planned power cuts days later: their records say the quake did no damage
+NOT_THE_SHAKING = ("2011-03-14_renesas_ome", "2011-03-11_renesas_tsuruoka")
 
 
 def load_cases() -> pd.DataFrame:
@@ -23,6 +24,8 @@ def load_cases() -> pd.DataFrame:
       `pga_biggest` is the hardest it shook in that run of quakes, which can come later.
     - `stop_low` to `stop_high`: days with no output. `full_low` to `full_high`: days until output
       was back to normal. A plant that kept running has 0 for all four.
+    - data/limits.csv has a few limits that follow from a record but aren't numbers in it. For
+      example, a plant that was still stopped on day 7 was stopped for at least 7 days.
     - An unknown day is a range too: from what must be true (a plant can't be back to normal before
       it restarts) up to infinity.
     """
@@ -57,7 +60,11 @@ def load_cases() -> pd.DataFrame:
         out[column] = out[column].fillna(also[column])
     out["stop_low"] = days.days_stopped_low.fillna(0)
     out["stop_high"] = days.days_stopped_high.fillna(np.inf)
-    out["full_low"] = np.maximum(days.days_to_full_low.fillna(0), out.stop_low)
+    steps = ["days_stopped_low", "days_to_50_low", "days_to_90_low", "days_to_full_low"]
+    out["full_low"] = days[steps].max(axis=1).fillna(0)
     out["full_high"] = days.days_to_full_high.fillna(np.inf)
+    limits = pd.read_csv(HERE / "limits.csv").set_index("record")
+    for column in ("stop_low", "stop_high", "full_low", "full_high"):
+        out[column] = out.record.map(limits[column]).fillna(out[column])
     out.loc[~stopped, ["stop_low", "stop_high", "full_low", "full_high"]] = 0.0
     return out

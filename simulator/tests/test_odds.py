@@ -402,3 +402,14 @@ def test_views_need_weights_that_fit():
         range_over_views(zeros, {"quakes": [0.5, 0.5], "recovery": [1.0]}, zeros)
     with pytest.raises(ValueError):
         range_over_views(zeros, {"quakes": [0.5, 0.4], "recovery": [0.5, 0.5]}, zeros)
+
+
+def test_draws_that_were_used_twice_do_not_make_the_error_look_smaller():
+    # four recovery models that share the same draws know no more than one of them
+    rng = np.random.default_rng(3)
+    days, weights = rng.exponential(5, 4000), np.full(4000, 0.7 / 4000)
+    once = yearly_loss(days, weights, draw=np.arange(4000))
+    again = yearly_loss(np.tile(days, 4), np.tile(weights / 4, 4), draw=np.tile(np.arange(4000), 4))
+    assert again.mean == pytest.approx(once.mean)
+    assert again.mean_error == pytest.approx(once.mean_error)
+    assert again.worst_error == pytest.approx(once.worst_error, rel=0.01)

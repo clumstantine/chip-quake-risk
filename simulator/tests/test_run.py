@@ -8,7 +8,7 @@ from chipquake_sim.odds import choose_quakes
 from chipquake_sim.parts import ANY_BRANCH, Downtime, Site
 from chipquake_sim.recovery import load_models
 from chipquake_sim.run import run_region, split
-from chipquake_sim.shaking import formula_sets
+from chipquake_sim.shaking import LARGER_DIRECTION, formula_sets
 
 HERE = [
     Site("a", 120.3, 23.1, 300, 200, 400, "taiwan"),
@@ -45,7 +45,7 @@ def run(ruptures, recoveries, maps, **more):
 
 def test_the_answer_is_the_quakes_own_rate_when_every_quake_is_bad():
     # 0.01 a year for the shared quake, plus 0.01 for the branch's own: 0.02 in either branch
-    out = run(quakes(), [AlwaysDown("slow", 1.0, 60)], {"m": np.array([[0.3], [0.1]])})
+    out = run(quakes(), [AlwaysDown("slow", 1.0, 60)], {"m": [{"b": 0.1, "a": 0.3}]})
     assert out.rate["m"].shape == (2, 2, 1, 1, 1)  # branch, formula, ground, recovery, share map
     assert out.rate["m"] == pytest.approx(0.02, rel=0.03)
     assert list(out.weights) == ["quakes", "formula", "ground", "recovery", "shares"]
@@ -54,7 +54,7 @@ def test_the_answer_is_the_quakes_own_rate_when_every_quake_is_bad():
 
 def test_a_stop_of_under_30_days_or_under_a_quarter_of_the_world_does_not_count():
     recoveries = [AlwaysDown("slow", 0.5, 60), AlwaysDown("quick", 0.5, 29)]
-    maps = {"big": np.array([[0.3], [0.1]]), "small": np.array([[0.1], [0.1]])}
+    maps = {"big": [{"b": 0.1, "a": 0.3}], "small": [{"b": 0.1, "a": 0.1}]}
     out = run(quakes(), recoveries, maps)
     assert (out.rate["big"][:, :, 0, 0] > 0).all() and (out.rate["big"][:, :, 0, 1] == 0).all()
     assert (out.rate["small"] == 0).all()
@@ -62,8 +62,8 @@ def test_a_stop_of_under_30_days_or_under_a_quarter_of_the_world_does_not_count(
 
 def test_the_pool_of_losses_has_every_view_by_its_weight():
     # Half the world's output is lost for 60 days, 0.02 times a year: 0.6 days a year
-    out = run(quakes(), [AlwaysDown("slow", 1.0, 60)], {"m": np.array([[0.3], [0.2]])})
-    days, weights = out.pool["m"]
+    out = run(quakes(), [AlwaysDown("slow", 1.0, 60)], {"m": [{"b": 0.2, "a": 0.3}]})
+    days, weights, _ = out.pool["m"]
     assert (days * weights).sum() == pytest.approx(0.6, rel=0.03)
 
 
@@ -74,7 +74,7 @@ def test_rival_quake_models_come_one_after_the_other():
         HERE,
         formula_sets("taiwan")[:1],
         [AlwaysDown("slow", 1.0, 60)],
-        {"m": np.array([[0.3], [0.1]])},
+        {"m": [{"b": 0.1, "a": 0.3}]},
         grounds={"best": 1.0},
         draws=4000,
         rng=np.random.default_rng(1),
@@ -96,7 +96,7 @@ def test_softer_ground_is_used_when_asked_for():
         HERE,
         formula_sets("taiwan")[:1],
         [Watch("slow", 1.0, 60)],
-        {"m": np.array([[0.3], [0.1]])},
+        {"m": [{"b": 0.1, "a": 0.3}]},
         grounds={"low": 0.5, "high": 0.5},
         draws=4000,
         rng=np.random.default_rng(1),
@@ -113,7 +113,7 @@ def test_weights_that_went_wrong_are_noticed(monkeypatch):
 
     monkeypatch.setattr(module, "choose_quakes", wrong)
     with pytest.raises(RuntimeError, match="weights"):
-        run(quakes(), [AlwaysDown("slow", 1.0, 60)], {"m": np.array([[0.3], [0.1]])})
+        run(quakes(), [AlwaysDown("slow", 1.0, 60)], {"m": [{"b": 0.1, "a": 0.3}]})
 
 
 def test_each_site_is_told_whether_it_is_in_taiwan():
@@ -124,14 +124,48 @@ def test_each_site_is_told_whether_it_is_in_taiwan():
             seen.append(list(taiwan))
             return super().draw(pga, rng)
 
-    run(quakes(), [Watch("slow", 1.0, 60)], {"m": np.array([[0.3], [0.1]])})
+    run(quakes(), [Watch("slow", 1.0, 60)], {"m": [{"b": 0.1, "a": 0.3}]})
     assert all(row == [True, True] for row in seen)
 
 
 def test_a_recovery_model_splits_into_versions_that_share_its_weight():
     models = load_models()
-    parts = split(models, 5, np.random.default_rng(0))
+    parts = split(models, 5)
     assert sum(p.weight for p in parts) == pytest.approx(1)
     assert len(parts) == 5 * 3 + 1  # OYO gives no range, so it stays in one piece
     assert len({p.name for p in parts}) == len(parts)
     assert len(parts[0]) == 1
+
+
+def test_versions_of_a_recovery_model_run_from_mild_to_harsh():
+    first = [p for p in split(load_models(), 5) if p.name.startswith("all plants alike")]
+    chances = [float(p.chance_full_after(np.array([0.3]), 30)[0]) for p in first]
+    assert chances == sorted(chances) and chances[0] < chances[-1]
+
+
+@pytest.mark.parametrize(
+    "maps, recoveries",
+    [
+        ({"m": [{"a": 0.3}]}, [AlwaysDown("slow", 1.0, 60)]),  # nobody said what b makes
+        ({"m": [{"a": 0.3, "b": 0.1}], "n": []}, [AlwaysDown("slow", 1.0, 60)]),
+        ({"m": [{"a": 0.3, "b": 0.1}]}, [AlwaysDown("slow", 0.5, 60)]),  # half the weight is gone
+    ],
+)
+def test_wrong_input_is_refused(maps, recoveries):
+    with pytest.raises((KeyError, ValueError)):
+        run(quakes(), recoveries, maps)
+
+
+def test_plants_feel_the_stronger_of_the_two_directions(monkeypatch):
+    from chipquake_sim import run as module
+
+    seen = []
+
+    class Watch(AlwaysDown):
+        def draw(self, pga, rng, taiwan=True):
+            seen.append(pga)
+            return super().draw(pga, rng)
+
+    monkeypatch.setattr(module, "draw_shaking", lambda odds, quake, link, rng: np.ones((4000, 2)))
+    run(quakes(), [Watch("slow", 1.0, 60)], {"m": [{"a": 0.3, "b": 0.1}]})
+    assert (seen[0] == LARGER_DIRECTION).all() and pytest.approx(1.107) == LARGER_DIRECTION
