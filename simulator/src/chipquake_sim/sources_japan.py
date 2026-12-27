@@ -67,7 +67,16 @@ FLOATING = {  # one size of quake that can sit in several places
 # Largest background quake in each zone, from the 2020 report. The numbers are the files' zones.
 BACKGROUND = {
     "PSE_CPCF_INTER": {
-        1: 8.6, 2: 7.9, 3: 7.8, 4: 8.0, 5: 8.2, 6: 7.8, 7: 8.2, 8: 8.3, 9: 8.5, 12: 8.5
+        1: 8.6,
+        2: 7.9,
+        3: 7.8,
+        4: 8.0,
+        5: 8.2,
+        6: 7.8,
+        7: 8.2,
+        8: 8.3,
+        9: 8.5,
+        12: 8.5,
     },
     "PSE_CPCF_INTRA": dict.fromkeys(range(1, 14), 8.4),
     "PSE_CPHL_INTER": {1: 8.0, 2: 6.9, 5: 8.5, 6: 7.8, 7: 7.8},
