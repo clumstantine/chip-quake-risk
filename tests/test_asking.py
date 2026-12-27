@@ -2,14 +2,36 @@
 
 import json
 from datetime import date
+from pathlib import Path
 
 import httpx
 import pytest
 from examples import ENGLISH, article
 
-from chipquake.asking import NoReply, ask, memory_question, read_reply, reading_question, run
+from chipquake.asking import (
+    READING,
+    NoReply,
+    ask,
+    memory_question,
+    read_reply,
+    reading_question,
+    run,
+)
 from chipquake.marking import Stop
 
+PERSONS_RULES = [
+    "Say yes if a chip plant stopped in 1995 or later, fully or partly, because of an earthquake, "
+    "fire, power cut, flood, storm, contamination or malware.",
+    "A short mention counts, even with no numbers.",
+    "Leave out plants that kept running. If only part of a plant stopped, answer for that part.",
+    "Give each plant its own answer.",
+    "Twelve hours are 0.5, a month is 30 days, three months are 91 and six months are 182.",
+    "“Within a month” is between 0 and 30",
+    "Test runs don't count as a restart.",
+    "“Almost back to normal” counts as everything being back.",
+    "If a plant was still stopped when the article came out, the answer is “at least” the days "
+    "until then.",
+]
 STORY = ENGLISH + "A quake stopped Fab 1 on 10 January 2020. It restarted after 6 days."
 STOP = {
     "plant": "Fab 1",
@@ -90,6 +112,23 @@ def test_a_reply_that_breaks_the_rules_is_refused(text):
         read_reply(text, STORY)
 
 
+def test_no_low_end_means_from_zero():
+    """Asked for "within 7 days", some models leave the low end empty. The answer is still clear."""
+    given = reply(days_stopped={"low": None, "high": 7, "quote": "restarted after 6 days"})
+    assert read_reply(given, STORY).stops[0].numbers["days_stopped"] == (0, 7)
+
+
+def test_no_end_at_all_is_not_a_number():
+    with pytest.raises(NoReply):
+        read_reply(reply(days_stopped={"low": None, "high": None, "quote": ""}), STORY)
+
+
+def test_the_models_get_the_same_rules_as_the_person():
+    page = (Path(__file__).parents[1] / "reading_page" / "index.html").read_text(encoding="utf-8")
+    for rule in PERSONS_RULES:
+        assert rule in " ".join(page.split()) and rule in " ".join(READING.split()), rule
+
+
 def test_a_month_is_not_a_day():
     assert read_reply(reply(start="2020-01"), STORY).stops[0].start is None
 
@@ -97,12 +136,28 @@ def test_a_month_is_not_a_day():
 def test_every_run_is_saved_whole_and_not_paid_for_twice(tmp_path):
     asked = []
     client = service([(200, reply())], asked)
-    assert run({"a": "What stopped?"}, "example-1", client, tmp_path) == []
+    assert run({"a": "What stopped?"}, "example-1", client, tmp_path, {"temperature": 0}) == []
     saved = json.loads((tmp_path / "example-1" / "a.json").read_text(encoding="utf-8"))
     assert saved["question"] == "What stopped?" and saved["reply"]["model"] == "example-1-2027"
-    assert saved["asked_at"] and asked[0]["temperature"] == 0
-    assert run({"a": "What stopped?"}, "example-1", client, tmp_path) == []
+    assert saved["asked_at"] and saved["settings"] == {"temperature": 0}
+    assert asked[0]["temperature"] == 0
+    assert run({"a": "What stopped?"}, "example-1", client, tmp_path, {"temperature": 0}) == []
     assert len(asked) == 1
+
+
+def test_nothing_extra_is_sent_unless_asked_for(tmp_path):
+    """Some services refuse a temperature."""
+    asked = []
+    run({"a": "?"}, "example-1", service([(200, reply())], asked), tmp_path)
+    assert set(asked[0]) == {"model", "messages"}
+
+
+def test_changed_settings_are_asked_again(tmp_path):
+    client = service([(200, "one"), (200, "two")])
+    run({"a": "?"}, "example-1", client, tmp_path)
+    run({"a": "?"}, "example-1", client, tmp_path, {"temperature": 0})
+    saved = json.loads((tmp_path / "example-1" / "a.json").read_text(encoding="utf-8"))
+    assert saved["reply"]["choices"][0]["message"]["content"] == "two"
 
 
 def test_a_changed_question_is_asked_again(tmp_path):
