@@ -105,6 +105,21 @@ def test_a_file_in_every_branch_is_shared_and_branches_that_look_the_same_are_jo
     assert len(quakes.in_branch(1)) == 1
 
 
+def test_rival_views_that_hardly_matter_can_be_averaged(folder):
+    apart = read_model(folder, "here", SITES, reach_km=400)
+    joined = read_model(folder, "here", SITES, reach_km=400, average="far.xml")
+    is_far = joined.source == joined.source_names.index("A Zone")
+    is_far &= (joined.hypo_lon > 2) & (joined.hypo_lon < 4)
+    # the view with the far zone had a chance of 0.2, so its quakes now count for a fifth, always
+    assert (joined.branch[is_far] == ANY_BRANCH).all()
+    assert joined.rate[is_far].sum() == pytest.approx(0.2 * (10**-1 - 10**-3), rel=0.01)
+    on_average = [
+        sum(w * q.in_branch(b).rate.sum() for b, w in enumerate(q.branch_weights))
+        for q in (apart, joined)
+    ]
+    assert on_average[0] == pytest.approx(on_average[1])
+
+
 def test_the_number_of_quakes_a_year_is_the_one_in_the_file(folder):
     quakes = read(folder).in_branch(0)
     zone = quakes.pick(quakes.source == quakes.source_names.index("A Zone"))

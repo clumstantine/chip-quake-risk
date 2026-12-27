@@ -52,11 +52,14 @@ def read_model(
     reach_km: float,
     min_mag: float = 5.0,
     alike: float = 0.0,
+    average: str = "",
 ) -> Ruptures:
     """Every quake of at least `min_mag` that breaks ground within `reach_km` of any site.
 
     With `alike` above 0, quakes that look the same from every site are merged: see `merge_alike`.
     Branches that turn out to hold the same quakes are joined, and their chances added up.
+    Files with `average` in their path aren't kept apart as rival views: all their quakes are in
+    every branch, at a rate cut to the chance of the view. That's for views that hardly matter.
     """
     tree, steps = _find_files(Path(folder))
     branches = _end_branches(tree)
@@ -78,7 +81,8 @@ def read_model(
             parts.append(quakes | {"kind": same * kind, "source": same * number})
         if parts:
             in_file[file] = _join(parts)
-    return _by_branch(region, sites, branches, in_file, tuple(names))
+    averaged = {file for file in in_file if average and average in file}
+    return _by_branch(region, sites, branches, in_file, tuple(names), averaged)
 
 
 def merge_alike(
@@ -197,19 +201,24 @@ def _join(parts: list[dict[str, np.ndarray]]) -> dict[str, np.ndarray]:
     return {name: np.concatenate([part[name] for part in parts]) for name in parts[0]}
 
 
-def _by_branch(region, sites, branches, in_file, names) -> Ruptures:
+def _by_branch(region, sites, branches, in_file, names, averaged) -> Ruptures:
     """Give each quake its branch. A file used by several branches, but not all, is repeated."""
     chance: dict[frozenset[str], float] = defaultdict(float)
     for weight, files in branches:
-        chance[files.intersection(in_file)] += weight
+        chance[files.intersection(in_file) - averaged] += weight
+    total = sum(chance.values())
     parts = []
     for file, quakes in in_file.items():
+        if file in averaged:
+            share = sum(weight for weight, files in branches if file in files) / total
+            always = np.full(len(quakes["rate"]), ANY_BRANCH)
+            parts.append(quakes | {"rate": quakes["rate"] * share, "branch": always})
+            continue
         uses = [number for number, files in enumerate(chance) if file in files]
         uses = [ANY_BRANCH] if len(uses) == len(chance) else uses
         parts += [quakes | {"branch": np.full(len(quakes["rate"]), use)} for use in uses]
     if not parts:
         raise ValueError(f"{region}: no quakes within reach")
-    total = sum(chance.values())
     return Ruptures(
         region=region,
         sites=tuple(id for id, _, _ in sites),
