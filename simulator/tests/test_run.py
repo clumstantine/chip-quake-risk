@@ -6,7 +6,8 @@ from test_parts import quakes
 
 from chipquake_sim.odds import choose_quakes
 from chipquake_sim.parts import ANY_BRANCH, Downtime, Site
-from chipquake_sim.run import run_region
+from chipquake_sim.recovery import load_models
+from chipquake_sim.run import run_region, split
 from chipquake_sim.shaking import formula_sets
 
 HERE = [
@@ -23,7 +24,7 @@ class AlwaysDown:
     weight: float
     days: float
 
-    def draw(self, pga, rng):
+    def draw(self, pga, rng, taiwan=True):
         days = np.full(pga.shape, self.days)
         return Downtime(days, days)
 
@@ -86,7 +87,7 @@ def test_softer_ground_is_used_when_asked_for():
     seen = []
 
     class Watch(AlwaysDown):
-        def draw(self, pga, rng):
+        def draw(self, pga, rng, taiwan=True):
             seen.append(np.median(pga[:, 1]))
             return super().draw(pga, rng)
 
@@ -113,3 +114,24 @@ def test_weights_that_went_wrong_are_noticed(monkeypatch):
     monkeypatch.setattr(module, "choose_quakes", wrong)
     with pytest.raises(RuntimeError, match="weights"):
         run(quakes(), [AlwaysDown("slow", 1.0, 60)], {"m": np.array([[0.3], [0.1]])})
+
+
+def test_each_site_is_told_whether_it_is_in_taiwan():
+    seen = []
+
+    class Watch(AlwaysDown):
+        def draw(self, pga, rng, taiwan=True):
+            seen.append(list(taiwan))
+            return super().draw(pga, rng)
+
+    run(quakes(), [Watch("slow", 1.0, 60)], {"m": np.array([[0.3], [0.1]])})
+    assert all(row == [True, True] for row in seen)
+
+
+def test_a_recovery_model_splits_into_versions_that_share_its_weight():
+    models = load_models()
+    parts = split(models, 5, np.random.default_rng(0))
+    assert sum(p.weight for p in parts) == pytest.approx(1)
+    assert len(parts) == 5 * 3 + 1  # OYO gives no range, so it stays in one piece
+    assert len({p.name for p in parts}) == len(parts)
+    assert len(parts[0]) == 1

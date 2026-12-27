@@ -15,6 +15,7 @@ import numpy as np
 from .loss import cut_off, days_of_output_lost
 from .odds import choose_quakes
 from .parts import Ruptures, Site
+from .recovery import Fitted, RecoveryModel
 from .shaking import FormulaSet, chance_above, draw_shaking, expected_shaking, site_link
 
 STRONG = 0.2  # in g. A quake is worth drawing often if it can shake a big site this hard
@@ -78,6 +79,7 @@ def run_region(
     error = {m: np.zeros_like(r) for m, r in rate.items()}
     pool = {m: ([], []) for m in maps}
     link = site_link(sites)
+    taiwan = np.array([s.region.startswith("taiwan") for s in sites])
     matters = np.max([shares.mean(axis=1) for shares in maps.values()], axis=0)
 
     for f, formula in enumerate(formulas):
@@ -92,7 +94,7 @@ def run_region(
                 _check_weights(ruptures.rate * going @ score, score[quake] * worth)
                 pga = draw_shaking(odds, quake, link, rng)
                 for r, recovery in enumerate(recoveries):
-                    downtime = recovery.draw(pga, rng)
+                    downtime = recovery.draw(pga, rng, taiwan)
                     view = weights["quakes"][q] * weights["formula"][f]
                     view *= weights["ground"][g] * weights["recovery"][r]
                     for m, shares in maps.items():
@@ -111,6 +113,20 @@ def run_region(
     names["shares"] = [f"version {n}" for n in range(count)]
     joined = {m: (np.concatenate(d), np.concatenate(w)) for m, (d, w) in pool.items()}
     return RegionResult(weights, names, rate, error, joined)
+
+
+def split(models: Sequence[RecoveryModel], versions: int, rng) -> list[RecoveryModel]:
+    """Swap each fitted model for a few of its own sets of numbers, so the range over views also
+    shows how unsure each model is about itself."""
+    out = []
+    for model in models:
+        if not isinstance(model, Fitted):
+            out.append(model)
+            continue
+        for k in rng.choice(len(model), versions, replace=False):
+            one = model.only(int(k))
+            out.append(replace(one, name=f"{model.name}, {k}", weight=model.weight / versions))
+    return out
 
 
 def _ground(site: Site, end: str) -> float:
