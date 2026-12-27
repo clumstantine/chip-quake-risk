@@ -16,9 +16,9 @@ There are thousands of paths. We average the rates over all of them, except for 
 
 from __future__ import annotations
 
-import io
 import json
 import tarfile
+import urllib.error
 import urllib.request
 from collections import defaultdict
 from collections.abc import Iterator, Sequence
@@ -36,6 +36,7 @@ from .sources_oq import merge_alike
 VERSION = "6.2.0"
 COMMIT = "a69e117bcde015368be1a6752773f32ffa1b968c"
 ARCHIVE = f"https://code.usgs.gov/api/v4/projects/6063/repository/archive.tar.gz?sha={COMMIT}"
+SAVED_AS = f"nshm-conus-{VERSION}.tar.gz"
 
 # What to read for each region, and which rival views to keep apart, with USGS's own weights.
 # Texas and Ohio: how often quakes strike the eastern US, and how fast big ones get rarer.
@@ -64,10 +65,21 @@ MOVES = {
 
 
 def download(folder: Path) -> Path:
-    """Fetches the exact version we use (32 MB) and unpacks its quake sources into `folder`."""
-    with urllib.request.urlopen(ARCHIVE, timeout=300) as answer:
-        packed = io.BytesIO(answer.read())
-    with tarfile.open(fileobj=packed) as archive:
+    """Fetches the exact version we use (32 MB) and unpacks its quake sources into `folder`.
+
+    USGS's site can refuse programs like this one. Then save the file with a browser first.
+    """
+    saved = Path(folder) / SAVED_AS
+    if not saved.exists():
+        try:
+            with urllib.request.urlopen(ARCHIVE, timeout=300) as answer:
+                saved.write_bytes(answer.read())
+        except urllib.error.HTTPError as error:
+            raise OSError(
+                f"USGS's site said no ({error.code}). Open {ARCHIVE} in a browser, "
+                f"save the file as {saved}, and run this again"
+            ) from error
+    with tarfile.open(saved) as archive:
         for item in archive:
             _, _, item.name = item.name.partition("/")  # drop the outer folder
             if item.name.startswith(("active-crust/", "stable-crust/", "subduction/")):
@@ -127,7 +139,9 @@ def _all_quakes(part: Path, sites, branches, min_mag, reach_km) -> Iterator[tupl
         if (leaf / "ruptures.csv").exists():
             yield kind, name, _joined_faults(leaf, sites, min_mag, weight)
         elif sort in ("fault", "interface"):
-            yield from ((kind, name, q) for q in _faults(leaf, path, weight, sites, branches, min_mag))
+            yield from (
+                (kind, name, q) for q in _faults(leaf, path, weight, sites, branches, min_mag)
+            )
         else:
             for branch, table in _background(leaf, path, weight, near, branches, min_mag):
                 squares[kind, name, sort, branch].append(table)
@@ -185,11 +199,16 @@ def _sizes(leaf: Path, source: dict, path, branches, min_mag) -> Iterator[tuple]
         tree = _read(_nearest(leaf, "mfd-map.json"))[tree]
     file = _nearest(leaf, "rate-tree.json")
     given = sum(r["weight"] * (r["value"] or 0) for r in _read(file)) if file else None
+    if "rate" in source:  # a zone's rates are in its table of squares, so here each counts as 1
+        given = 1.0
     for choice in tree:
         value, weight = choice["value"], choice["weight"]
         if value["type"] == "SINGLE":
             sizes = np.array([value["m"]])
-            rates = weight * np.array([value.get("rate", given)], float)
+            rate = value.get("rate", given)
+            if rate is None:
+                raise ValueError(f"no rate for the quakes in {leaf}")
+            rates = np.array([weight * rate])
         elif value["type"] == "GR":  # each step up in size makes quakes rarer by the same factor
             step = value["Δm"]
             sizes = np.arange(value["mMin"] + step / 2, value["mMax"], step)
@@ -265,8 +284,8 @@ def _point_quakes(table, branch, rules, sites) -> Iterator[dict]:
             top = table["depth"].to_numpy() if "depth" in table else _top(size, rules)
             for under in (False,) if dip == 90 else (False, True):  # half slope towards the site
                 quakes = _one_size(away, size, top, dip, under, rules)
-                full = dict(rate=rate if dip == 90 else rate / 2, mag=size, rake=rake, dip=dip,
-                            hypo_lon=table["lon"], hypo_lat=table["lat"], branch=branch)  # fmt: skip
+                full = dict(rate=rate if dip == 90 else rate / 2, mag=size, rake=rake, dip=dip)
+                full |= dict(hypo_lon=table["lon"], hypo_lat=table["lat"], branch=branch)
                 full = {k: np.array(np.broadcast_to(v, len(away)), float) for k, v in full.items()}
                 yield {k: v[full["rate"] > 0] for k, v in (full | quakes).items()}
 
@@ -358,7 +377,9 @@ def _faults(leaf: Path, path, weight, sites, branches, min_mag) -> Iterator[dict
     """Quakes on named faults. In a cluster several faults break within days of each other. We
     treat them as separate quakes, each as often as the cluster."""
     cluster = leaf / "cluster-set.json"
-    sources = _read(cluster)["rupture-sets"] if cluster.exists() else [_read(leaf / "rupture-set.json")]
+    sources = (
+        _read(cluster)["rupture-sets"] if cluster.exists() else [_read(leaf / "rupture-set.json")]
+    )
     plate = path[1] == "interface"
     config = _read(_nearest(leaf, "mfd-config.json"))
     for source in sources:
@@ -429,7 +450,9 @@ def _mesh(upper: np.ndarray, lower: np.ndarray, step: float) -> np.ndarray:
     flat = np.hypot(*_offset(*even[1][:, :2].T, even[0][:, :2].T))
     down = np.hypot(flat, even[1][:, 2] - even[0][:, 2]).max()
     share = np.linspace(0, 1, int(np.ceil(down / step)) + 1)[:, None]
-    return np.stack([a * (1 - share) + b * share for a, b in zip(*(e.T for e in even), strict=True)])
+    return np.stack(
+        [a * (1 - share) + b * share for a, b in zip(*(e.T for e in even), strict=True)]
+    )
 
 
 def _slide(surface: np.ndarray, length: float, step: float) -> list[np.ndarray]:
@@ -507,7 +530,14 @@ def _joined_faults(leaf: Path, sites, min_mag, weight) -> dict[str, np.ndarray]:
     parts = [_nearest_piece(table[i : i + AT_A_TIME], pieces)
              for i in range(0, len(table), AT_A_TIME)]  # fmt: skip
     quakes = {k: np.concatenate([part[k] for part in parts]) for k in parts[0]}
-    alone = {"mag": "m", "rate": "rate", "rake": "rake", "dip": "dip", "ztor": "depth", "width": "width"}
+    alone = {
+        "mag": "m",
+        "rate": "rate",
+        "rake": "rake",
+        "dip": "dip",
+        "ztor": "depth",
+        "width": "width",
+    }
     quakes |= {ours: table[theirs].to_numpy(float) for ours, theirs in alone.items()}
     quakes["rate"] = quakes["rate"] * weight
     quakes["hypo_depth"] = quakes["ztor"] + quakes["width"] / 2 * np.sin(np.radians(quakes["dip"]))

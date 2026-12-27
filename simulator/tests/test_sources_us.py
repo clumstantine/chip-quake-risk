@@ -1,6 +1,9 @@
 """Tiny made-up models in the format of the US Geological Survey, with answers worked by hand."""
 
+import io
 import json
+import tarfile
+import urllib.error
 
 import numpy as np
 import pytest
@@ -193,7 +196,7 @@ def test_trees_groups_scales_and_the_branch_where_nothing_happens(tmp_path):
     for name, rate in (("a", 1e-3), ("b", 4e-3)):
         write(top / "yes" / name / "rupture-set.json", {"id": 7, "mfd-tree": one_size(7.0)})
         write(top / "yes" / name / "rate-tree.json",
-              [{"id": "R1", "weight": 0.5, "value": rate}, {"id": "R0", "weight": 0.5, "value": 0}])  # fmt: skip
+              [{"weight": 0.5, "value": rate}, {"weight": 0.5, "value": 0}])  # fmt: skip
     quakes = us.read_nshm(tmp_path, "texas", HERE, reach_km=100)
     # 0.4 * (0.5 * 0.001 + 0.25 * 0.5 * 0.004)
     assert quakes.rate.sum() == pytest.approx(0.4e-3)
@@ -225,7 +228,8 @@ def cascadia(folder, mfds):
     write(top / "mfd-config.json", SURE)
     lines = [[[-125.0, 42.0, 5.0], [-125.0, 46.0, 5.0]], [[-124.0, 42.0, 25.0], [-124.0, 46.0, 25]]]
     write(top / "Cascadia" / "features" / "a.geojson", feature(3, "MultiLineString", lines))
-    write(top / "Cascadia" / "source-tree.json", tree(("bottom", 0.3), ("middle", 0.5), ("top", 0.2)))  # fmt: skip
+    depths = tree(("bottom", 0.3), ("middle", 0.5), ("top", 0.2))
+    write(top / "Cascadia" / "source-tree.json", depths)
     for name, rate in (("bottom", 1.0), ("middle", 2.0), ("top", 3.0)):
         write(top / "Cascadia" / name / "source-group.json", tree(("s", rate), share="scale"))
         write(top / "Cascadia" / name / "s" / "rupture-set.json",
@@ -233,8 +237,8 @@ def cascadia(folder, mfds):
 
 
 def test_plate_boundary_quakes_slide_along_it_and_keep_their_rate(tmp_path):
-    cascadia(tmp_path, [{"id": "B", "weight": 1.0, "value":
-             {"type": "GR", "a": 4.0, "b": 1.0, "mMin": 7.95, "mMax": 8.05, "Δm": 0.1}}])  # fmt: skip
+    sizes = {"type": "GR", "a": 4.0, "b": 1.0, "mMin": 7.95, "mMax": 8.05, "Δm": 0.1}
+    cascadia(tmp_path, [{"id": "B", "weight": 1.0, "value": sizes}])
     site = [("inland", -122.9, 45.5)]
     quakes = us.read_nshm(tmp_path, "oregon", site, reach_km=2000, alike=0)
     assert quakes.branch_weights == (0.3, 0.5, 0.2)
@@ -254,7 +258,8 @@ def test_a_whole_plate_boundary_quake_breaks_all_of_it(tmp_path):
     quakes = us.read_nshm(tmp_path, "oregon", [("in", -122.9, 45.5)], reach_km=2000, alike=0)
     assert len(quakes) == 3
     np.testing.assert_allclose(quakes.rate, [2e-3, 4e-3, 6e-3])
-    np.testing.assert_allclose(quakes.width, np.hypot(20, np.cos(np.radians(44)) * KM_PER_DEGREE), rtol=2e-3)  # fmt: skip
+    across = np.cos(np.radians(44)) * KM_PER_DEGREE  # a degree of longitude
+    np.testing.assert_allclose(quakes.width, np.hypot(20, across), rtol=2e-3)
 
 
 def test_quakes_in_the_sinking_plate_start_at_the_depth_the_model_gives(tmp_path):
@@ -277,3 +282,41 @@ def test_quakes_in_the_sinking_plate_start_at_the_depth_the_model_gives(tmp_path
 def test_a_region_that_is_not_in_the_us_model(tmp_path):
     with pytest.raises(ValueError, match="taiwan"):
         us.read_nshm(tmp_path, "taiwan", HERE, reach_km=100)
+
+
+def test_a_zone_brings_its_own_rates(tmp_path):
+    zone = tmp_path / "stable-crust" / "zone"
+    write(zone / "zone-config.json", GRID_CONFIG)
+    write(zone / "IL" / "Wabash" / "rates.csv", "lon,lat,rate\n-100.0,39.9,0.002\n")
+    facts = {"rate": "rates.csv", "mfd-tree": one_size(7.0)}
+    write(zone / "IL" / "Wabash" / "wabash.geojson", feature(1, "Polygon", CONTINENT, **facts))
+    quake = us.read_nshm(tmp_path, "ohio", HERE, reach_km=100)
+    assert quake.rate == pytest.approx([0.002])
+    assert quake.source_names == ("stable-crust/zone/IL/Wabash",)
+
+
+def test_a_fault_without_a_rate_is_an_error_and_not_left_out(tmp_path):
+    fault = {"upper-depth": 0.0, "lower-depth": 10.0, "dip": 90.0, "rake": 0.0}
+    eastern_fault(tmp_path, [[-100.2, 39.5], [-100.2, 40.5]], one_size(7.0), **fault)
+    with pytest.raises(ValueError, match="no rate"):
+        us.read_nshm(tmp_path, "texas", HERE, reach_km=100)
+
+
+def test_a_copy_saved_by_hand_is_unpacked(tmp_path):
+    with tarfile.open(tmp_path / us.SAVED_AS, "w:gz") as archive:
+        for name in ("nshm-1/subduction/a.json", "nshm-1/README.md"):
+            item = tarfile.TarInfo(name)
+            item.size = 2
+            archive.addfile(item, io.BytesIO(b"[]"))
+    us.download(tmp_path)
+    assert (tmp_path / "subduction" / "a.json").read_text() == "[]"
+    assert not (tmp_path / "README.md").exists()
+
+
+def test_a_refused_download_says_what_to_do(tmp_path, monkeypatch):
+    def refuse(*_, **__):
+        raise urllib.error.HTTPError(us.ARCHIVE, 403, "Forbidden", {}, None)
+
+    monkeypatch.setattr(us.urllib.request, "urlopen", refuse)
+    with pytest.raises(OSError, match="browser"):
+        us.download(tmp_path)
