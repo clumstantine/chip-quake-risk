@@ -65,6 +65,10 @@ A plant is here only if a source says its production went on. A source that only
 - `search_windows.csv` has the dates to search for each plant.
 - `shutdown_words.csv` has words such as "shutdown" in each language. The keyword search that the AI has to beat uses this list. It was locked in [this change](https://github.com/clumstantine/chip-quake-risk/commit/7aa299fb790ea24fa95e29618731d3ac728fbaf4), before anyone read the test articles, and a test fails if it's ever different.
 
+## Found a mistake?
+
+Please [open an issue](https://github.com/clumstantine/chip-quake-risk/issues) with the record's id and a link to a source. Nobody has checked these records by hand yet.
+
 ## Licence
 
 The dataset is under [CC BY 4.0](../LICENSE-DATA). The short quotes in it still belong to whoever published them.

@@ -65,6 +65,6 @@ node --test tests/reading_page.test.mjs
 
 ## Licences
 
-- The code is under the [MIT licence](LICENSE).
+- The code outside `simulator/` is under the [MIT licence](LICENSE).
 - The dataset, which is everything in `data/`, is under [CC BY 4.0](LICENSE-DATA). The short quotes in it still belong to their publishers.
-- The earthquake simulator isn't here yet. It will be under AGPL-3.0, because it builds on [OpenQuake](https://github.com/gem/oq-engine), which is.
+- The earthquake simulator, in `simulator/`, is under [AGPL-3.0](simulator/LICENSE), because it builds on [OpenQuake](https://github.com/gem/oq-engine), which is. The lists we wrote for it, in `simulator/data/`, are under CC BY 4.0. Quotes and values copied from other people's work keep the terms of their sources.

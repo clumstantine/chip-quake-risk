@@ -30,6 +30,6 @@ env/bin/python -m pytest
 
 ## Licences
 
-The code here is under the AGPL-3.0, because it builds on [OpenQuake](https://github.com/gem/oq-engine), which has that licence. The rest of this project is under the MIT licence.
+The code here is under the AGPL-3.0, because it builds on [OpenQuake](https://github.com/gem/oq-engine), which has that licence. The rest of the project's code is under the MIT licence, and its dataset is under CC BY 4.0. See the main README for the lists in `data/` here.
 
 The quake models belong to the people who made them, and some can't be passed on. So they aren't in this folder. `data/models.csv` says where each one comes from.

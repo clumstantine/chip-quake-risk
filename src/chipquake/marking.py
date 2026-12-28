@@ -1,14 +1,15 @@
 """Mark a reader's answers against a person's. The reader can be a keyword search or an AI model.
 
 There are two questions: did it spot the articles that report a shutdown, and did it get the
-numbers right? A number that no source gives, "made up", is counted apart from one that's wrong.
+numbers right? A number that no source gives, "made up", is counted apart from one that's wrong,
+and so is one that's "too exact": 12 days, when the article only says "within a month".
 """
 
 import random
 import re
 import unicodedata
 from collections import Counter
-from collections.abc import Hashable, Mapping, Sequence
+from collections.abc import Callable, Hashable, Iterable, Mapping, Sequence
 from dataclasses import dataclass, field
 from datetime import date
 
@@ -17,6 +18,7 @@ from chipquake.record import MILESTONES
 Span = tuple[float, float | None]  # no high end means "at least"
 
 DAYS_ALLOWED = 1  # time zones, and whether the first day counts
+SHORT, SHORT_ALLOWED = 3, 0.25  # under 3 days, a whole day either way would forgive nearly anything
 SHARE_ALLOWED = 0.1
 
 
@@ -81,6 +83,45 @@ def difference(
             _spotting([(t, a) for t, a, _ in flat]).f1 - _spotting([(t, b) for t, _, b in flat]).f1
         )
 
+    return _drawn_again(parts, gap, draws, seed)
+
+
+def numbers_score(marks: Iterable[Mapping[str, Counter]]) -> float:
+    """Of all the numbers the articles state or the reader gave, how many the reader got right.
+    A made-up number counts against it as much as a missed one."""
+    total = Counter()
+    for one in marks:
+        for counts in one.values():
+            total += counts
+    there = total.total() - total["rightly left out"]
+    return total["right"] / there if there else 0
+
+
+def numbers_gap(
+    reader: Mapping[str, Mapping[str, Counter]],
+    other: Mapping[str, Mapping[str, Counter]],
+    groups: Mapping[str, Hashable],
+    draws: int = 2000,
+    seed: int = 1,
+) -> tuple[float, float, float]:
+    """How much higher the reader's score for numbers is, with a 95% range. Both hold the marks of
+    each article. Articles about one disaster are drawn together, as in `difference`."""
+    if reader.keys() != other.keys():
+        raise ValueError("both readers need marks for the same articles")
+    rows = {}
+    for id in reader:
+        rows.setdefault(groups[id], []).append((reader[id], other[id]))
+
+    def gap(chosen: Sequence[list]) -> float:
+        flat = [row for part in chosen for row in part]
+        return numbers_score(a for a, _ in flat) - numbers_score(b for _, b in flat)
+
+    return _drawn_again(list(rows.values()), gap, draws, seed)
+
+
+def _drawn_again(
+    parts: list, gap: Callable[[Sequence[list]], float], draws: int, seed: int
+) -> tuple[float, float, float]:
     rng = random.Random(seed)
     drawn = sorted(gap(rng.choices(parts, k=len(parts))) for _ in range(draws))
     return drawn[int(draws * 0.025)], gap(parts), drawn[int(draws * 0.975)]
@@ -95,30 +136,60 @@ def agreement(one: Sequence[Hashable], two: Sequence[Hashable]) -> float | None:
     return None if luck == 1 else (agreed - luck) / (1 - luck)
 
 
-def pair_up(truth: Sequence[Stop], said: Sequence[Stop]) -> list[tuple[Stop | None, Stop | None]]:
-    """Put each shutdown beside the reader's version of it. Those with no partner stay alone."""
+def pair_up(
+    truth: Sequence[Stop], said: Sequence[Stop], by_hand: Mapping[int, int] | None = None
+) -> list[tuple[Stop | None, Stop | None]]:
+    """Put each shutdown beside the reader's version of it. Those with no partner stay alone.
+
+    Names in two scripts share no words, so "Naka" and "那珂" pair only if nothing else is left.
+    If more are left, a person says which is which in `by_hand`: places in `truth` to places in
+    `said`. They shouldn't know whose answers they're looking at.
+    """
+    partner = dict(by_hand or {})
     likeness = sorted(
         ((_likeness(a, b), -i, -j) for i, a in enumerate(truth) for j, b in enumerate(said)),
         reverse=True,
     )
-    partner, taken = {}, set()
     for score, i, j in likeness:
-        if score >= 2 and -i not in partner and -j not in taken:
+        named = _share_a_name(truth[-i], said[-j]) or not (_words(truth[-i]) and _words(said[-j]))
+        if score >= 2 and named and -i not in partner and -j not in partner.values():
             partner[-i] = -j
-            taken.add(-j)
+    alone = [i for i in range(len(truth)) if i not in partner]
+    others = [j for j in range(len(said)) if j not in partner.values()]
+    if len(alone) == len(others) == 1:
+        a, b = truth[alone[0]], said[others[0]]
+        two_scripts = _plain(a.plant).isascii() != _plain(b.plant).isascii()
+        if _likeness(a, b) >= 2 or two_scripts and a.cause == b.cause:
+            partner[alone[0]] = others[0]
     pairs = [(a, said[partner[i]] if i in partner else None) for i, a in enumerate(truth)]
-    return pairs + [(None, b) for j, b in enumerate(said) if j not in taken]
+    return pairs + [(None, b) for j, b in enumerate(said) if j not in partner.values()]
 
 
-def mark_numbers(truth: Sequence[Stop], said: Sequence[Stop]) -> dict[str, Counter]:
+def mark_numbers(
+    truth: Sequence[Stop], said: Sequence[Stop], by_hand: Mapping[int, int] | None = None
+) -> dict[str, Counter]:
     marks = {name: Counter() for name in MILESTONES}
-    for a, b in pair_up(truth, said):
+    for a, b in pair_up(truth, said, by_hand):
+        rights, givens = _numbers(a), _numbers(b)
         for name in MILESTONES:
-            right = a.numbers.get(name) if a else None
-            given = b.numbers.get(name) if b else None
+            right, given = rights.get(name), givens.get(name)
             if a and b or right or given:
                 marks[name][_mark(right, given)] += 1
     return marks
+
+
+def _numbers(stop: Stop | None) -> dict[str, Span]:
+    """Without what follows from an earlier number: a plant still stopped after 5 days isn't half
+    back after 5 days either, and it makes no difference whether the reader says so."""
+    kept, least = {}, 0
+    for name in MILESTONES if stop else ():
+        span = stop.numbers.get(name)
+        if span is None or span[1] is None and span[0] <= least:
+            continue
+        kept[name] = span
+        if span[1] is None:
+            least = span[0]
+    return kept
 
 
 def _mark(right: Span | None, given: Span | None) -> str:
@@ -129,23 +200,32 @@ def _mark(right: Span | None, given: Span | None) -> str:
     if (right[1] is None) != (given[1] is None):  # "at least 21" isn't 21
         return "wrong"
     low, high = right[0], right[1] if right[1] is not None else right[0]
-    # The whole answer has to sit inside what the article supports, give or take a little.
-    inside = [
-        low - _allowed(low) <= end <= high + _allowed(high) for end in given if end is not None
-    ]
-    return "right" if all(inside) else "wrong"
+    ends = [end for end in given if end is not None]
+    if not all(low - _allowed(low) <= end <= high + _allowed(high) for end in ends):
+        return "wrong"
+    same = abs(ends[0] - low) <= _allowed(low) and abs(ends[-1] - high) <= _allowed(high)
+    return "right" if same else "too exact"
 
 
 def _allowed(days: float) -> float:
-    return max(DAYS_ALLOWED, SHARE_ALLOWED * days)
+    return max(DAYS_ALLOWED if days >= SHORT else SHORT_ALLOWED, SHARE_ALLOWED * days)
 
 
 def _likeness(a: Stop, b: Stop) -> float:
     """The plant's name counts most. The date and the cause are enough if both match."""
-    words, others = _words(a), _words(b)
-    names = len(words & others) / min(len(words), len(others)) if words and others else 0
+    names = _share_a_name(a, b)
     same_day = a.start and b.start and abs((a.start - b.start).days) <= DAYS_ALLOWED
     return 2 * names + bool(same_day) + (a.cause == b.cause)
+
+
+def _share_a_name(a: Stop, b: Stop) -> float:
+    words, others = _words(a), _words(b)
+    if not words or not others:
+        return 0
+    # Chinese and Japanese don't put spaces between words, so a part of the name is enough.
+    if any(x in y or y in x for x in words for y in others if not (x + y).isascii()):
+        return 1
+    return len(words & others) / min(len(words), len(others))
 
 
 def _words(stop: Stop) -> set[str]:

@@ -1,6 +1,7 @@
 """What insurance against the bad event would cost.
 
-Two made-up contracts, because nobody sells either:
+Two made-up contracts. We found nobody selling either, though some private quake cover for chip
+suppliers exists:
 
 - One pays its full sum if the bad event happens. Its average yearly payout, as a share of the
   sum, is the yearly chance itself. So no guess of what a chip is worth is needed.

@@ -24,13 +24,21 @@ PERSONS_RULES = [
     "fire, power cut, flood, storm, contamination or malware.",
     "A short mention counts, even with no numbers.",
     "Leave out plants that kept running. If only part of a plant stopped, answer for that part.",
-    "Give each plant its own answer.",
+    "If only some machines stopped and the plant kept making chips, it kept running.",
+    "Give each named factory its own answer, and count production lines in one factory together.",
+    "Copy the names of the plant and company as the article writes them.",
+    "“Restarted”, “resumed”, 全面再開, 全面復工 and 전면 재가동 mean running again, "
+    "not fully back.",
+    "Machines being back isn't output being back.",
+    "If a plant hadn't restarted by the latest day the article describes, days stopped is "
+    "“at least” the days until then.",
+    "If it had restarted but wasn't fully back, give full output as “at least” the days "
+    "until then.",
+    "If the article doesn't give the day a plant stopped, don't count days from a date.",
     "Twelve hours are 0.5, a month is 30 days, three months are 91 and six months are 182.",
     "“Within a month” is between 0 and 30",
     "Test runs don't count as a restart.",
     "“Almost back to normal” counts as everything being back.",
-    "If a plant was still stopped when the article came out, the answer is “at least” the days "
-    "until then.",
 ]
 STORY = ENGLISH + "A quake stopped Fab 1 on 10 January 2020. It restarted after 6 days."
 STOP = {

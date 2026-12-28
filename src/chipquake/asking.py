@@ -31,6 +31,8 @@ SHAPE = """{"reports_shutdown": true or false,
 RULES = """- days_stopped: until any production restarted. Test runs don't count as a restart.
 - days_to_50, days_to_90, days_to_full: until output was back to half, 90% and all of normal. \
 “Almost back to normal” counts as everything being back.
+- “Restarted”, “resumed”, 全面再開, 全面復工 and 전면 재가동 mean running again, not fully back. \
+Machines being back isn't output being back.
 - Count days from the day the plant stopped. Twelve hours are 0.5, a month is 30 days, \
 three months are 91 and six months are 182.
 - For an exact number, low and high are the same. “Within a month” is between 0 and 30, so low is \
@@ -45,10 +47,14 @@ anything else you know.
 fire, power cut, flood, storm, contamination or malware. A short mention counts, even with no \
 numbers.
 - Leave out plants that kept running. If only part of a plant stopped, answer for that part. \
-Give each plant its own answer.
+If only some machines stopped and the plant kept making chips, it kept running.
+- Give each named factory its own answer, and count production lines in one factory together. \
+Copy the names of the plant and company as the article writes them.
 {RULES}
-- If a plant was still stopped when the article came out, the answer is “at least” the days \
-until then.
+- If a plant hadn't restarted by the latest day the article describes, days stopped is “at \
+least” the days until then. If it had restarted but wasn't fully back, give full output as “at \
+least” the days until then.
+- If the article doesn't give the day a plant stopped, don't count days from a date.
 - Use null for anything the article doesn't state. Null is a good answer. Don't work out a number \
 the article doesn't support.
 - Each quote is copied from the article word for word, in its own language.
