@@ -12,6 +12,8 @@ It works out how likely an earthquake is to cut off the world's most advanced ch
 | Where the chips are made | `places.py` |
 | How much of the world's output is lost, and how often | `loss.py` and `odds.py` |
 | All of it together, for every rival view | `run.py` |
+| What insurance against it would cost | `price.py` |
+| What moving some output to another site would save | `build.py` |
 
 Nobody knows which quake model, shaking formula or recovery model is right. So every mix of them is run, and the answer is always a range.
 
