@@ -6,7 +6,7 @@ It sets out to answer three questions:
 
 1. How likely is it, in any year, that a quake stops 25% or more of the world's most advanced chips for 30 days or more?
 2. What is a fair price for insuring against that?
-3. Which new factory sites in Arizona, Texas and Japan cut the risk most for each dollar of subsidy?
+3. How much would moving production from Taiwan to the US or Japan cut the risk, and is that worth what the subsidies cost?
 
 **Nothing here is finished, and there are no results yet.** Work started in December 2026. The first piece is an open dataset of past chip-plant shutdowns: what stopped each plant, and how long it took to come back. It also lists plants that a disaster reached but didn't stop.
 
