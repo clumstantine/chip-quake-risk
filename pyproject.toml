@@ -16,6 +16,8 @@ chipquake = "chipquake.cli:main"
 
 [dependency-groups]
 dev = ["pytest>=9.2", "ruff>=0.17"]
+# To train and run the article spotter. Large, so GitHub's tests leave it out.
+spotter = ["torch>=2.9", "transformers>=5", "safetensors>=0.6"]
 
 [build-system]
 requires = ["hatchling"]
