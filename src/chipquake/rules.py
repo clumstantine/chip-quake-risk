@@ -7,10 +7,11 @@ numbers. It knows nothing about plans, except that a date after the article came
 
 import re
 import unicodedata
-from collections.abc import Iterator
+from collections.abc import Iterator, Mapping, Sequence
+from dataclasses import replace
 from datetime import date
 
-from chipquake.marking import Span
+from chipquake.marking import Span, Stop
 from chipquake.record import MILESTONES, MONTHS
 
 WORDS = {
@@ -68,6 +69,38 @@ def days_by_rule(text: str, language: str, published: date | None = None) -> dic
             if days is not None and found[name] is None and re.search(words[language], sentence):
                 found[name] = (days, days)
     return found
+
+
+def one_day() -> dict[str, Span | None]:
+    """The same answer every time. Most stops are short, so it shows what luck alone gets."""
+    return dict.fromkeys(MILESTONES) | {"days_stopped": (1, 1)}
+
+
+def until_published(text: str, language: str, published: date | None) -> dict[str, Span | None]:
+    """Without a word for a restart, still stopped when the article came out. With one, but without
+    a word for everything being back, not fully back by then."""
+    found = dict.fromkeys(MILESTONES)
+    text = unicodedata.normalize("NFKC", text).lower()
+    start = next(_dates(text, language, published), None)
+    if start and (days := (published - start).days) > 0:
+        for name, words in WORDS.items():
+            if not re.search(words[language], text):
+                found[name] = (days, None)
+                break
+    return found
+
+
+def as_stops(
+    numbers: Mapping[str, Span | None], truth: Sequence[Stop], spotted: bool
+) -> list[Stop]:
+    """A simple method's answer, ready to mark. It can't tell plants apart, so it's told which ones
+    stopped and says the same of each. That helps it, so beating it means more. `spotted` is what
+    keyword search says of the article."""
+    if not spotted:
+        return []
+    return [replace(stop, numbers=dict(numbers)) for stop in truth] or [
+        Stop("", "", None, "", dict(numbers))
+    ]
 
 
 def _dates(text: str, language: str, published: date | None) -> Iterator[date]:

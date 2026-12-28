@@ -4,7 +4,9 @@ from datetime import date
 
 import pytest
 
-from chipquake.rules import days_by_rule
+from chipquake.marking import Stop
+from chipquake.record import MILESTONES
+from chipquake.rules import as_stops, days_by_rule, one_day, until_published
 
 
 @pytest.mark.parametrize(
@@ -58,3 +60,34 @@ def test_dates_can_cross_the_new_year():
 def test_a_date_after_publication_is_a_plan():
     text = "A fire broke out on January 3. Production will restart on February 8."
     assert days_by_rule(text, "en", date(2021, 1, 5))["days_stopped"] is None
+
+
+NEWS = "A quake stopped the plant on January 10."
+OUT = date(2020, 1, 15)
+
+
+def test_always_one_day():
+    assert one_day() == {**dict.fromkeys(MILESTONES), "days_stopped": (1, 1)}
+
+
+@pytest.mark.parametrize(
+    ("text", "stopped", "full"),
+    [
+        (NEWS, (5, None), None),
+        (NEWS + " It has restarted.", None, (5, None)),
+        (NEWS + " It restarted and is back to normal.", None, None),
+        ("A quake stopped the plant.", None, None),  # no day to count from
+    ],
+)
+def test_at_least_until_the_article_came_out(text, stopped, full):
+    said = until_published(text, "en", OUT)
+    assert (said["days_stopped"], said["days_to_full"]) == (stopped, full)
+
+
+def test_a_simple_method_is_told_the_plants_but_not_whether_there_was_a_shutdown():
+    truth = [Stop("Fab 1", "", None, "fire", {}), Stop("Fab 2", "", None, "fire", {})]
+    said = as_stops(one_day(), truth, spotted=True)
+    assert [stop.plant for stop in said] == ["Fab 1", "Fab 2"]
+    assert all(stop.numbers == one_day() for stop in said)
+    assert as_stops(one_day(), truth, spotted=False) == []
+    assert len(as_stops(one_day(), [], spotted=True)) == 1  # its number is made up
